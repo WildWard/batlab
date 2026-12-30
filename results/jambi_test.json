@@ -1,0 +1,1208 @@
+{
+ "found": {
+  "all bats": {
+   "tags": 3357,
+   "time": 0.999,
+   "time_ci": [
+    0.997,
+    1.0
+   ],
+   "time_and_frequency": 0.972,
+   "tf_ci": [
+    0.965,
+    0.979
+   ]
+  },
+  "B": {
+   "tags": 971,
+   "time": 0.999,
+   "time_ci": [
+    0.997,
+    1.0
+   ],
+   "time_and_frequency": 0.971,
+   "tf_ci": [
+    0.958,
+    0.984
+   ]
+  },
+  "recorder AR": {
+   "tags": 2260,
+   "time": 0.998,
+   "time_ci": [
+    0.996,
+    1.0
+   ],
+   "time_and_frequency": 0.975,
+   "tf_ci": [
+    0.968,
+    0.982
+   ]
+  },
+  "P. stenopterus": {
+   "tags": 1120,
+   "time": 0.997,
+   "time_ci": [
+    0.993,
+    1.0
+   ],
+   "time_and_frequency": 0.981,
+   "tf_ci": [
+    0.971,
+    0.99
+   ]
+  },
+  "C": {
+   "tags": 1155,
+   "time": 1.0,
+   "time_ci": [
+    1.0,
+    1.0
+   ],
+   "time_and_frequency": 0.97,
+   "tf_ci": [
+    0.958,
+    0.981
+   ]
+  },
+  "other bats": {
+   "tags": 17,
+   "time": 1.0,
+   "time_ci": [
+    1.0,
+    1.0
+   ],
+   "time_and_frequency": 0.765,
+   "tf_ci": [
+    0.5,
+    1.0
+   ]
+  },
+  "R. sedulus": {
+   "tags": 94,
+   "time": 1.0,
+   "time_ci": [
+    1.0,
+    1.0
+   ],
+   "time_and_frequency": 0.926,
+   "tf_ci": [
+    0.902,
+    1.0
+   ]
+  },
+  "recorder PC": {
+   "tags": 1097,
+   "time": 1.0,
+   "time_ci": [
+    1.0,
+    1.0
+   ],
+   "time_and_frequency": 0.965,
+   "tf_ci": [
+    0.952,
+    0.98
+   ]
+  }
+ },
+ "passes": {
+  "n": 46508,
+  "hours": 45.3,
+  "without_tag": 26550
+ },
+ "matching": {
+  "time": {
+   "no tag": 26550,
+   "insect": 3086,
+   "less than half covered": 694,
+   "P. stenopterus": 6167,
+   "B": 2501,
+   "several classes": 4164,
+   "C": 2985,
+   "R. sedulus": 167,
+   "other": 194
+  },
+  "freq": {
+   "no tag": 27871,
+   "insect": 3616,
+   "less than half covered": 561,
+   "P. stenopterus": 6634,
+   "B": 2658,
+   "several classes": 1509,
+   "C": 3194,
+   "R. sedulus": 285,
+   "other": 180
+  }
+ },
+ "classes, matched by time": {
+  "n": {
+   "B": {
+    "BP1": 150,
+    "BP2": 150,
+    "BP3": 150
+   },
+   "C": {
+    "BP1": 150,
+    "BP2": 150,
+    "BP3": 150
+   },
+   "P. stenopterus": {
+    "BP1": 150,
+    "BP2": 150,
+    "BP3": 150
+   },
+   "insect": {
+    "BP1": 150,
+    "BP2": 150,
+    "BP3": 140
+   },
+   "R. sedulus": {
+    "BP1": 143,
+    "BP2": 21,
+    "BP3": 0
+   }
+  },
+  "k=1": {
+   "Listen": {
+    "mean": 0.518,
+    "BP1": 0.536,
+    "BP2": 0.538,
+    "BP3": 0.48
+   },
+   "measurements": {
+    "mean": 0.393,
+    "BP1": 0.366,
+    "BP2": 0.412,
+    "BP3": 0.4
+   },
+   "frequency": {
+    "mean": 0.324,
+    "BP1": 0.366,
+    "BP2": 0.373,
+    "BP3": 0.231
+   },
+   "Perch alone": {
+    "mean": 0.516,
+    "BP1": 0.535,
+    "BP2": 0.534,
+    "BP3": 0.479
+   }
+  },
+  "k=2": {
+   "Listen": {
+    "mean": 0.617,
+    "BP1": 0.588,
+    "BP2": 0.674,
+    "BP3": 0.587
+   },
+   "measurements": {
+    "mean": 0.442,
+    "BP1": 0.396,
+    "BP2": 0.49,
+    "BP3": 0.44
+   },
+   "frequency": {
+    "mean": 0.345,
+    "BP1": 0.369,
+    "BP2": 0.4,
+    "BP3": 0.267
+   },
+   "Perch alone": {
+    "mean": 0.615,
+    "BP1": 0.587,
+    "BP2": 0.677,
+    "BP3": 0.583
+   }
+  },
+  "k=5": {
+   "Listen": {
+    "mean": 0.667,
+    "BP1": 0.634,
+    "BP2": 0.73,
+    "BP3": 0.637
+   },
+   "measurements": {
+    "mean": 0.5,
+    "BP1": 0.426,
+    "BP2": 0.595,
+    "BP3": 0.481
+   },
+   "frequency": {
+    "mean": 0.362,
+    "BP1": 0.385,
+    "BP2": 0.431,
+    "BP3": 0.27
+   },
+   "Perch alone": {
+    "mean": 0.664,
+    "BP1": 0.629,
+    "BP2": 0.727,
+    "BP3": 0.635
+   }
+  },
+  "k=10": {
+   "Listen": {
+    "mean": 0.697,
+    "BP1": 0.643,
+    "BP2": 0.77,
+    "BP3": 0.678
+   },
+   "measurements": {
+    "mean": 0.536,
+    "BP1": 0.459,
+    "BP2": 0.62,
+    "BP3": 0.528
+   },
+   "frequency": {
+    "mean": 0.391,
+    "BP1": 0.402,
+    "BP2": 0.476,
+    "BP3": 0.293
+   },
+   "Perch alone": {
+    "mean": 0.695,
+    "BP1": 0.641,
+    "BP2": 0.766,
+    "BP3": 0.678
+   }
+  },
+  "k=10 intervals": {
+   "Listen": [
+    0.608,
+    0.769
+   ],
+   "measurements": [
+    0.474,
+    0.615
+   ],
+   "frequency": [
+    0.401,
+    0.45
+   ],
+   "Perch alone": [
+    0.609,
+    0.767
+   ]
+  },
+  "k=10 Listen minus frequency": [
+   0.192,
+   0.337
+  ],
+  "shown 70% or more": {
+   "share": 0.664,
+   "right": 0.789
+  },
+  "confusion": {
+   "C -> C": 7351,
+   "insect -> insect": 6917,
+   "B -> B": 5638,
+   "P. stenopterus -> P. stenopterus": 5632,
+   "P. stenopterus -> B": 1981,
+   "B -> P. stenopterus": 1967,
+   "R. sedulus -> R. sedulus": 1285,
+   "insect -> P. stenopterus": 1104,
+   "P. stenopterus -> insect": 1037,
+   "B -> C": 879,
+   "R. sedulus -> B": 686,
+   "R. sedulus -> P. stenopterus": 588,
+   "C -> insect": 583,
+   "C -> B": 526,
+   "R. sedulus -> C": 483,
+   "B -> insect": 476,
+   "C -> P. stenopterus": 463,
+   "insect -> B": 415,
+   "P. stenopterus -> C": 324,
+   "insect -> C": 249,
+   "R. sedulus -> insect": 238,
+   "insect -> R. sedulus": 115,
+   "C -> R. sedulus": 77,
+   "B -> R. sedulus": 40,
+   "P. stenopterus -> R. sedulus": 26
+  },
+  "k=20": {
+   "Listen": {
+    "mean": 0.71,
+    "BP1": 0.679,
+    "BP2": 0.771,
+    "BP3": 0.682
+   },
+   "measurements": {
+    "mean": 0.57,
+    "BP1": 0.485,
+    "BP2": 0.653,
+    "BP3": 0.572
+   },
+   "frequency": {
+    "mean": 0.462,
+    "BP1": 0.491,
+    "BP2": 0.538,
+    "BP3": 0.357
+   },
+   "Perch alone": {
+    "mean": 0.708,
+    "BP1": 0.674,
+    "BP2": 0.769,
+    "BP3": 0.681
+   }
+  },
+  "k=40": {
+   "Listen": {
+    "mean": 0.718,
+    "BP1": 0.682,
+    "BP2": 0.775,
+    "BP3": 0.697
+   },
+   "measurements": {
+    "mean": 0.607,
+    "BP1": 0.556,
+    "BP2": 0.655,
+    "BP3": 0.61
+   },
+   "frequency": {
+    "mean": 0.561,
+    "BP1": 0.571,
+    "BP2": 0.608,
+    "BP3": 0.504
+   },
+   "Perch alone": {
+    "mean": 0.716,
+    "BP1": 0.677,
+    "BP2": 0.773,
+    "BP3": 0.697
+   }
+  }
+ },
+ "classes, matched by time, without the pilot files": {
+  "n": {
+   "B": {
+    "BP1": 71,
+    "BP2": 150,
+    "BP3": 150
+   },
+   "C": {
+    "BP1": 138,
+    "BP2": 150,
+    "BP3": 150
+   },
+   "P. stenopterus": {
+    "BP1": 102,
+    "BP2": 150,
+    "BP3": 150
+   },
+   "insect": {
+    "BP1": 125,
+    "BP2": 150,
+    "BP3": 140
+   },
+   "R. sedulus": {
+    "BP1": 27,
+    "BP2": 21,
+    "BP3": 0
+   }
+  },
+  "k=1": {
+   "Listen": {
+    "mean": 0.583,
+    "BP1": 0.627,
+    "BP2": 0.6,
+    "BP3": 0.523
+   },
+   "measurements": {
+    "mean": 0.437,
+    "BP1": 0.436,
+    "BP2": 0.465,
+    "BP3": 0.41
+   },
+   "frequency": {
+    "mean": 0.334,
+    "BP1": 0.359,
+    "BP2": 0.38,
+    "BP3": 0.261
+   },
+   "Perch alone": {
+    "mean": 0.582,
+    "BP1": 0.624,
+    "BP2": 0.598,
+    "BP3": 0.524
+   }
+  },
+  "k=2": {
+   "Listen": {
+    "mean": 0.661,
+    "BP1": 0.68,
+    "BP2": 0.69,
+    "BP3": 0.613
+   },
+   "measurements": {
+    "mean": 0.46,
+    "BP1": 0.465,
+    "BP2": 0.507,
+    "BP3": 0.406
+   },
+   "frequency": {
+    "mean": 0.342,
+    "BP1": 0.36,
+    "BP2": 0.402,
+    "BP3": 0.266
+   },
+   "Perch alone": {
+    "mean": 0.659,
+    "BP1": 0.679,
+    "BP2": 0.687,
+    "BP3": 0.61
+   }
+  },
+  "k=5": {
+   "Listen": {
+    "mean": 0.703,
+    "BP1": 0.734,
+    "BP2": 0.731,
+    "BP3": 0.643
+   },
+   "measurements": {
+    "mean": 0.522,
+    "BP1": 0.504,
+    "BP2": 0.571,
+    "BP3": 0.49
+   },
+   "frequency": {
+    "mean": 0.356,
+    "BP1": 0.367,
+    "BP2": 0.435,
+    "BP3": 0.266
+   },
+   "Perch alone": {
+    "mean": 0.7,
+    "BP1": 0.732,
+    "BP2": 0.727,
+    "BP3": 0.64
+   }
+  },
+  "k=10": {
+   "Listen": {
+    "mean": 0.719,
+    "BP1": 0.745,
+    "BP2": 0.749,
+    "BP3": 0.664
+   },
+   "measurements": {
+    "mean": 0.557,
+    "BP1": 0.535,
+    "BP2": 0.624,
+    "BP3": 0.513
+   },
+   "frequency": {
+    "mean": 0.385,
+    "BP1": 0.381,
+    "BP2": 0.485,
+    "BP3": 0.289
+   },
+   "Perch alone": {
+    "mean": 0.718,
+    "BP1": 0.745,
+    "BP2": 0.747,
+    "BP3": 0.661
+   }
+  },
+  "k=10 intervals": {
+   "Listen": [
+    0.697,
+    0.769
+   ],
+   "measurements": [
+    0.53,
+    0.615
+   ],
+   "frequency": [
+    0.387,
+    0.458
+   ],
+   "Perch alone": [
+    0.695,
+    0.767
+   ]
+  },
+  "k=10 Listen minus frequency": [
+   0.275,
+   0.335
+  ],
+  "shown 70% or more": {
+   "share": 0.675,
+   "right": 0.796
+  },
+  "confusion": {
+   "C -> C": 6990,
+   "insect -> insect": 6417,
+   "B -> B": 4799,
+   "P. stenopterus -> P. stenopterus": 4654,
+   "P. stenopterus -> B": 2175,
+   "B -> P. stenopterus": 1559,
+   "insect -> P. stenopterus": 1075,
+   "P. stenopterus -> insect": 914,
+   "R. sedulus -> R. sedulus": 834,
+   "C -> B": 688,
+   "B -> C": 640,
+   "C -> insect": 530,
+   "C -> P. stenopterus": 484,
+   "insect -> B": 458,
+   "B -> insect": 371,
+   "P. stenopterus -> C": 270,
+   "insect -> C": 257,
+   "insect -> R. sedulus": 93,
+   "R. sedulus -> insect": 92,
+   "C -> R. sedulus": 68,
+   "B -> R. sedulus": 51,
+   "P. stenopterus -> R. sedulus": 27,
+   "R. sedulus -> C": 17,
+   "R. sedulus -> B": 12,
+   "R. sedulus -> P. stenopterus": 5
+  },
+  "k=20": {
+   "Listen": {
+    "mean": 0.735,
+    "BP1": 0.774,
+    "BP2": 0.759,
+    "BP3": 0.673
+   },
+   "measurements": {
+    "mean": 0.585,
+    "BP1": 0.555,
+    "BP2": 0.638,
+    "BP3": 0.561
+   },
+   "frequency": {
+    "mean": 0.449,
+    "BP1": 0.478,
+    "BP2": 0.519,
+    "BP3": 0.35
+   },
+   "Perch alone": {
+    "mean": 0.734,
+    "BP1": 0.773,
+    "BP2": 0.757,
+    "BP3": 0.673
+   }
+  },
+  "k=40": {
+   "Listen": {
+    "mean": 0.74,
+    "BP1": 0.782,
+    "BP2": 0.759,
+    "BP3": 0.68
+   },
+   "measurements": {
+    "mean": 0.616,
+    "BP1": 0.623,
+    "BP2": 0.645,
+    "BP3": 0.581
+   },
+   "frequency": {
+    "mean": 0.581,
+    "BP1": 0.599,
+    "BP2": 0.638,
+    "BP3": 0.506
+   },
+   "Perch alone": {
+    "mean": 0.739,
+    "BP1": 0.782,
+    "BP2": 0.757,
+    "BP3": 0.679
+   }
+  }
+ },
+ "classes, matched by time and frequency": {
+  "n": {
+   "B": {
+    "BP1": 150,
+    "BP2": 150,
+    "BP3": 150
+   },
+   "C": {
+    "BP1": 150,
+    "BP2": 150,
+    "BP3": 150
+   },
+   "P. stenopterus": {
+    "BP1": 150,
+    "BP2": 150,
+    "BP3": 150
+   },
+   "insect": {
+    "BP1": 150,
+    "BP2": 150,
+    "BP3": 150
+   },
+   "R. sedulus": {
+    "BP1": 150,
+    "BP2": 26,
+    "BP3": 0
+   }
+  },
+  "k=1": {
+   "Listen": {
+    "mean": 0.568,
+    "BP1": 0.598,
+    "BP2": 0.588,
+    "BP3": 0.517
+   },
+   "measurements": {
+    "mean": 0.471,
+    "BP1": 0.49,
+    "BP2": 0.506,
+    "BP3": 0.415
+   },
+   "frequency": {
+    "mean": 0.348,
+    "BP1": 0.392,
+    "BP2": 0.401,
+    "BP3": 0.251
+   },
+   "Perch alone": {
+    "mean": 0.563,
+    "BP1": 0.595,
+    "BP2": 0.58,
+    "BP3": 0.513
+   }
+  },
+  "k=2": {
+   "Listen": {
+    "mean": 0.654,
+    "BP1": 0.658,
+    "BP2": 0.7,
+    "BP3": 0.605
+   },
+   "measurements": {
+    "mean": 0.528,
+    "BP1": 0.545,
+    "BP2": 0.57,
+    "BP3": 0.469
+   },
+   "frequency": {
+    "mean": 0.355,
+    "BP1": 0.394,
+    "BP2": 0.413,
+    "BP3": 0.258
+   },
+   "Perch alone": {
+    "mean": 0.652,
+    "BP1": 0.654,
+    "BP2": 0.698,
+    "BP3": 0.603
+   }
+  },
+  "k=5": {
+   "Listen": {
+    "mean": 0.71,
+    "BP1": 0.749,
+    "BP2": 0.743,
+    "BP3": 0.637
+   },
+   "measurements": {
+    "mean": 0.586,
+    "BP1": 0.593,
+    "BP2": 0.618,
+    "BP3": 0.546
+   },
+   "frequency": {
+    "mean": 0.369,
+    "BP1": 0.402,
+    "BP2": 0.438,
+    "BP3": 0.268
+   },
+   "Perch alone": {
+    "mean": 0.706,
+    "BP1": 0.745,
+    "BP2": 0.74,
+    "BP3": 0.633
+   }
+  },
+  "k=10": {
+   "Listen": {
+    "mean": 0.741,
+    "BP1": 0.784,
+    "BP2": 0.774,
+    "BP3": 0.663
+   },
+   "measurements": {
+    "mean": 0.627,
+    "BP1": 0.628,
+    "BP2": 0.674,
+    "BP3": 0.579
+   },
+   "frequency": {
+    "mean": 0.419,
+    "BP1": 0.461,
+    "BP2": 0.479,
+    "BP3": 0.317
+   },
+   "Perch alone": {
+    "mean": 0.736,
+    "BP1": 0.781,
+    "BP2": 0.768,
+    "BP3": 0.66
+   }
+  },
+  "k=10 intervals": {
+   "Listen": [
+    0.733,
+    0.783
+   ],
+   "measurements": [
+    0.632,
+    0.674
+   ],
+   "frequency": [
+    0.447,
+    0.481
+   ],
+   "Perch alone": [
+    0.725,
+    0.78
+   ]
+  },
+  "k=10 Listen minus frequency": [
+   0.267,
+   0.324
+  ],
+  "shown 70% or more": {
+   "share": 0.685,
+   "right": 0.819
+  },
+  "confusion": {
+   "C -> C": 7471,
+   "insect -> insect": 7365,
+   "B -> B": 5672,
+   "P. stenopterus -> P. stenopterus": 5059,
+   "R. sedulus -> R. sedulus": 3412,
+   "P. stenopterus -> B": 2550,
+   "B -> P. stenopterus": 2263,
+   "P. stenopterus -> insect": 1205,
+   "insect -> P. stenopterus": 943,
+   "C -> B": 687,
+   "B -> C": 632,
+   "insect -> B": 453,
+   "C -> R. sedulus": 427,
+   "B -> insect": 340,
+   "C -> insect": 287,
+   "insect -> C": 234,
+   "P. stenopterus -> C": 142,
+   "C -> P. stenopterus": 128,
+   "B -> R. sedulus": 93,
+   "R. sedulus -> C": 51,
+   "P. stenopterus -> R. sedulus": 44,
+   "R. sedulus -> P. stenopterus": 31,
+   "R. sedulus -> B": 16,
+   "R. sedulus -> insect": 10,
+   "insect -> R. sedulus": 5
+  },
+  "k=20": {
+   "Listen": {
+    "mean": 0.757,
+    "BP1": 0.774,
+    "BP2": 0.784,
+    "BP3": 0.714
+   },
+   "measurements": {
+    "mean": 0.661,
+    "BP1": 0.65,
+    "BP2": 0.706,
+    "BP3": 0.628
+   },
+   "frequency": {
+    "mean": 0.565,
+    "BP1": 0.599,
+    "BP2": 0.636,
+    "BP3": 0.46
+   },
+   "Perch alone": {
+    "mean": 0.753,
+    "BP1": 0.769,
+    "BP2": 0.779,
+    "BP3": 0.71
+   }
+  },
+  "k=40": {
+   "Listen": {
+    "mean": 0.764,
+    "BP1": 0.799,
+    "BP2": 0.797,
+    "BP3": 0.697
+   },
+   "measurements": {
+    "mean": 0.693,
+    "BP1": 0.688,
+    "BP2": 0.725,
+    "BP3": 0.667
+   },
+   "frequency": {
+    "mean": 0.642,
+    "BP1": 0.662,
+    "BP2": 0.712,
+    "BP3": 0.553
+   },
+   "Perch alone": {
+    "mean": 0.758,
+    "BP1": 0.793,
+    "BP2": 0.791,
+    "BP3": 0.691
+   }
+  }
+ },
+ "classes, matched by time and frequency, without the pilot files": {
+  "n": {
+   "B": {
+    "BP1": 72,
+    "BP2": 150,
+    "BP3": 150
+   },
+   "C": {
+    "BP1": 146,
+    "BP2": 150,
+    "BP3": 150
+   },
+   "P. stenopterus": {
+    "BP1": 113,
+    "BP2": 150,
+    "BP3": 150
+   },
+   "insect": {
+    "BP1": 131,
+    "BP2": 150,
+    "BP3": 150
+   },
+   "R. sedulus": {
+    "BP1": 134,
+    "BP2": 26,
+    "BP3": 0
+   }
+  },
+  "k=1": {
+   "Listen": {
+    "mean": 0.57,
+    "BP1": 0.61,
+    "BP2": 0.597,
+    "BP3": 0.502
+   },
+   "measurements": {
+    "mean": 0.471,
+    "BP1": 0.481,
+    "BP2": 0.502,
+    "BP3": 0.43
+   },
+   "frequency": {
+    "mean": 0.356,
+    "BP1": 0.389,
+    "BP2": 0.401,
+    "BP3": 0.277
+   },
+   "Perch alone": {
+    "mean": 0.566,
+    "BP1": 0.607,
+    "BP2": 0.593,
+    "BP3": 0.498
+   }
+  },
+  "k=2": {
+   "Listen": {
+    "mean": 0.65,
+    "BP1": 0.656,
+    "BP2": 0.679,
+    "BP3": 0.616
+   },
+   "measurements": {
+    "mean": 0.529,
+    "BP1": 0.531,
+    "BP2": 0.592,
+    "BP3": 0.466
+   },
+   "frequency": {
+    "mean": 0.353,
+    "BP1": 0.391,
+    "BP2": 0.408,
+    "BP3": 0.259
+   },
+   "Perch alone": {
+    "mean": 0.646,
+    "BP1": 0.653,
+    "BP2": 0.673,
+    "BP3": 0.612
+   }
+  },
+  "k=5": {
+   "Listen": {
+    "mean": 0.72,
+    "BP1": 0.751,
+    "BP2": 0.757,
+    "BP3": 0.652
+   },
+   "measurements": {
+    "mean": 0.583,
+    "BP1": 0.576,
+    "BP2": 0.635,
+    "BP3": 0.537
+   },
+   "frequency": {
+    "mean": 0.364,
+    "BP1": 0.395,
+    "BP2": 0.433,
+    "BP3": 0.265
+   },
+   "Perch alone": {
+    "mean": 0.717,
+    "BP1": 0.748,
+    "BP2": 0.754,
+    "BP3": 0.65
+   }
+  },
+  "k=10": {
+   "Listen": {
+    "mean": 0.744,
+    "BP1": 0.782,
+    "BP2": 0.758,
+    "BP3": 0.691
+   },
+   "measurements": {
+    "mean": 0.615,
+    "BP1": 0.589,
+    "BP2": 0.676,
+    "BP3": 0.579
+   },
+   "frequency": {
+    "mean": 0.411,
+    "BP1": 0.443,
+    "BP2": 0.471,
+    "BP3": 0.319
+   },
+   "Perch alone": {
+    "mean": 0.74,
+    "BP1": 0.779,
+    "BP2": 0.754,
+    "BP3": 0.687
+   }
+  },
+  "k=10 intervals": {
+   "Listen": [
+    0.736,
+    0.783
+   ],
+   "measurements": [
+    0.624,
+    0.666
+   ],
+   "frequency": [
+    0.442,
+    0.478
+   ],
+   "Perch alone": [
+    0.733,
+    0.781
+   ]
+  },
+  "k=10 Listen minus frequency": [
+   0.271,
+   0.331
+  ],
+  "shown 70% or more": {
+   "share": 0.704,
+   "right": 0.822
+  },
+  "confusion": {
+   "C -> C": 7807,
+   "insect -> insect": 7038,
+   "B -> B": 4503,
+   "P. stenopterus -> P. stenopterus": 4468,
+   "R. sedulus -> R. sedulus": 3144,
+   "P. stenopterus -> B": 2497,
+   "B -> P. stenopterus": 1752,
+   "P. stenopterus -> insect": 1125,
+   "insect -> P. stenopterus": 939,
+   "B -> C": 750,
+   "C -> B": 439,
+   "insect -> B": 350,
+   "B -> insect": 335,
+   "C -> insect": 309,
+   "insect -> C": 287,
+   "C -> R. sedulus": 280,
+   "P. stenopterus -> C": 134,
+   "B -> R. sedulus": 100,
+   "C -> P. stenopterus": 85,
+   "P. stenopterus -> R. sedulus": 36,
+   "R. sedulus -> C": 26,
+   "R. sedulus -> P. stenopterus": 18,
+   "R. sedulus -> insect": 12,
+   "insect -> R. sedulus": 6
+  },
+  "k=20": {
+   "Listen": {
+    "mean": 0.749,
+    "BP1": 0.773,
+    "BP2": 0.775,
+    "BP3": 0.7
+   },
+   "measurements": {
+    "mean": 0.64,
+    "BP1": 0.611,
+    "BP2": 0.691,
+    "BP3": 0.617
+   },
+   "frequency": {
+    "mean": 0.554,
+    "BP1": 0.566,
+    "BP2": 0.635,
+    "BP3": 0.461
+   },
+   "Perch alone": {
+    "mean": 0.745,
+    "BP1": 0.769,
+    "BP2": 0.77,
+    "BP3": 0.696
+   }
+  },
+  "k=40": {
+   "Listen": {
+    "mean": 0.761,
+    "BP1": 0.789,
+    "BP2": 0.782,
+    "BP3": 0.711
+   },
+   "measurements": {
+    "mean": 0.682,
+    "BP1": 0.638,
+    "BP2": 0.73,
+    "BP3": 0.679
+   },
+   "frequency": {
+    "mean": 0.624,
+    "BP1": 0.63,
+    "BP2": 0.699,
+    "BP3": 0.544
+   },
+   "Perch alone": {
+    "mean": 0.755,
+    "BP1": 0.785,
+    "BP2": 0.777,
+    "BP3": 0.704
+   }
+  }
+ },
+ "bat or not": {
+  "n": {
+   "BP1": [
+    300,
+    300
+   ],
+   "BP2": [
+    300,
+    300
+   ],
+   "BP3": [
+    300,
+    300
+   ]
+  },
+  "10 labels": {
+   "Listen": {
+    "mean": 0.822,
+    "BP1": 0.844,
+    "BP2": 0.841,
+    "BP3": 0.781
+   },
+   "measurements": {
+    "mean": 0.723,
+    "BP1": 0.75,
+    "BP2": 0.705,
+    "BP3": 0.713
+   },
+   "frequency": {
+    "mean": 0.725,
+    "BP1": 0.755,
+    "BP2": 0.656,
+    "BP3": 0.764
+   },
+   "Perch alone": {
+    "mean": 0.819,
+    "BP1": 0.84,
+    "BP2": 0.84,
+    "BP3": 0.777
+   }
+  },
+  "25 labels": {
+   "Listen": {
+    "mean": 0.878,
+    "BP1": 0.901,
+    "BP2": 0.888,
+    "BP3": 0.846
+   },
+   "measurements": {
+    "mean": 0.781,
+    "BP1": 0.788,
+    "BP2": 0.781,
+    "BP3": 0.775
+   },
+   "frequency": {
+    "mean": 0.747,
+    "BP1": 0.731,
+    "BP2": 0.75,
+    "BP3": 0.761
+   },
+   "Perch alone": {
+    "mean": 0.874,
+    "BP1": 0.896,
+    "BP2": 0.886,
+    "BP3": 0.84
+   }
+  },
+  "50 labels": {
+   "Listen": {
+    "mean": 0.89,
+    "BP1": 0.904,
+    "BP2": 0.896,
+    "BP3": 0.87
+   },
+   "measurements": {
+    "mean": 0.788,
+    "BP1": 0.815,
+    "BP2": 0.785,
+    "BP3": 0.765
+   },
+   "frequency": {
+    "mean": 0.753,
+    "BP1": 0.758,
+    "BP2": 0.744,
+    "BP3": 0.757
+   },
+   "Perch alone": {
+    "mean": 0.886,
+    "BP1": 0.9,
+    "BP2": 0.895,
+    "BP3": 0.863
+   }
+  },
+  "100 labels": {
+   "Listen": {
+    "mean": 0.896,
+    "BP1": 0.903,
+    "BP2": 0.895,
+    "BP3": 0.89
+   },
+   "measurements": {
+    "mean": 0.801,
+    "BP1": 0.83,
+    "BP2": 0.782,
+    "BP3": 0.79
+   },
+   "frequency": {
+    "mean": 0.755,
+    "BP1": 0.758,
+    "BP2": 0.75,
+    "BP3": 0.757
+   },
+   "Perch alone": {
+    "mean": 0.892,
+    "BP1": 0.899,
+    "BP2": 0.894,
+    "BP3": 0.884
+   }
+  }
+ }
+}

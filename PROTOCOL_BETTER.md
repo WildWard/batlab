@@ -78,3 +78,15 @@ less often. By its own rule it does not go into Listen. This is a second look at
 - For every place, the choice is made on the other places: the candidate with the best share of right first suggestions among those that keep the species not named yet among the three buttons
   at most 5 points less often than today. If none does, Listen stays as it is there.
 - **It goes into Listen if** the result over all places gains at least 3 points (interval over places above zero) and loses at most 5 points for the species not named yet.
+
+## Test 24: frequency and sound together (added 30 December 2026, after Test 17 was read and before this run)
+
+**Why:** in Test 17 the plain call frequency, given a fair chance (`tools/jambi_rivals.py`: nearest neighbours on the measured frequency, 73% with 10 labels per class), was as good as Listen (70%). The rules of Test 17
+say what follows: frequency first, Perch for what it is better at. The two make different mistakes, so the natural step is to use both.
+
+- **One recipe, fixed now, no knobs:** Listen's own probabilities times a frequency rule, exactly candidate (4) of Test 19: for every species, how common a constant tone is among its known calls, and how far the measured frequency
+  lies from the middle of its known calls (Student t with 3 degrees of freedom, one common width for tones and one for sweeps, learned from the same training calls, 5% kept for surprises).
+- Calls are measured with the version of this evening, which no longer counts echoes as calls. That is a repair, found in these recordings while looking at pictures, not by trying scores. Listen's present recipe gets the same repair.
+- **Three situations:** (A) Kevin Darras's evenings, Test 17 part 2, 1 to 40 labels per class, same draws; (B) a new place with 0 to 3 named recordings per species, Test 21, 10 draws; (C) a new place without any label, the folds of Test 19.
+- **It goes into Listen if** in (A) with 10 labels it is at least 3 points better than Listen today and not worse at any of the three places, and in (B) and (C) not more than 1 point worse than Listen today.
+- In (A) the best simple rule is shown next to it, whatever comes out.

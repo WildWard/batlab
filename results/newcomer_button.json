@@ -1,0 +1,250 @@
+{
+ "places": 9,
+ "recordings": 424,
+ "picked for each place": {
+  "named x3, newcomer buttons": 9
+ },
+ "best over all places": "named x3, newcomer buttons",
+ "average gain, right first suggestion": [
+  0.035,
+  [
+   0.021,
+   0.053
+  ]
+ ],
+ "average change, species not named yet among the three": [
+  -0.027,
+  [
+   -0.053,
+   -0.013
+  ]
+ ],
+ "1 named": {
+  "right": {
+   "today": 0.496,
+   "picked": 0.557,
+   "difference, over places": [
+    0.044,
+    0.091
+   ]
+  },
+  "three": {
+   "today": 0.772,
+   "picked": 0.778,
+   "difference, over places": [
+    -0.006,
+    0.023
+   ]
+  },
+  "right, named": {
+   "today": 0.603,
+   "picked": 0.712,
+   "difference, over places": [
+    0.078,
+    0.146
+   ]
+  },
+  "three, named": {
+   "today": 0.877,
+   "picked": 0.903,
+   "difference, over places": [
+    0.003,
+    0.053
+   ]
+  },
+  "right, not named yet": {
+   "today": 0.247,
+   "picked": 0.208,
+   "difference, over places": [
+    -0.061,
+    -0.014
+   ]
+  },
+  "three, not named yet": {
+   "today": 0.545,
+   "picked": 0.515,
+   "difference, over places": [
+    -0.047,
+    -0.009
+   ]
+  },
+  "right when 70% or more is shown": {
+   "today": 0.729,
+   "picked": 0.761,
+   "difference, over places": [
+    0.001,
+    0.036
+   ]
+  },
+  "shown 70% or more": {
+   "today": 0.36,
+   "picked": 0.444,
+   "difference, over places": [
+    0.068,
+    0.111
+   ]
+  }
+ },
+ "2 named": {
+  "right": {
+   "today": 0.592,
+   "picked": 0.619,
+   "difference, over places": [
+    0.012,
+    0.039
+   ]
+  },
+  "three": {
+   "today": 0.801,
+   "picked": 0.803,
+   "difference, over places": [
+    -0.009,
+    0.014
+   ]
+  },
+  "right, named": {
+   "today": 0.751,
+   "picked": 0.811,
+   "difference, over places": [
+    0.034,
+    0.075
+   ]
+  },
+  "three, named": {
+   "today": 0.934,
+   "picked": 0.95,
+   "difference, over places": [
+    -0.001,
+    0.031
+   ]
+  },
+  "right, not named yet": {
+   "today": 0.239,
+   "picked": 0.198,
+   "difference, over places": [
+    -0.056,
+    -0.016
+   ]
+  },
+  "three, not named yet": {
+   "today": 0.526,
+   "picked": 0.497,
+   "difference, over places": [
+    -0.054,
+    -0.016
+   ]
+  },
+  "right when 70% or more is shown": {
+   "today": 0.795,
+   "picked": 0.808,
+   "difference, over places": [
+    0.005,
+    0.031
+   ]
+  },
+  "shown 70% or more": {
+   "today": 0.442,
+   "picked": 0.532,
+   "difference, over places": [
+    0.069,
+    0.118
+   ]
+  }
+ },
+ "3 named": {
+  "right": {
+   "today": 0.626,
+   "picked": 0.644,
+   "difference, over places": [
+    0.003,
+    0.037
+   ]
+  },
+  "three": {
+   "today": 0.813,
+   "picked": 0.809,
+   "difference, over places": [
+    -0.011,
+    0.01
+   ]
+  },
+  "right, named": {
+   "today": 0.812,
+   "picked": 0.854,
+   "difference, over places": [
+    0.022,
+    0.058
+   ]
+  },
+  "three, named": {
+   "today": 0.956,
+   "picked": 0.962,
+   "difference, over places": [
+    -0.003,
+    0.022
+   ]
+  },
+  "right, not named yet": {
+   "today": 0.221,
+   "picked": 0.187,
+   "difference, over places": [
+    -0.042,
+    -0.02
+   ]
+  },
+  "three, not named yet": {
+   "today": 0.515,
+   "picked": 0.491,
+   "difference, over places": [
+    -0.059,
+    -0.005
+   ]
+  },
+  "right when 70% or more is shown": {
+   "today": 0.813,
+   "picked": 0.822,
+   "difference, over places": [
+    -0.008,
+    0.021
+   ]
+  },
+  "shown 70% or more": {
+   "today": 0.51,
+   "picked": 0.592,
+   "difference, over places": [
+    0.066,
+    0.1
+   ]
+  }
+ },
+ "every candidate, with hindsight": {
+  "named x1, plain buttons": {
+   "right": 0.572,
+   "not named yet, among the three": 0.529
+  },
+  "named x3, newcomer buttons": {
+   "right": 0.606,
+   "not named yet, among the three": 0.501
+  },
+  "named x3, plain buttons": {
+   "right": 0.606,
+   "not named yet, among the three": 0.465
+  },
+  "named x10, newcomer buttons": {
+   "right": 0.622,
+   "not named yet, among the three": 0.437
+  },
+  "named x10, plain buttons": {
+   "right": 0.622,
+   "not named yet, among the three": 0.371
+  },
+  "named x30, newcomer buttons": {
+   "right": 0.625,
+   "not named yet, among the three": 0.403
+  },
+  "named x30, plain buttons": {
+   "right": 0.625,
+   "not named yet, among the three": 0.295
+  }
+ }
+}

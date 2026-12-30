@@ -1,0 +1,306 @@
+{
+ "places": 11,
+ "species": 44,
+ "recordings": 435,
+ "share of the test the library knows": 0.716,
+ "all": {
+  "library and labels, 0 named": {
+   "right": 0.313,
+   "over recordings": [
+    0.271,
+    0.359
+   ],
+   "over places": [
+    0.236,
+    0.487
+   ],
+   "among the first three": 0.575,
+   "right genus": 0.768,
+   "recordings": 435
+  },
+  "library and labels, 1 named": {
+   "right": 0.6,
+   "over recordings": [
+    0.567,
+    0.633
+   ],
+   "over places": [
+    0.556,
+    0.687
+   ],
+   "among the first three": 0.87,
+   "right genus": 0.861,
+   "recordings": 435
+  },
+  "library and labels, 2 named": {
+   "right": 0.724,
+   "over recordings": [
+    0.693,
+    0.757
+   ],
+   "over places": [
+    0.671,
+    0.804
+   ],
+   "among the first three": 0.921,
+   "right genus": 0.894,
+   "recordings": 435
+  },
+  "library and labels, 3 named": {
+   "right": 0.786,
+   "over recordings": [
+    0.755,
+    0.814
+   ],
+   "over places": [
+    0.737,
+    0.856
+   ],
+   "among the first three": 0.948,
+   "right genus": 0.913,
+   "recordings": 435
+  },
+  "labels alone, 1 named": {
+   "right": 0.688,
+   "over recordings": [
+    0.66,
+    0.716
+   ],
+   "over places": [
+    0.647,
+    0.775
+   ],
+   "among the first three": 0.932,
+   "right genus": 0.845,
+   "recordings": 423
+  },
+  "labels alone, 2 named": {
+   "right": 0.787,
+   "over recordings": [
+    0.759,
+    0.816
+   ],
+   "over places": [
+    0.738,
+    0.876
+   ],
+   "among the first three": 0.962,
+   "right genus": 0.897,
+   "recordings": 423
+  },
+  "labels alone, 3 named": {
+   "right": 0.823,
+   "over recordings": [
+    0.796,
+    0.852
+   ],
+   "over places": [
+    0.776,
+    0.896
+   ],
+   "among the first three": 0.975,
+   "right genus": 0.917,
+   "recordings": 423
+  }
+ },
+ "another day than the named ones": {
+  "library and labels, 0 named": {
+   "right": 0.264,
+   "over recordings": [
+    0.216,
+    0.318
+   ],
+   "over places": [
+    0.194,
+    0.37
+   ],
+   "among the first three": 0.541,
+   "right genus": 0.743,
+   "recordings": 292
+  },
+  "library and labels, 1 named": {
+   "right": 0.502,
+   "over recordings": [
+    0.456,
+    0.543
+   ],
+   "over places": [
+    0.459,
+    0.573
+   ],
+   "among the first three": 0.835,
+   "right genus": 0.831,
+   "recordings": 292
+  },
+  "library and labels, 2 named": {
+   "right": 0.631,
+   "over recordings": [
+    0.587,
+    0.674
+   ],
+   "over places": [
+    0.558,
+    0.709
+   ],
+   "among the first three": 0.901,
+   "right genus": 0.869,
+   "recordings": 292
+  },
+  "library and labels, 3 named": {
+   "right": 0.689,
+   "over recordings": [
+    0.644,
+    0.733
+   ],
+   "over places": [
+    0.615,
+    0.783
+   ],
+   "among the first three": 0.931,
+   "right genus": 0.884,
+   "recordings": 292
+  },
+  "labels alone, 1 named": {
+   "right": 0.616,
+   "over recordings": [
+    0.575,
+    0.654
+   ],
+   "over places": [
+    0.567,
+    0.76
+   ],
+   "among the first three": 0.882,
+   "right genus": 0.809,
+   "recordings": 291
+  },
+  "labels alone, 2 named": {
+   "right": 0.714,
+   "over recordings": [
+    0.675,
+    0.752
+   ],
+   "over places": [
+    0.657,
+    0.838
+   ],
+   "among the first three": 0.928,
+   "right genus": 0.867,
+   "recordings": 291
+  },
+  "labels alone, 3 named": {
+   "right": 0.731,
+   "over recordings": [
+    0.687,
+    0.769
+   ],
+   "over places": [
+    0.666,
+    0.855
+   ],
+   "among the first three": 0.933,
+   "right genus": 0.883,
+   "recordings": 291
+  }
+ },
+ "species the library knows": {
+  "library and labels, 0 named": {
+   "right": 0.406,
+   "over recordings": [
+    0.355,
+    0.457
+   ],
+   "over places": [
+    0.343,
+    0.563
+   ],
+   "among the first three": 0.746,
+   "right genus": 0.788,
+   "recordings": 335
+  },
+  "library and labels, 1 named": {
+   "right": 0.647,
+   "over recordings": [
+    0.607,
+    0.685
+   ],
+   "over places": [
+    0.6,
+    0.742
+   ],
+   "among the first three": 0.909,
+   "right genus": 0.847,
+   "recordings": 335
+  },
+  "library and labels, 2 named": {
+   "right": 0.746,
+   "over recordings": [
+    0.71,
+    0.781
+   ],
+   "over places": [
+    0.693,
+    0.827
+   ],
+   "among the first three": 0.934,
+   "right genus": 0.883,
+   "recordings": 335
+  },
+  "library and labels, 3 named": {
+   "right": 0.796,
+   "over recordings": [
+    0.761,
+    0.83
+   ],
+   "over places": [
+    0.746,
+    0.876
+   ],
+   "among the first three": 0.951,
+   "right genus": 0.904,
+   "recordings": 335
+  },
+  "labels alone, 1 named": {
+   "right": 0.677,
+   "over recordings": [
+    0.641,
+    0.709
+   ],
+   "over places": [
+    0.64,
+    0.768
+   ],
+   "among the first three": 0.927,
+   "right genus": 0.835,
+   "recordings": 323
+  },
+  "labels alone, 2 named": {
+   "right": 0.78,
+   "over recordings": [
+    0.749,
+    0.811
+   ],
+   "over places": [
+    0.732,
+    0.864
+   ],
+   "among the first three": 0.959,
+   "right genus": 0.89,
+   "recordings": 323
+  },
+  "labels alone, 3 named": {
+   "right": 0.812,
+   "over recordings": [
+    0.78,
+    0.843
+   ],
+   "over places": [
+    0.76,
+    0.892
+   ],
+   "among the first three": 0.974,
+   "right genus": 0.91,
+   "recordings": 323
+  }
+ }
+}

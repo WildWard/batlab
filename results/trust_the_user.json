@@ -1,0 +1,303 @@
+{
+ "places": 9,
+ "recordings": 424,
+ "species": 44,
+ "picked for each place": {
+  "weight 1, named x30": 9
+ },
+ "best over all places": [
+  1,
+  30
+ ],
+ "average gain over k = 1, 2, 3": {
+  "points": 0.057,
+  "over recordings": [
+   0.037,
+   0.076
+  ],
+  "over places": [
+   0.035,
+   0.109
+  ]
+ },
+ "1 named": {
+  "right": {
+   "today": 0.496,
+   "picked": 0.598,
+   "picked, over places": [
+    0.549,
+    0.766
+   ],
+   "difference, over places": [
+    0.077,
+    0.159
+   ]
+  },
+  "three": {
+   "today": 0.772,
+   "picked": 0.767,
+   "picked, over places": [
+    0.73,
+    0.883
+   ],
+   "difference, over places": [
+    -0.041,
+    0.063
+   ]
+  },
+  "right, named": {
+   "today": 0.603,
+   "picked": 0.805,
+   "picked, over places": [
+    0.754,
+    0.902
+   ],
+   "difference, over places": [
+    0.168,
+    0.241
+   ]
+  },
+  "right, not named yet": {
+   "today": 0.247,
+   "picked": 0.132,
+   "picked, over places": [
+    0.067,
+    0.354
+   ],
+   "difference, over places": [
+    -0.136,
+    -0.061
+   ]
+  },
+  "three, not named yet": {
+   "today": 0.545,
+   "picked": 0.306,
+   "picked, over places": [
+    0.243,
+    0.564
+   ],
+   "difference, over places": [
+    -0.38,
+    -0.085
+   ]
+  },
+  "right when 70% or more is shown": {
+   "today": 0.729,
+   "picked": 0.748,
+   "picked, over places": [
+    0.695,
+    0.854
+   ],
+   "difference, over places": [
+    -0.024,
+    0.086
+   ]
+  },
+  "shown 70% or more": {
+   "today": 0.36,
+   "picked": 0.562,
+   "picked, over places": [
+    0.511,
+    0.713
+   ],
+   "difference, over places": [
+    0.151,
+    0.271
+   ]
+  }
+ },
+ "2 named": {
+  "right": {
+   "today": 0.592,
+   "picked": 0.636,
+   "picked, over places": [
+    0.593,
+    0.774
+   ],
+   "difference, over places": [
+    0.02,
+    0.093
+   ]
+  },
+  "three": {
+   "today": 0.801,
+   "picked": 0.768,
+   "picked, over places": [
+    0.73,
+    0.887
+   ],
+   "difference, over places": [
+    -0.056,
+    0.028
+   ]
+  },
+  "right, named": {
+   "today": 0.751,
+   "picked": 0.867,
+   "picked, over places": [
+    0.826,
+    0.937
+   ],
+   "difference, over places": [
+    0.084,
+    0.152
+   ]
+  },
+  "right, not named yet": {
+   "today": 0.239,
+   "picked": 0.126,
+   "picked, over places": [
+    0.062,
+    0.354
+   ],
+   "difference, over places": [
+    -0.134,
+    -0.061
+   ]
+  },
+  "three, not named yet": {
+   "today": 0.526,
+   "picked": 0.29,
+   "picked, over places": [
+    0.225,
+    0.557
+   ],
+   "difference, over places": [
+    -0.357,
+    -0.1
+   ]
+  },
+  "right when 70% or more is shown": {
+   "today": 0.795,
+   "picked": 0.777,
+   "picked, over places": [
+    0.74,
+    0.855
+   ],
+   "difference, over places": [
+    -0.056,
+    0.054
+   ]
+  },
+  "shown 70% or more": {
+   "today": 0.442,
+   "picked": 0.638,
+   "picked, over places": [
+    0.58,
+    0.772
+   ],
+   "difference, over places": [
+    0.157,
+    0.26
+   ]
+  }
+ },
+ "3 named": {
+  "right": {
+   "today": 0.626,
+   "picked": 0.651,
+   "picked, over places": [
+    0.609,
+    0.776
+   ],
+   "difference, over places": [
+    0.004,
+    0.073
+   ]
+  },
+  "three": {
+   "today": 0.813,
+   "picked": 0.766,
+   "picked, over places": [
+    0.73,
+    0.887
+   ],
+   "difference, over places": [
+    -0.07,
+    0.015
+   ]
+  },
+  "right, named": {
+   "today": 0.812,
+   "picked": 0.891,
+   "picked, over places": [
+    0.853,
+    0.951
+   ],
+   "difference, over places": [
+    0.052,
+    0.117
+   ]
+  },
+  "right, not named yet": {
+   "today": 0.221,
+   "picked": 0.124,
+   "picked, over places": [
+    0.059,
+    0.352
+   ],
+   "difference, over places": [
+    -0.116,
+    -0.047
+   ]
+  },
+  "three, not named yet": {
+   "today": 0.515,
+   "picked": 0.287,
+   "picked, over places": [
+    0.222,
+    0.569
+   ],
+   "difference, over places": [
+    -0.338,
+    -0.107
+   ]
+  },
+  "right when 70% or more is shown": {
+   "today": 0.813,
+   "picked": 0.789,
+   "picked, over places": [
+    0.754,
+    0.866
+   ],
+   "difference, over places": [
+    -0.055,
+    0.031
+   ]
+  },
+  "shown 70% or more": {
+   "today": 0.51,
+   "picked": 0.681,
+   "picked, over places": [
+    0.636,
+    0.822
+   ],
+   "difference, over places": [
+    0.122,
+    0.232
+   ]
+  }
+ },
+ "every pair, with hindsight (average over k)": {
+  "weight 1, named x1": 0.572,
+  "weight 1, named x3": 0.61,
+  "weight 1, named x10": 0.625,
+  "weight 1, named x30": 0.629,
+  "weight 1, named x100": 0.622,
+  "weight 3, named x1": 0.572,
+  "weight 3, named x3": 0.606,
+  "weight 3, named x10": 0.622,
+  "weight 3, named x30": 0.625,
+  "weight 3, named x100": 0.619,
+  "weight 10, named x1": 0.568,
+  "weight 10, named x3": 0.601,
+  "weight 10, named x10": 0.617,
+  "weight 10, named x30": 0.621,
+  "weight 10, named x100": 0.616,
+  "weight 30, named x1": 0.558,
+  "weight 30, named x3": 0.595,
+  "weight 30, named x10": 0.613,
+  "weight 30, named x30": 0.62,
+  "weight 30, named x100": 0.617
+ }
+}

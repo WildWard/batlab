@@ -51,7 +51,8 @@ def embed_all():
     def jambi(it):
         f, i, _ = it
         if (f, i) in have: return have[f, i]
-        rec = recs.setdefault(f, detect.Recording(J.J / "audio" / f)); p = R[f]["passes"][i]; o = max(0.0, p[0] - .6)
+        if f not in recs: recs.clear(); recs[f] = detect.Recording(J.J / "audio" / f)      # one evening at a time, they are big
+        rec = recs[f]; p = R[f]["passes"][i]; o = max(0.0, p[0] - .6)
         return detect.pass_windows(rec.segment(o, p[1] + .6), detect.Pass(f, p[0], p[1], p[2], 0, p[3]), offset=o)
     run(rows, jambi, OUT, F=np.array([calls.feature_vector(R[f]["passes"][i][4]) for f, i, _ in rows], float), rows=json.dumps(rows))
     # the library: up to two passes with clean calls per recording
