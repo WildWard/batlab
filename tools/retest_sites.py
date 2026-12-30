@@ -1,7 +1,7 @@
 """Test 18: Tests 4 and 6 again, without their two mistakes.
 
 Test 4 said it used the same amount of data for one and for four sites. It did not: where a species had too few recordings at one site,
-copies of the same recording filled the gap. Test 6 split "unseen sites" by the text of the locality name, but many names lie next to each other.
+it simply trained on fewer of them. Test 6 split "unseen sites" by the text of the locality name, but many names lie next to each other.
 
 python tools/retest_sites.py embed    one Perch vector per recording of the 49-species set (mean of its 5 loudest windows)
 python tools/retest_sites.py measure  the calls of the same recordings, measured the way WildWard Listen does

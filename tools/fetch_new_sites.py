@@ -1,7 +1,7 @@
 """Grow a set with one recording from every site it doesn't cover yet, per species.
 
-Test 4 showed site variety is what improves accuracy at new sites, so this spends the data budget on
-new localities rather than more recordings from known ones. Starts from an existing set (files are
+Made in October, when Test 4 seemed to show that more sites help more than more recordings. That claim is withdrawn (Test 18).
+The script still does what it says: it spends the data budget on new localities rather than on more recordings from known ones. Starts from an existing set (files are
 hard-linked, not copied) and writes a new set. Same licence rules as fetch_chirovox.py.
 Usage: python tools/fetch_new_sites.py [base] [name] [budget_mb] [country ...]
 """

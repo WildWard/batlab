@@ -504,7 +504,7 @@ Five kinds: *P. stenopterus*, *R. sedulus*, the sound types B and C, and insects
 The chance that a marked bat pass is ranked above one of the others. An unmarked pass can be a bat nobody marked, so these are lower limits. The simple methods got the same fair chance as in part 2 (`tools/jambi_rivals_bat.py`), and here Listen stays ahead of all of them, at every number of answers.
 
 ### What we repaired because of these evenings
-- **Echoes counted as calls.** Listen saw 50 "calls" in a pass of 2.5 seconds, five times too many, most of them 1 to 3 ms long. Library recordings had hidden this.
+- **Echoes counted as calls.** In 1,792 marked bat passes it had counted typically 2.2 times as many calls as after the repair, and the typical call length went from 4.7 to 13.8 ms. Library recordings had hidden this. Nobody has counted calls by hand yet.
 - **Hiss first.** Passes without a clear call used to come first in the review, because Listen is least sure about them. Now they come last. "No clear call" alone already sets apart 62 to 69% of what has no bat mark, and 11 to 17% of the marked bats.
 - The numbers above are from the program as it was before these repairs. With the repaired measurements part 2 stays the same (70%).
 
