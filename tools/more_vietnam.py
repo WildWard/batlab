@@ -29,7 +29,10 @@ def speed():
         if np.isfinite(f[0]) and f[-1] == 1: tone[lib[str(u)]].append(f[0])
     fit = defaultdict(list); out = {}
     for n, m in enumerate(man):
-        p = NEW / m["file"]; m["rate"] = sf.info(str(p)).samplerate; note = metadata.read(p).get("time_expansion")
+        p = NEW / m["file"]
+        try: m["rate"] = sf.info(str(p)).samplerate
+        except sf.LibsndfileError: print("cannot be opened:", m["file"]); continue          # 10 files with a header of their own
+        note = metadata.read(p).get("time_expansion")
         k = 1 if m["rate"] >= 192000 else note or (10 if m["device_model"].strip().upper() in ("D240X", "D980") else 0); out[m["uid"]] = {"group": group(m), "rate": m["rate"], "times": k}
         if k and len(tone[m["taxon"]]) >= 3 and len(fit[group(m)]) < 40:
             s = calls.summarise(calls.measure_calls(load(p, str(m["rate"] * k // 1000)))) or {}
@@ -45,7 +48,7 @@ def embed_all():
     from listen import calls, embed
     from prepare_windows import call_windows, load
     S = json.loads((W / "more_speed.json").read_text(encoding="utf8")); good = {g for g, r in S["groups"].items() if r["middle"] and abs(r["middle"] - 1) <= .1 and r["within 10%"] >= .8}; print("groups with a sure speed:", good)
-    man = [m for m in json.loads((NEW / "manifest.json").read_text(encoding="utf8")) if "file" in m and S["files"][m["uid"]]["group"] in good and S["files"][m["uid"]]["times"]]; E, F, ids, t = [], [], [], time.time()
+    man = [m for m in json.loads((NEW / "manifest.json").read_text(encoding="utf8")) if "file" in m and m["uid"] in S["files"] and S["files"][m["uid"]]["group"] in good and S["files"][m["uid"]]["times"]]; E, F, ids, t = [], [], [], time.time()
     for n, m in enumerate(man, 1):
         v = S["files"][m["uid"]]; x = load(NEW / m["file"], str(v["rate"] * v["times"] // 1000)); w = call_windows(x, 5)
         if w: E.append(embed.embed(w).mean(0)); F.append(calls.feature_vector(calls.summarise(calls.measure_calls(x)) or {})); ids.append(m["uid"])

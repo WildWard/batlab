@@ -2,7 +2,7 @@
 
 python tools/fetch_more_vietnam.py      -> raw/Vietnam_2026-12-30.json, data/dataset/VN_more/*.wav with manifest.json (not public). Can be stopped and started again.
 
-For local, non-commercial tests only; the ChiroVox team knows of our work. One request at a time, with a pause. Before you run it, please ask them, and put your own name into UA in fetch_chirovox.py.
+For local, non-commercial tests only. One request at a time, with a pause. Before you run it, please ask them, and put your own name into UA in fetch_chirovox.py.
 """
 import json, re, time
 from pathlib import Path

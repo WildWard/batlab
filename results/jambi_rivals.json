@@ -204,5 +204,73 @@
    "BP2": 0.679,
    "BP3": 0.582
   }
+ },
+ "matched by time and pitch, k=10": {
+  "frequency, nearest class centre": {
+   "mean": 0.83,
+   "BP1": 0.87,
+   "BP2": 0.833,
+   "BP3": 0.786
+  },
+  "frequency, free regression": {
+   "mean": 0.828,
+   "BP1": 0.868,
+   "BP2": 0.84,
+   "BP3": 0.776
+  },
+  "frequency, bell curves": {
+   "mean": 0.826,
+   "BP1": 0.869,
+   "BP2": 0.834,
+   "BP3": 0.775
+  },
+  "frequency, nearest neighbours": {
+   "mean": 0.825,
+   "BP1": 0.869,
+   "BP2": 0.833,
+   "BP3": 0.773
+  },
+  "measurements, forest": {
+   "mean": 0.807,
+   "BP1": 0.845,
+   "BP2": 0.812,
+   "BP3": 0.764
+  },
+  "frequency, forest": {
+   "mean": 0.799,
+   "BP1": 0.847,
+   "BP2": 0.799,
+   "BP3": 0.751
+  },
+  "measurements, bell curves": {
+   "mean": 0.785,
+   "BP1": 0.82,
+   "BP2": 0.79,
+   "BP3": 0.743
+  },
+  "Listen": {
+   "mean": 0.741,
+   "BP1": 0.785,
+   "BP2": 0.774,
+   "BP3": 0.663
+  },
+  "measurements, free regression": {
+   "mean": 0.726,
+   "BP1": 0.759,
+   "BP2": 0.746,
+   "BP3": 0.673
+  },
+  "measurements, nearest class centre": {
+   "mean": 0.692,
+   "BP1": 0.707,
+   "BP2": 0.724,
+   "BP3": 0.645
+  },
+  "measurements, nearest neighbours": {
+   "mean": 0.679,
+   "BP1": 0.735,
+   "BP2": 0.689,
+   "BP3": 0.613
+  }
  }
 }

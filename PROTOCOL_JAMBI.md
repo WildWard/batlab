@@ -4,7 +4,7 @@
 
 **Question.** Listen promises two things to someone with a new survey: it finds the bat passes, and it learns the survey's bats from the
 labels the user gives. Both were only ever tested on short library recordings. Do they hold on real evenings in the field? The three places are
-oil palm plantations, not forest ([Darras et al. 2021](https://doi.org/10.1002/ece3.8356)) (description corrected on 30 December 2026, before the scores were computed).
+one oil palm plantation, at least 600 m apart, not forest ([Darras et al. 2021](https://doi.org/10.1002/ece3.8356)) (description corrected on 30 December 2026, the last time after the scores; the rules are unchanged).
 
 **Recordings.** ecoSound-web collection 34 (Jambi, Sumatra; Darras, Yusti, Ilham and colleagues; CC BY): 106 recordings, 45.3 hours, three
 places (BPC1 to BPC3), passive recorders and point counts, 192 kHz (two files at 352.8 kHz). 3,971 tags by three people. Nothing above 96 kHz can be heard in
