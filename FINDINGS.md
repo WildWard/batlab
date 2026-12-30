@@ -634,6 +634,39 @@ After Test 17 the natural step: multiply Listen's probabilities with a rule for 
 
 **Not adopted.** With five kinds and no library the pitch helps. With 47 species from other places it hurts: many species share a pitch, and the same species can call at another pitch in another region. The rule said it must not lose more than 1 point anywhere. Listen stays as it is, and shows the known pitches next to each call for the person who decides.
 
+## Test 25: does a bigger library help at new places? (30 December 2026, rules in [PROTOCOL_BETTER.md](PROTOCOL_BETTER.md); `tools/fetch_more_vietnam.py`, `tools/more_vietnam.py`) No gain seen overall
+
+In October our script had kept only recordings that ChiroVox lists with 384 or 500 kHz. This test goes back for the others from Vietnam. 712 of them have a sure name, 650 of those may be downloaded, and for **421** the recording speed is sure (Vu Dinh Thong 225, Neil M. Furey 157, Dai Fukui 33, Vuong Tan Tu 6). The rest stayed out, as the rules say: for their recordist and detector the bats with a constant tone did not land close enough to their known tone, or there was none to check it with. 416 are used, of 51 species, 30 of them new to the library.
+
+**Question 1: do they help?** The 488 test recordings of Test 18, each place once, the recipe of Listen 0.6.0. (Alone, the old library gets 44.3% here and 45.1% in Test 18, because here one place at a time is kept out, there several together, five times over.)
+
+| | Old library | With the added ones | Difference | 95% over recordings | over places |
+|---|---|---|---|---|---|
+| Species | 44.3% | 47.3% | +3.1 | -0.2 to +6.4 | -3.1 to +11.7 |
+| Genus | 80.9% | 80.7% | -0.2 | -2.3 to +2.0 | -2.3 to +2.7 |
+| Right one among three | 75.2% | 76.0% | +0.8 | -2.3 to +3.9 | -6.8 to +11.5 |
+
+**No gain by our rule.** The species score rises by the 3 points that were asked for, but the interval over places includes zero. With only as many recordings of each species as before (the control) the difference is +0.6 points.
+
+**Seen afterwards**, so an observation and not a test: all the added recordings are from Vietnam, and that is where they help.
+
+| Test places in | Recordings | Places | Old library | With the added ones | Difference | 95% over places |
+|---|---|---|---|---|---|---|
+| Vietnam | 259 | 6 | 51.4% | 60.2% | +8.9 | +0.0 to +17.1 |
+| Malaysia | 206 | 6 | 37.9% | 33.0% | -4.9 | -9.7 to -1.4 |
+| Indonesia | 23 | 3 | 21.7% | 30.4% | +8.7 | +0.0 to +11.1 |
+
+The largest step (41% to 63%) is at the places of one expedition near Hoa Binh in 2023. We checked it for a leak: the nearest added recording of the same species is usually more than 40 km away, by other people and at least nine years older. In Malaysia the added recordings hurt: more species to choose from, and none of them recorded there.
+
+**Question 2: what to expect at a new place now.** Every place, old and added, is the new one once: 899 recordings, 52 places. **56% species** (48-66 over places), 88% genus (84-92), 80% right among three (76-85). **This is not a step from 45 to 56%.** The test itself has changed: three quarters of it is now from Vietnam, where the library is big.
+
+| New places in | Recordings | Places | Species | Right species | Right genus | Right among three |
+|---|---|---|---|---|---|---|
+| Vietnam | 670 | 42 | 40 | 63% (53-72) | 92% (89-94) | 83% (78-89) |
+| Malaysia and Indonesia | 229 | 10 | 22 | 36% (29-41) | 78% (61-87) | 71% (54-77) |
+
+**What follows.** A library seems to help where it comes from. 416 recordings from Vietnam do less for a place in Borneo than three named recordings from the place itself (Test 21). Listen stays as it is. So build your library from the region you work in.
+
 ## The finished program: WildWard Listen 0.6.0 (30 December 2026, `tools/measure_library.py`, `tools/final_listen.py`)
 
 Nothing is chosen here. These are the recipes of Tests 18, 21 and 23 once more, with the measurements and the rule for named bats that go out with version 0.6.0. The sound is cut by our test scripts here, the five loudest windows of a recording and one answer per recording. With the app's own pass finder (up to two clear passes from each of 566 of these recordings) it comes out the same: 81% at places it knows, 47% at a new place with nothing named, 84% after three named recordings. Library recordings, 95% intervals over places.

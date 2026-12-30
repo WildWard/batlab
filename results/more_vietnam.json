@@ -1,0 +1,440 @@
+{
+ "old recordings": 590,
+ "added recordings": 421,
+ "added, at most 15 per species and place": 416,
+ "species in the added ones": 51,
+ "species only in the added ones": 30,
+ "added by": {
+  "Neil M. Furey": 157,
+  "Dai Fukui": 33,
+  "Vuong Tan Tu": 6,
+  "Vu Dinh Thong": 225
+ },
+ "question 1": {
+  "recordings": 488,
+  "species": 38,
+  "places": 15,
+  "A": {
+   "species": {
+    "value": 0.443,
+    "over recordings": [
+     0.398,
+     0.486
+    ],
+    "over places": [
+     0.377,
+     0.549
+    ]
+   },
+   "genus": {
+    "value": 0.809,
+    "over recordings": [
+     0.775,
+     0.844
+    ],
+    "over places": [
+     0.747,
+     0.86
+    ]
+   },
+   "among three": {
+    "value": 0.752,
+    "over recordings": [
+     0.711,
+     0.791
+    ],
+    "over places": [
+     0.668,
+     0.817
+    ]
+   }
+  },
+  "B": {
+   "species": {
+    "value": 0.473,
+    "over recordings": [
+     0.43,
+     0.516
+    ],
+    "over places": [
+     0.364,
+     0.6
+    ]
+   },
+   "genus": {
+    "value": 0.807,
+    "over recordings": [
+     0.773,
+     0.838
+    ],
+    "over places": [
+     0.755,
+     0.86
+    ]
+   },
+   "among three": {
+    "value": 0.76,
+    "over recordings": [
+     0.721,
+     0.797
+    ],
+    "over places": [
+     0.677,
+     0.831
+    ]
+   }
+  },
+  "same number": {
+   "species": {
+    "value": 0.449,
+    "over recordings": [
+     0.41,
+     0.49
+    ],
+    "over places": [
+     0.381,
+     0.557
+    ]
+   },
+   "genus": {
+    "value": 0.81,
+    "over recordings": [
+     0.776,
+     0.841
+    ],
+    "over places": [
+     0.748,
+     0.873
+    ]
+   },
+   "among three": {
+    "value": 0.749,
+    "over recordings": [
+     0.715,
+     0.784
+    ],
+    "over places": [
+     0.695,
+     0.814
+    ]
+   }
+  },
+  "B minus A": {
+   "species": {
+    "value": 0.031,
+    "over recordings": [
+     -0.002,
+     0.064
+    ],
+    "over places": [
+     -0.031,
+     0.117
+    ]
+   },
+   "genus": {
+    "value": -0.002,
+    "over recordings": [
+     -0.023,
+     0.02
+    ],
+    "over places": [
+     -0.023,
+     0.027
+    ]
+   },
+   "among three": {
+    "value": 0.008,
+    "over recordings": [
+     -0.023,
+     0.039
+    ],
+    "over places": [
+     -0.068,
+     0.115
+    ]
+   }
+  },
+  "same number minus A": {
+   "species": {
+    "value": 0.006,
+    "over recordings": [
+     -0.017,
+     0.029
+    ],
+    "over places": [
+     -0.011,
+     0.039
+    ]
+   },
+   "genus": {
+    "value": 0.0,
+    "over recordings": [
+     -0.016,
+     0.016
+    ],
+    "over places": [
+     -0.015,
+     0.025
+    ]
+   },
+   "among three": {
+    "value": -0.003,
+    "over recordings": [
+     -0.023,
+     0.016
+    ],
+    "over places": [
+     -0.038,
+     0.034
+    ]
+   }
+  },
+  "by place": {
+   "Indonesia/Anoa Camp, Buton Utara Nature Reserve": [
+    3,
+    0.0,
+    0.0
+   ],
+   "Indonesia/Kakenauwe Nature Reserve": [
+    9,
+    0.44,
+    0.56
+   ],
+   "Indonesia/Lapago Camp, Lambusango Wildlife Reserve": [
+    11,
+    0.09,
+    0.18
+   ],
+   "Malaysia/Bako National Park": [
+    12,
+    0.5,
+    0.5
+   ],
+   "Malaysia/Gading National Park, Headquaters": [
+    34,
+    0.44,
+    0.41
+   ],
+   "Malaysia/Gunung Mulu National Park": [
+    131,
+    0.36,
+    0.31
+   ],
+   "Malaysia/Moon Gate Forest": [
+    19,
+    0.53,
+    0.37
+   ],
+   "Malaysia/Mount Silabur Cave": [
+    4,
+    0.0,
+    0.0
+   ],
+   "Malaysia/Wind Cave Nature Reserve": [
+    6,
+    0.0,
+    0.0
+   ],
+   "Vietnam/": [
+    86,
+    0.41,
+    0.63
+   ],
+   "Vietnam/BIM-1": [
+    57,
+    0.35,
+    0.35
+   ],
+   "Vietnam/Mu Cang Chai NR, Gate to Heaven": [
+    17,
+    0.59,
+    0.59
+   ],
+   "Vietnam/Ngoc Son Ngoc Luong NR": [
+    37,
+    0.7,
+    0.7
+   ],
+   "Vietnam/Phia Oac NR": [
+    29,
+    0.72,
+    0.72
+   ],
+   "Vietnam/Xuan Lien NR": [
+    33,
+    0.64,
+    0.76
+   ]
+  }
+ },
+ "question 2": {
+  "recordings": 899,
+  "species": {
+   "value": 0.564,
+   "over recordings": [
+    0.532,
+    0.595
+   ],
+   "over places": [
+    0.479,
+    0.66
+   ]
+  },
+  "places": 52,
+  "genus": {
+   "value": 0.882,
+   "over recordings": [
+    0.861,
+    0.903
+   ],
+   "over places": [
+    0.844,
+    0.919
+   ]
+  },
+  "among three": {
+   "value": 0.803,
+   "over recordings": [
+    0.775,
+    0.829
+   ],
+   "over places": [
+    0.761,
+    0.849
+   ]
+  },
+  "old recordings only": 0.491,
+  "added recordings only": 0.672
+ },
+ "seen afterwards, by country": {
+  "Indonesia": {
+   "recordings": 23,
+   "places": 3,
+   "A": 0.217,
+   "B": 0.304,
+   "B minus A": {
+    "value": 0.087,
+    "over recordings": [
+     0.0,
+     0.217
+    ],
+    "over places": [
+     0.0,
+     0.111
+    ]
+   }
+  },
+  "Malaysia": {
+   "recordings": 206,
+   "places": 6,
+   "A": 0.379,
+   "B": 0.33,
+   "B minus A": {
+    "value": -0.049,
+    "over recordings": [
+     -0.092,
+     -0.005
+    ],
+    "over places": [
+     -0.097,
+     -0.014
+    ]
+   }
+  },
+  "Vietnam": {
+   "recordings": 259,
+   "places": 6,
+   "A": 0.514,
+   "B": 0.602,
+   "B minus A": {
+    "value": 0.089,
+    "over recordings": [
+     0.039,
+     0.139
+    ],
+    "over places": [
+     0.0,
+     0.171
+    ]
+   }
+  }
+ },
+ "question 2, by country": {
+  "Vietnam": {
+   "recordings": 670,
+   "places": 42,
+   "species": 40,
+   "right species": {
+    "value": 0.634,
+    "over recordings": [
+     0.597,
+     0.67
+    ],
+    "over places": [
+     0.526,
+     0.719
+    ]
+   },
+   "right genus": {
+    "value": 0.916,
+    "over recordings": [
+     0.894,
+     0.936
+    ],
+    "over places": [
+     0.891,
+     0.944
+    ]
+   },
+   "right among three": {
+    "value": 0.834,
+    "over recordings": [
+     0.806,
+     0.861
+    ],
+    "over places": [
+     0.785,
+     0.89
+    ]
+   }
+  },
+  "Malaysia and Indonesia": {
+   "recordings": 229,
+   "places": 10,
+   "species": 22,
+   "right species": {
+    "value": 0.358,
+    "over recordings": [
+     0.297,
+     0.419
+    ],
+    "over places": [
+     0.291,
+     0.414
+    ]
+   },
+   "right genus": {
+    "value": 0.782,
+    "over recordings": [
+     0.725,
+     0.834
+    ],
+    "over places": [
+     0.606,
+     0.867
+    ]
+   },
+   "right among three": {
+    "value": 0.712,
+    "over recordings": [
+     0.651,
+     0.769
+    ],
+    "over places": [
+     0.544,
+     0.768
+    ]
+   }
+  }
+ }
+}

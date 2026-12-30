@@ -116,7 +116,10 @@ def score():
     for w in V: out["question 1"][w] = {k: ci(V[w], pl, c) for c, k in enumerate(N)}
     for w in ("B", "same number"): out["question 1"][w + " minus A"] = {k: ci(V[w] - V["A"], pl, c) for c, k in enumerate(N)}
     out["question 1"]["by place"] = {str(p): [int((pl == p).sum()), round(float(V["A"][pl == p, 0].mean()), 2), round(float(V["B"][pl == p, 0].mean()), 2)] for p in sorted(set(pl))}
-    ids = sorted(by["all"]); pl = d["all_places"][ids]; v = np.array([np.mean(by["all"][i], 0) for i in ids]); out["question 2"] = {"recordings": len(ids), "species": len(set(d["y"][ids])), "places": len(set(pl.tolist())), **{k: ci(v, pl, c) for c, k in enumerate(N)}, "old recordings only": round(float(v[old[ids], 0].mean()), 3), "added recordings only": round(float(v[~old[ids], 0].mean()), 3)}
+    V_place, ids = pl, sorted(by["all"]); pl = d["all_places"][ids]; v = np.array([np.mean(by["all"][i], 0) for i in ids]); out["question 2"] = {"recordings": len(ids), "species": len(set(d["y"][ids])), "places": len(set(pl.tolist())), **{k: ci(v, pl, c) for c, k in enumerate(N)}, "old recordings only": round(float(v[old[ids], 0].mean()), 3), "added recordings only": round(float(v[~old[ids], 0].mean()), 3)}
+    # looked at after the result was known, so an observation and no test: where did the added recordings, all from Vietnam, help?
+    land = np.array([p.split("/")[0] for p in V_place]); out["seen afterwards, by country"] = {c: {"recordings": int((land == c).sum()), "places": len(set(V_place[land == c])), "A": round(float(V["A"][land == c, 0].mean()), 3), "B": round(float(V["B"][land == c, 0].mean()), 3), "B minus A": ci((V["B"] - V["A"])[land == c], V_place[land == c], 0)} for c in sorted(set(land))}
+    vn = np.array([d["pos"][i][0] > 8.3 for i in ids]) & np.array([102 < d["pos"][i][1] < 109.6 for i in ids]); out["question 2, by country"] = {c: {"recordings": int(w.sum()), "places": len(set(pl[w].tolist())), "species": len(set(d["y"][ids][w])), **{"right " + k: ci(v[w], pl[w], q) for q, k in enumerate(N)}} for c, w in (("Vietnam", vn), ("Malaysia and Indonesia", ~vn))}
     (ROOT / "results/more_vietnam.json").write_text(json.dumps(out, indent=1, ensure_ascii=False), encoding="utf8"); print(json.dumps(out, indent=1, ensure_ascii=False))
 
 
