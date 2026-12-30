@@ -1,0 +1,22 @@
+{
+ "recordings": 27,
+ "talking": 11,
+ "groups": 9,
+ "species": 9,
+ "groups_one_date": 6,
+ "calls_shape": {
+  "paired": 1.0,
+  "p": 0.003,
+  "null_mean": 0.475
+ },
+ "calls_perch": {
+  "paired": 0.947,
+  "p": 0.003,
+  "null_mean": 0.498
+ },
+ "gaps_perch": {
+  "paired": 0.579,
+  "p": 0.419,
+  "null_mean": 0.506
+ }
+}

@@ -2,17 +2,19 @@
 
 Every test we ran on recognising bats from their calls, in the order we ran them, with the ones that failed.
 
-> **Corrections of 30 December 2026.** A review of our own work found four mistakes. They are marked where they stand, and the old text is kept so anyone can see what changed.
+> **Corrections of 30 December 2026.** A review of our own work found four mistakes. What is withdrawn stays readable where it stands, struck through or marked.
 > 1. **Test 1:** six of the twelve files were read 16 times too slow. What it says about calls BatDetect2 "did not find" is withdrawn.
 > 2. **Tests 4 and 6:** the gain from more recording sites was not measured with the same amount of data. Repeated properly in Test 18.
-> 3. **Tests 3, 6, 9, 11 and 16:** many "unseen sites" lie close to a site used for training. How much that matters is in Test 18.
-> 4. **Tests 11 and 16:** the "real survey night" was a set of 48 library recordings with night-time file names. The first real evenings are in Test 17.
+> 3. **Tests 2, 3, 5, 6, 8, 9, 10, 11, 13, 15 (Southeast Asia) and 16:** "unseen sites" there means place names kept out of the training, and many of them lie close to a place that was used. How much that matters is in Test 18. (This one is not marked again in each test.)
+> 4. **Tests 11 and 16:** the "real survey night" was a set of 48 library recordings with night-time file names. The first real evenings, 45 hours from three oil palm plantation sites in Sumatra, are in Test 17 ([rules](PROTOCOL_JAMBI.md)): {T17}
+>
+> Smaller corrections of the same day, made in the text: how the twelve files of Test 1 are stored; the licence note; the number of bat species in the region; which ChiroVox species Tests 6 and 7 hold; the number of genera in Tests 7 and 10 (27 and 35, not 28 and 36), and what that mistake did to the genus scores (note under Test 6); one example in Test 8; the sample of Test 14; which set of Test 15 is mostly free flight; two numbers in Test 16. The older versions are in the history of this file.
 
 ## Test 1: BatDetect2 v1.3.1 (off the shelf) on Southeast Asian bats (2026-10-24) Partly withdrawn
 
-> **Correction, 30 December 2026.** Six of these twelve recordings are stored slowed down 16x, and BatDetect2 was run without being told so. The zeros in the table for *Rhinolophus creaghi*, *Miniopterus australis*, *Kerivoula hardwickii* and *Murina suilla* are our mistake, not a weakness of BatDetect2, and the remark about its 120 kHz ceiling does not follow from them. "0 of 12 species" was certain in advance, because the model only knows British species and never claimed more. What remains: it needs retraining before it can name bats of this region, as its authors say. We will repeat the test with the right settings or drop it.
+> **Correction, 30 December 2026.** Six of these twelve recordings are stored slowed down 16x, and BatDetect2 was run without being told so. The zeros in the table for *Hipposideros dyacorum*, *Rhinolophus creaghi*, *Miniopterus australis* and *Murina suilla* are our mistake, not a weakness of BatDetect2, and the remark about its 120 kHz ceiling does not follow from them. (*Kerivoula hardwickii* was read at the right speed, so its zero stands.) "0 of 12 species" was certain in advance, because the model only knows British species and never claimed more. What remains: it needs retraining before it can name bats of this region, as its authors say. We will repeat the test with the right settings or drop it.
 
-**Data:** 12 ChiroVox recordings from Malaysia, 6 genera, 2 each, real-time recordings at 384-500 kHz (`data/chirovox/manifest.json`). Several of these species also occur in the Philippines (Myotis horsfieldii, Myotis muricola, Miniopterus australis, Kerivoula hardwickii, Hipposideros bicolor).
+**Data:** 12 ChiroVox recordings from Malaysia, 6 genera, 2 each, recorded at 384-500 kHz, six of them stored slowed down 16x (`data/chirovox/manifest.json`). Several of these species also occur in the Philippines (Myotis horsfieldii, Myotis muricola, Miniopterus australis, Kerivoula hardwickii, Hipposideros bicolor).
 **Run:** `batdetect2 detect data/chirovox results/batdetect2 0.3` on CPU, 3.4 min.
 
 | Recording (true species) | Calls detected | BatDetect2's top guess |
@@ -29,13 +31,13 @@ Every test we ran on recognising bats from their calls, in the order we ran them
 | Myotis muricola | 25 | Myotis alcathoe (European) ❌ |
 
 **Result:**
-- It found calls in only **5 of 12** recordings, and **0 of 6** for the high-frequency horseshoe/leaf-nosed/bent-winged group (Rhinolophus, Hipposideros dyacorum, Miniopterus). This is consistent with its ~120 kHz ceiling.
-- Species names were **0 of 12 correct**. It only knows UK/European species, so every Asian bat gets a European label.
+- ~~It found calls in only **5 of 12** recordings, and **0 of 6** for the high-frequency horseshoe/leaf-nosed/bent-winged group (Rhinolophus, Hipposideros dyacorum, Miniopterus). This is consistent with its \~120 kHz ceiling.~~ Withdrawn, see the correction above.
+- ~~Species names were **0 of 12 correct**.~~ Certain in advance, see the correction above: it only knows UK/European species, so every Asian bat gets a European label.
 - The genus came out right only for the two Myotis.
 
-**Meaning:** the off-the-shelf tool cannot be used for Southeast Asian bats. That's the gap, now shown on real data and not just from papers.
+~~**Meaning:** the off-the-shelf tool cannot be used for Southeast Asian bats. That's the gap, now shown on real data and not just from papers.~~ Withdrawn. What remains is in the correction above.
 
-**Caveats:** this is a tiny sample at the default threshold of 0.3. Some hand-release recordings may be quiet. It still gives a clear direction.
+**Caveats:** this is a tiny sample at the default threshold of 0.3. Some hand-release recordings may be quiet. ~~It still gives a clear direction.~~ Withdrawn with the rest.
 
 ## Next tests
 1. Perch 2.0 embeddings: do calls of the same species cluster together? (needs a time-expansion / resampling check, since Perch was built for audible sound)
@@ -43,7 +45,7 @@ Every test we ran on recognising bats from their calls, in the order we ran them
 3. A simple custom classifier on ChiroVox Malaysia + Vietnam (non-commercial, local only, per the CC BY-NC-ND licence)
 
 ## Data licence
-ChiroVox recordings are CC BY-NC-ND 4.0: used locally and non-commercially, never redistributed. Cite: Görföl et al. 2022, *ChiroVox: a public library of bat calls*, PeerJ 10:e12445. Any commercial use (like paid wind-farm work later) needs the contributors' permission.
+Most ChiroVox recordings are CC BY-NC-ND 4.0 (480 of the 590 in Test 18; the other 110 are CC BY 4.0, all recorded by Neil M. Furey). We use them locally and non-commercially and never redistribute them. Cite: Görföl et al. 2022, *ChiroVox: a public library of bat calls*, PeerJ 10:e12445. Commercial use needs the contributors' permission.
 
 ## Test 2: Perch 2.0 embeddings vs a simple baseline, 21 Malaysian species (2026-10-24)
 
@@ -61,7 +63,7 @@ ChiroVox recordings are CC BY-NC-ND 4.0: used locally and non-commercially, neve
 **Honest caveat, the important one:** when the test is harder, never testing on a **site** seen in training (16 localities, grouped by locality), species accuracy drops to **36%** (still about 7x chance, 209 recordings). Part of the 74% comes from recordings at the same site sounding alike (same equipment, same environment, sometimes the same individuals). This is the known "models don't transfer between sites" problem from the literature (Tuia et al. 2022).
 
 **What it means:**
-1. The approach works (74% from tiny data), but reaching field-ready accuracy needs **recordings from many sites and devices**. That's exactly why partners with their own recordings matter, and the strongest argument in the pitch.
+1. The approach works (74% from tiny data), but accuracy falls at a new site. *(Corrected 30 December 2026: this line went on to say that field-ready accuracy needs "recordings from many sites and devices". Test 18 could not confirm that.)*
 2. Next technical steps: per-site normalisation, more windows per recording, data from Vietnam/Indonesia/Thailand in ChiroVox, and a small fine-tuned model if embeddings plateau.
 
 ## Correction: time-expanded files (2026-10-24, later the same day)
@@ -77,7 +79,7 @@ ChiroVox recordings are CC BY-NC-ND 4.0: used locally and non-commercially, neve
 | Baseline spectrum | 73% | 81% | 45% | 59% |
 | **Perch 2.0, time-expanded 12x** | **81%** | **92%** | **53%** | **84%** |
 
-Site normalisation (subtracting each site's mean embedding) made unseen-site accuracy worse (37% to 26-30% on the buggy run), because sites differ in species mix, so the site mean carries species information. The fix for unseen sites is more sites per species, not normalisation.
+Site normalisation (subtracting each site's mean embedding) made unseen-site accuracy worse (37% to 26-30% on the buggy run), because sites differ in species mix, so the site mean carries species information. *(Corrected 30 December 2026: this line went on to say "The fix for unseen sites is more sites per species, not normalisation". Test 18 could not confirm that.)*
 
 ## Test 3: many sites, three countries (2026-10-24, night)
 
@@ -90,13 +92,13 @@ Site normalisation (subtracting each site's mean embedding) made unseen-site acc
 
 95% confidence intervals (Wilson): species 73-82%, genus 87-94%, unseen-site species 56-67%, unseen-site genus 82-89%.
 
-The rise from 53% (Test 2) to 62% on unseen sites is suggestive but **not a fair comparison**: different species sets and datasets. The controlled test below is the real evidence.
+The rise from 53% (Test 2) to 62% on unseen sites is suggestive but **not a fair comparison**: different species sets and datasets. ~~The controlled test below is the real evidence.~~ Withdrawn, see Test 18.
 
 ## Test 4: controlled, does site variety help? (`tools/site_curve.py`) Withdrawn, see Test 18
 
-> **Correction, 30 December 2026.** The training sets did not hold the same amount of data. Where a species had fewer than four recordings at the chosen sites, the script filled up with copies of the same recording, so "1 site" mostly meant one or two different recordings and "4 sites" meant four. The gain below mixes variety with more data.
+> **Correction, 30 December 2026.** The training sets did not hold the same amount of data. Where a species had fewer than four recordings at the chosen sites, the script trained on fewer, and drew them with repeats, so "1 site" mostly meant one or two different recordings and "4 sites" meant four. The gain below mixes variety with more data.
 
-18 species with recordings from 5 or more sites. Each repeat holds out one site per species as the test, then trains on recordings from k other sites, always using the **same number of training recordings (4 per species)**, so only site variety changes. 40 repeats.
+18 species with recordings from 5 or more sites. Each repeat holds out one site per species as the test, then trains on recordings from k other sites, ~~always using the **same number of training recordings (4 per species)**, so only site variety changes~~. 40 repeats.
 
 | Training sites | Accuracy on the held-out site (mean, 95% range over repeats) |
 |---|---|
@@ -105,10 +107,10 @@ The rise from 53% (Test 2) to 62% on unseen sites is suggestive but **not a fair
 | 3 | 62% (46-79%) |
 | 4 | 65% (51-77%) |
 
-Paired on the same test, 4 sites vs 1: **+16 points (95% bootstrap CI +13 to +20), better in 90% of repeats.** Caveat: repeats share test sites, so the interval is somewhat optimistic; 18 species only.
+~~Paired on the same test, 4 sites vs 1: **+16 points (95% bootstrap CI +13 to +20), better in 90% of repeats.**~~ Withdrawn, see above. Caveat: repeats share test sites, so the interval is somewhat optimistic; 18 species only.
 
 ## Limits of all tests so far
-- **Coverage:** 91 of 390+ Southeast Asian species as of Test 7 (corrected). Species the model never heard get forced into the nearest known one; open-set detection is not done yet.
+- **Coverage:** 91 of more than 388 Southeast Asian bat species ([Yoh et al. 2022](https://doi.org/10.1016/j.ecolind.2022.108696)) as of Test 7 (corrected). Species the model never heard get forced into the nearest known one; open-set detection is not done yet.
 - **Recordings:** mostly hand-release or close-range library calls, cleaner than passive survey recordings.
 - **Sample size:** about ten recordings per species; per-species accuracy is very uncertain (roughly plus or minus 25 points).
 - **Next:** test on real passive survey nights with expert labels, from partners.
@@ -131,7 +133,7 @@ Leave-one-species-out on the 34-species multi-site set: train on every species b
 
 ## Test 6: 49 species, 85 sites, six countries searched (2026-10-25)
 
-**Data:** 595 ChiroVox recordings of 49 species, each recorded at 3 or more sites, **85 sites**. Countries searched: Malaysia, Vietnam, Indonesia, Cambodia, Thailand, Laos; only the first three had usable recordings. Same fetcher and pipeline as Test 3, no data cap (`fetch_multisite.py SEA_full 15 3 ...`). Some species have fewer than 15 recordings because ChiroVox holds fewer, some files are restricted or over 8 MB.
+**Data:** 595 ChiroVox recordings of 49 species that ChiroVox lists from 3 or more sites, **85 sites**. For five of them the files we could get come from only one or two (*Hipposideros kunzi, Miniopterus magnater, Rhinolophus microglobosus, R. lepidus, R. stheno*). Countries searched: Malaysia, Vietnam, Indonesia, Cambodia, Thailand, Laos; only the first three had usable recordings. Same fetcher and pipeline as Test 3, no data cap (`fetch_multisite.py SEA_full 15 3 ...`). Some species have fewer than 15 recordings because ChiroVox holds fewer, some files are restricted or over 8 MB.
 
 | Features | Species (49, chance 2%) | Genus | Species, unseen sites | Genus, unseen sites |
 |---|---|---|---|---|
@@ -140,15 +142,17 @@ Leave-one-species-out on the 34-species multi-site set: train on every species b
 
 Brackets: 95% Wilson intervals. With 15 more species, a harder task, accuracy held (unseen-site species 62% to 63%) or rose (species 78% to 83%). Genus on unseen sites dipped 86% to 82%, inside overlapping intervals.
 
-**Site variety (withdrawn, same mistake as Test 4, see Test 18) (Test 4 repeated, 23 species with 5+ sites, 30 repeats):** 1 site 49%, 2 sites 59%, 3 sites 62%, 4 sites 66%. Paired, 4 vs 1: **+18 points (95% CI +14 to +22), better in 93% of repeats.** The result from Test 4 holds on a larger species set.
+*(Added 30 December 2026: 25 of these recordings carry the genus "Rhinolophus " with a stray space at the end, as ChiroVox has it, and were counted as a genus of their own. So the genus scores of Tests 6, 7, 9 and 10 are too low, by about 4 points at unseen sites (Test 9 has 82%, Test 16 has 86% on the same recordings) and by less where places are mixed. The dip above probably comes from this too. Tests 11, 16 and 18 take the genus from the species name.)*
+
+**Site variety (withdrawn, same mistake as Test 4, see Test 18) (Test 4 repeated, 23 species with 5+ sites, 30 repeats):** 1 site 49%, 2 sites 59%, 3 sites 62%, 4 sites 66%. ~~Paired, 4 vs 1: **+18 points (95% CI +14 to +22), better in 93% of repeats.** The result from Test 4 holds on a larger species set.~~
 
 **Open set (Test 5 repeated):** AUROC 0.50 (top probability), 0.52 (centroid), 0.51 (nearest neighbours). Still chance; more species did not help.
 
-## Test 7: every species ChiroVox has, 102 species (2026-10-25)
+## Test 7: every species we could get from ChiroVox, 102 species (2026-10-25)
 
-**Data:** 888 recordings of **102 species in 28 genera**, 85 sites in Vietnam (534), Malaysia (305) and Indonesia (49): every species with usable real-time recordings, including those from only one or two sites (`fetch_multisite.py SEA_all 15 1 ...`). Uncertain IDs such as "Emballonura alecto/monticola" are skipped. 31 species have 15 recordings, 19 have only one or two.
+**Data:** 888 recordings of **102 species in 27 genera**, 85 sites in Vietnam (534), Malaysia (305) and Indonesia (49): every species with an open real-time recording under 8 MB, including those from only one or two sites (`fetch_multisite.py SEA_all 15 1 ...`). Uncertain IDs such as "Emballonura alecto/monticola" are skipped. 31 species have 15 recordings, 19 have only one or two.
 
-| Features | Species (102, chance 1%) | Genus (28) |
+| Features | Species (102, chance 1%) | Genus (27) |
 |---|---|---|
 | Baseline spectrum | 60% (57-64) | 62% |
 | **Perch 2.0, time-expanded 12x** | **77% (74-80)** | **90% (87-91)** |
@@ -158,6 +162,8 @@ Recording-level, 5-fold grouped by recording; 95% Wilson intervals. Species with
 Doubling the species from 49 to 102 cost about 6 points of species accuracy and nothing at genus level. Unseen-site numbers are reported on the 49-species set (Test 6), since species from one site can't be tested on a new site.
 
 **Correction (25 Oct 2026, evening):** the 102 "species" in Test 7 included 10 uncertain identifications ("cf." and "sp" labels such as *Rhinolophus cf. pusillus*, 33 recordings) and one species under two spellings (*Rhinolophus pearsoni* / *pearsonii*). With those removed and merged (`tools/clean_set.py`), the set is **91 confirmed species, 855 recordings, 85 sites: 78% species (95% CI 75-81) and 90% genus (87-91)**. The 49-species set behind Tests 6, 8 and 9 had no such labels and is unchanged. The fetcher now skips "cf.", "aff." and "sp" labels.
+
+*(Added 30 December 2026: 91 is not every confirmed species ChiroVox has. Its lists hold 116 for these three countries, 103 of them with real-time recordings at 384 or 500 kHz. For twelve of the 103 every file was restricted or over 8 MB; Test 10 added three of them.)*
 
 ## Test 8: unknown species from measured calls (`tools/measure_set.py`, `tools/open_set_calls.py`) Partly positive
 
@@ -175,7 +181,7 @@ AUROC; 0.5 is chance. Perch scores higher here than in Test 5 (0.52), so part of
 
 **The useful part: it depends on how distinct the newcomer's frequency is.** Hiding one constant-frequency species at a time (mean AUROC 0.66, 95% CI 0.58-0.73 over species):
 
-- **8 species calling at least 5% away from every other species in the library: mean AUROC 0.84** (e.g. *H. cineraceus* 0.94, *R. marshalli* 0.91, *R. microglobosus* 0.89, *H. coxi* 0.89)
+- **8 species calling at least 5% away from every other species in the library: mean AUROC 0.84** (e.g. *H. cineraceus* 0.94, *R. marshalli* 0.91, *H. coxi* 0.89, *H. galeritus* 0.87)
 - 17 species within 5% of another species: 0.57, near chance (e.g. *R. affinis* 0.35, *H. griffini* 0.28)
 
 **Meaning:** a horseshoe or leaf-nosed bat calling at a frequency that no species in the library uses can be flagged as "unusual, check this". That is how several cryptic Southeast Asian species were first noticed. A newcomer calling close to a known species can't be told apart this way.
@@ -210,11 +216,11 @@ Wrong answers drop from 36% (always naming a species) to **14%**. On Listen's 48
 
 ## Test 10: more sites from ChiroVox, and how far confidence can be trusted (2026-10-25, night)
 
-**More sites.** `tools/fetch_new_sites.py` added one recording from every site not yet covered for a species (118 recordings, mostly long files the earlier 8 MB limit skipped): 978 recordings, **106 sites**. Controlled comparison, the same old-set test recordings, 5-fold by site, 3 repeats: species at unseen sites **57.0% without the new-site recordings, 56.7% with them** (difference -0.3 points, 95% CI -1.4 to +0.8). No gain: the new recordings are spread across about 60 species, roughly two extra each. *(The comparison with Test 4 that stood here is withdrawn, see Test 18.)* More library recordings won't move accuracy much further; field survey data from partners is the next lever.
+**More sites.** `tools/fetch_new_sites.py` added one recording from every site not yet covered for a species (118 recordings, mostly long files the earlier 8 MB limit skipped): 978 recordings of 94 species, **106 sites**. Controlled comparison, the same old-set test recordings, 5-fold by site, 3 repeats: species at unseen sites **57.0% without the new-site recordings, 56.7% with them** (difference -0.3 points, 95% CI -1.4 to +0.8). No gain: the new recordings are spread across about 60 species, roughly two extra each. *(The comparison with Test 4 that stood here is withdrawn, see Test 18.)* More library recordings won't move accuracy much further; field survey data from partners is the next lever.
 
-**Wider region.** Adding 94 recordings from China, Taiwan, India and Bangladesh gives **122 species, 36 genera, 142 sites in seven countries** (1,072 recordings): 72% species and 87% genus. Lower than the 91-species set (78% / 90%) because the extra species mostly have one or two recordings, and a species with a single recording can never be right. The wider set matters for coverage, not accuracy.
+**Wider region.** Adding 94 recordings from China, Taiwan, India and Bangladesh gives **122 species, 35 genera, 142 sites in seven countries** (1,072 recordings; one of the 122 names is a subspecies, *Hipposideros armiger terasensis*): 72% species and 87% genus. Lower than the 91-species set (78% / 90%) because the extra species mostly have one or two recordings, and a species with a single recording can never be right. The wider set matters for coverage, not accuracy.
 
-**Can it be 99% sure?** At unseen sites (49-species set), species calls made at 95%+ confidence cover 29% of recordings and are right **92%** of the time; genus calls at 99%+ confidence are right **87%**. The model is overconfident at sites it hasn't heard: its percentages should be read as rankings, not probabilities, until they are calibrated on field data. No honest test here supports "99% accurate".
+**Can it be 99% sure?** At unseen sites (49-species set), species calls made at 95%+ confidence cover 29% of recordings and are right **92%** of the time; genus calls at 99%+ confidence are right **87%**. *(Corrected 30 December 2026: most of that error is the stray space described under Test 6. Repeated with the genus taken from the species name, it is 98%, for a third of the recordings. The next sentence holds for the species.)* The model is overconfident at sites it hasn't heard: its percentages should be read as rankings, not probabilities, until they are calibrated on field data. No honest test here supports "99% accurate".
 
 | Species called when confidence is at least | Share answered | Right |
 |---|---|---|
@@ -265,7 +271,7 @@ Calls separate the labels on unseen species; the background between them does no
 
 **What this does and doesn't show.** It shows a simple, explainable detector can tell distress calls from sonar on species it never saw, inside one setup. It shows nothing about meaning or language, and the difference is big enough for a person to see, so it isn't a hidden code.
 
-**Caveats:** 27 recordings and 9 species; one device and one recording team (Estók, Görföl, Vuong), three sites in Vietnam; 6 of 9 groups recorded on a single date; 23 of the 50 exact-match recordings (8 of 19 talking) dropped out for lack of clean gaps or loud events; all groups are from enclosures. Detector settings were tuned on this data, and it has never been run on passive survey nights, where talking is rare and false alarms are the real test. The spectrograms stay local (`results/`, not in the repo) because ChiroVox audio is CC BY-NC-ND.
+**Caveats:** 27 recordings and 9 species; one device and one recording team (Estók, Görföl, Vuong), three sites in Vietnam; 6 of 9 groups recorded on a single date; 23 of the 50 exact-match recordings (8 of 19 talking) dropped out for lack of clean gaps or loud events; all groups are from enclosures. Detector settings were tuned on this data, and it has never been run on passive survey nights, where talking is rare and false alarms are the real test. The spectrograms stay on our computer and are not in this repo, because ChiroVox audio is CC BY-NC-ND.
 
 ## Test 13: does the recording method change what the classifier hears? (2026-11-06, `tools/method_eval.py`) Yes: a library missing a method costs 5 to 18 points
 
@@ -292,7 +298,7 @@ A first run used a random control and showed gaps of +7 to +15, but it removed 2
 
 ## Test 14: Bulgaria to Hungary, a model trained in one country used in another (2026-11-06, `tools/fetch_europe.py`, `tools/cross_country.py`)
 
-First European test. ChiroVox has 333 Hungarian recordings (25 species, nearly all by Estók Péter on a Pettersson D500X, mostly free-flying bats) and 570 Bulgarian ones (24 species, three teams on M500, AudioMoth and Anabat Swift, all free-flying). Sample: up to 10 recordings per species and country, spread over sites; 197 Hungarian (25 species, 29 sites as 0.1 degree cells) and 177 Bulgarian (7 sites), 1.0 GB. Perch 2.0 + logistic regression, one answer per recording.
+First European test. ChiroVox has 333 Hungarian recordings (25 species, nearly all by Estók Péter on a Pettersson D500X, mostly free-flying bats) and 570 Bulgarian ones (24 species, three teams on M500, AudioMoth and Anabat Swift, all free-flying). Sample: up to 10 recordings per species and country (20 for *Barbastella barbastellus* in Hungary, from a first run with a higher limit), spread over sites; 197 Hungarian (25 species, 29 sites as 0.1 degree cells) and 177 Bulgarian (7 sites), 1.0 GB. Perch 2.0 + logistic regression, one answer per recording.
 
 | Setup | Species | Genus | Recordings |
 |---|---|---|---|
@@ -308,7 +314,7 @@ First European test. ChiroVox has 333 Hungarian recordings (25 species, nearly a
 - **Call type decides how well it travels**, as the ChiroVox paper predicts: horseshoe bats (constant frequency) 70% species and 100% genus; FM and QCF bats 33%.
 - **Recording method again** (Test 13): the Bulgarian library is all free-flying, and Hungarian free-flying recordings scored 39%, hand release 29%, hand held 10% (106, 28 and 10 recordings).
 - Per species it ranges from 10/10 (*Pipistrellus pipistrellus*, *Rhinolophus hipposideros*) and 9/10 (*Hypsugo savii*) to 0 (*Barbastella*, *Plecotus auritus*, *Eptesicus serotinus*, *Myotis daubentonii*).
-- **Detector artifact:** all 20 Hungarian *Barbastella* were called *R. hipposideros*, and *R. hipposideros* also absorbed *Plecotus* and *Nyctalus* errors. In the Bulgarian set *R. hipposideros* is the one species recorded mostly on an Anabat Swift (8 of 10), so it likely became the "unfamiliar microphone" class. Not proven, but it matches Test 12's device warning: one species per device in a library teaches the model the device.
+- **Detector artifact:** all 20 Hungarian *Barbastella* were called *R. hipposideros*, and *R. hipposideros* also absorbed *Plecotus* and *Nyctalus* errors. In the Bulgarian set *R. hipposideros* is the one species recorded mostly on an Anabat Swift (8 of 10), so it likely became the "unfamiliar microphone" class. Not proven, but it matches Test 12's device warning: one species per device in a library teaches the model the device. With 10 *Barbastella* like the other species, the 38% would be about 40%.
 
 **Caveats:** about 8 recordings per species per country; Hungary is essentially one recordist and one detector, so "unseen sites" there still share hands and microphone, and its 43% is if anything optimistic for other Hungarian teams; Bulgaria has only 7 sites; no confidence calibration or genus fallback applied here (Listen uses both).
 
@@ -345,15 +351,15 @@ Control for each: the same procedure with the method labels shuffled between rec
 
 The two variants that use the method to treat the sound differently (centre, weight) do nothing here either. The prior gains 0.8 points, and its shuffled control does not, so that small gain is real. But it is the species mix: in this library some species were only ever recorded one way, and the model learns that. On a survey night every recording has the same method, so that gain would not carry over. Free-flying recordings stay at 5 to 8% whatever is done (28 recordings).
 
-**What this means.** Knowing the method does not help when it is bolted on to a library that was not built for it. Two thirds of this set is one method (free flight), methods go with recordists and detectors, and the method field says nothing about open space or clutter, which is what the idea is really about. So Test 13 and Test 15 together say: the method matters (a library missing one loses 5 to 18 points), but a label alone does not buy that back. It needs reference calls recorded on purpose in each condition, with the conditions written down the same way every time. That is what the conditions form in WildWard Listen is for, and it is why Listen still does not use the conditions for identification.
+**What this means.** Knowing the method does not help when it is bolted on to a library that was not built for it. Two thirds of the European set is one method (free flight), and half of the Southeast Asian set another (enclosure), methods go with recordists and detectors, and the method field says nothing about open space or clutter, which is what the idea is really about. So Test 13 and Test 15 together say: the method matters (a library missing one loses 5 to 18 points), but a label alone does not buy that back. It needs reference calls recorded on purpose in each condition, with the conditions written down the same way every time. That is what the conditions form in WildWard Listen is for, and it is why Listen still does not use the conditions for identification.
 
 **Caveats:** small set (about 8 recordings per species and country); only the recording method was tested, not habitat or clutter, because ChiroVox rarely has those filled in; only three simple linear ways were tried, a model trained with the conditions as an input from the start could behave differently; the Southeast Asian base is 48% here because this is the wider 122-species set (Test 10); the 51% European base is a little higher than Test 14's 49% because both countries are in training and test here.
 
 ## Test 16: which species hold up at a new site, and does "answer only when sure" help? (2026-11-25, `tools/per_species.py`)
 
-Asked by Smilla Emneryd on the WILDLABS thread: the overall drop at unseen sites (78% to about 63%) says little to someone with a new survey; what matters is which species fall, and whether the tool can tell when not to answer. Both were sitting in data already on disk.
+Asked by Smilla Emneryd on the WILDLABS thread: the overall drop at unseen sites (83% to about 63% on the same 49 species) says little to someone with a new survey; what matters is which species fall, and whether the tool can tell when not to answer. Both were sitting in data already on disk.
 
-Set: the 49-species set of Test 6 (595 recordings, 85 sites). Unseen sites as before (5 folds grouped by site), repeated 5 times with the sites reshuffled, one answer per recording. 585 recordings of 47 species could be scored (the species must also be in the training fold), 2,932 answers in all. Two models on the same splits:
+Set: the 49-species set of Test 6 (595 recordings, 85 sites). Unseen sites as before (5 folds grouped by site), repeated 5 times with the sites reshuffled, one answer per recording. 590 recordings of 47 species were scored at least once (the species must also be in the training fold; 585 in the first split), 2,932 answers in all. Two models on the same splits:
 - **Perch test model** (the one behind the published 63%): 65% species, 86% genus here. A little above the published figure because the folds are cut on recordings here and on windows there.
 - **Listen's own classifier** as rebuilt in Test 11 (Perch plus measured call parameters): 63% species, 86% genus. This is what a user of the app gets, so the table below is this one. The Perch test model gives the same picture (`results/per_species_SEA_full.json` has both).
 
@@ -456,9 +462,9 @@ The same library set as Test 6, downloaded again: 590 recordings, 47 species, 85
 |---|---|---|---|---|---|
 | Any place, also places used in training | 590 | 82% (79-85) | 92% (90-94) | 82% (79-85) | 92% (90-94) |
 | Another place name (as in Test 6) | 590 | 62% (59-65) | 84% (81-86) | 60% (57-64) | 82% (80-85) |
-| **Another place, 5 km or more away** | 488 | **45% (41-49)** | **81% (77-84)** | 43% (39-47) | 80% (77-83) |
+| **Another place, 5 km or more away** (38 species) | 488 | **45% (41-49)** | **81% (77-84)** | 43% (39-47) | 80% (77-83) |
 
-By distance to the nearest training recording of the same species (Listen, first kind of split):
+By distance to the nearest training recording of the same species (Listen, the split by place name from the second row). The five repeats split differently, so a recording can count in more than one line:
 
 | Distance | Right species | Recordings |
 |---|---|---|
@@ -467,15 +473,20 @@ By distance to the nearest training recording of the same species (Listen, first
 | 5 to 100 km | 63% | 169 |
 | over 100 km | 40% | 211 |
 
-**So the 63% of Test 6 is not the number to expect somewhere new.** For the species it is about 45%, and it falls most when the nearest known recording of that species is more than 100 km away. The genus holds much better, around 80%. Guessing would give 2%. This is why Listen is built around the user's own recordings and not around a ready-made model.
+**So the 63% of Test 6 is not the number to expect somewhere new.** For the species it is about 45%, and it falls most when the nearest known recording of that species is more than 100 km away. The 5 km row covers 38 of the 47 species, because each of the other nine was recorded at one place only. Those nine are easy (right 86% of the time in Test 16, the other 38 species 59%), so about 4 to 5 of the 17 points of the fall come from leaving them out. The genus holds much better, around 80%; always answering *Hipposideros* would give 31%. Guessing the species would give 2%. This is why Listen is built around the user's own recordings and not around a ready-made model.
 
-**B. Are recordings from several places better than the same number from one place?** Test 4 said yes, by 16 to 18 points, but it filled gaps with copies. Repeated with 2 or 3 *different* recordings per species either way, tested at yet another place, 200 draws:
+**B. Are recordings from several places better than the same number from one place?** Test 4 said yes, by 16 to 18 points, but with one site it trained on fewer recordings than with four. Repeated with 2 or 3 *different* recordings per species either way, tested at yet another place, 200 draws:
 
 | Recordings per species | Species | All from one place | From as many places | Difference (range over draws) |
 |---|---|---|---|---|
 | 2 | 27 | 48% | 48% | -1 point (-17 to +15) |
 | 3 | 11 | 72% | 69% | -3 points (-26 to +15) |
 
-**No gain can be seen.** With so few recordings per species the test is weak, so this does not show that variety is useless. It shows that the +16 and +18 points came from more recordings, not from more places, and we take the claim back.
+**No gain can be seen.** With so few recordings per species the test is weak, so this does not show that variety is useless. The +16 and +18 points mixed more places with more recordings, so they are no evidence for variety, and we take the claim back.
 
-**Caveats:** joining names in chains can put places more than 5 km apart into one group. The new download is not exactly the set of October (590 recordings instead of 595, and some species have other recordings), which may explain part of the small differences to Test 6. Library recordings only.
+**Caveats:**
+- **Few places.** There are only 15, and three of them hold 274 of the 488 recordings scored at new places. The intervals in the table count recordings. Drawn over places, as in `tools/better_names.py`, they are wider: 39 to 54% for the species and 74 to 86% for the genus. A single new place can be further off: the 15 ran from 0% (3 recordings) to 75% (29 recordings) right species.
+- **What "places used in training" means.** In the first row, 64% of the test recordings have a recording of the same species, place and date in the training. It is the situation of a user who has already named part of a survey, not of someone who starts a new one.
+- **How places are joined.** Names are joined in chains, and a name like "cave" can stand for several caves, so one group can hold places more than 5 km apart. The widest is 62 km across. That makes the test harder, not easier.
+- **The recordings** are the same ones as in October, checked by ChiroVox number: 590 of the 595. The five missing ones belong to two species that came from one place each (*R. lepidus*, *R. stheno*). The number, species and place group of all 590 are in `results/recordings_test18.csv`. Library recordings only.
+- **The call measurements** behind the Listen rows are from before the constant-tone repair of the same afternoon; repeated with fixed folds, the row for new places gives 45.2% species and 81.1% genus with those, and 45.1% and 81.1% with the repaired ones.

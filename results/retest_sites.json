@@ -1,0 +1,143 @@
+{
+ "recordings": 590,
+ "species": 47,
+ "named places": 85,
+ "without coordinates": 0,
+ "places after joining names within 5 km": 15,
+ "sites mixed": {
+  "recordings": 590,
+  "species": 0.821,
+  "species_ci": [
+   0.794,
+   0.849
+  ],
+  "genus": 0.918,
+  "genus_ci": [
+   0.897,
+   0.938
+  ]
+ },
+ "new names (as in Test 6)": {
+  "recordings": 590,
+  "species": 0.603,
+  "species_ci": [
+   0.57,
+   0.638
+  ],
+  "genus": 0.824,
+  "genus_ci": [
+   0.796,
+   0.85
+  ]
+ },
+ "new names (as in Test 6), by distance to the nearest training recording of the same species": {
+  "5 to 100 km": {
+   "right": 0.594,
+   "recordings": 169
+  },
+  "over 100 km": {
+   "right": 0.385,
+   "recordings": 211
+  },
+  "1 to 5 km": {
+   "right": 0.643,
+   "recordings": 171
+  },
+  "under 1 km": {
+   "right": 0.763,
+   "recordings": 173
+  }
+ },
+ "new places, 5 km or more apart": {
+  "recordings": 488,
+  "species": 0.429,
+  "species_ci": [
+   0.39,
+   0.47
+  ],
+  "genus": 0.799,
+  "genus_ci": [
+   0.767,
+   0.831
+  ]
+ },
+ "sites mixed, Listen": {
+  "recordings": 590,
+  "species": 0.817,
+  "species_ci": [
+   0.787,
+   0.845
+  ],
+  "genus": 0.917,
+  "genus_ci": [
+   0.895,
+   0.937
+  ]
+ },
+ "new names (as in Test 6), Listen": {
+  "recordings": 590,
+  "species": 0.619,
+  "species_ci": [
+   0.585,
+   0.652
+  ],
+  "genus": 0.839,
+  "genus_ci": [
+   0.814,
+   0.864
+  ]
+ },
+ "new names (as in Test 6), Listen, by distance to the nearest training recording of the same species": {
+  "5 to 100 km": {
+   "right": 0.625,
+   "recordings": 169
+  },
+  "over 100 km": {
+   "right": 0.399,
+   "recordings": 211
+  },
+  "1 to 5 km": {
+   "right": 0.644,
+   "recordings": 171
+  },
+  "under 1 km": {
+   "right": 0.778,
+   "recordings": 173
+  }
+ },
+ "new places, 5 km or more apart, Listen": {
+  "recordings": 488,
+  "species": 0.449,
+  "species_ci": [
+   0.411,
+   0.49
+  ],
+  "genus": 0.806,
+  "genus_ci": [
+   0.773,
+   0.838
+  ]
+ },
+ "2 recordings: one place against 2 places": {
+  "species": 27,
+  "one place": 0.483,
+  "2 places": 0.475,
+  "gain": -0.007,
+  "range over draws": [
+   -0.171,
+   0.145
+  ],
+  "better in": 0.46
+ },
+ "3 recordings: one place against 3 places": {
+  "species": 11,
+  "one place": 0.721,
+  "3 places": 0.688,
+  "gain": -0.033,
+  "range over draws": [
+   -0.258,
+   0.152
+  ],
+  "better in": 0.33
+ }
+}

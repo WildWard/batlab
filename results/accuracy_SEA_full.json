@@ -1,0 +1,135 @@
+{
+ "perch": {
+  "n": 585,
+  "species_acc": 0.6376068376068376,
+  "genus_acc": 0.8153846153846154,
+  "conf0.5": {
+   "answered_species": 0.8,
+   "species_acc_when_answered": 0.7200854700854701,
+   "genus_fallback": 0.07008547008547009,
+   "genus_acc_fallback": 0.926829268292683,
+   "wrong_overall": 0.22905982905982905
+  },
+  "conf0.7": {
+   "answered_species": 0.5931623931623932,
+   "species_acc_when_answered": 0.7953890489913544,
+   "genus_fallback": 0.22564102564102564,
+   "genus_acc_fallback": 0.9393939393939394,
+   "wrong_overall": 0.13504273504273503
+  }
+ },
+ "calls": {
+  "n": 585,
+  "species_acc": 0.27863247863247864,
+  "genus_acc": 0.6547008547008547,
+  "conf0.5": {
+   "answered_species": 0.020512820512820513,
+   "species_acc_when_answered": 0.25,
+   "genus_fallback": 0.30085470085470084,
+   "genus_acc_fallback": 0.7613636363636364,
+   "wrong_overall": 0.08717948717948718
+  },
+  "conf0.7": {
+   "answered_species": 0.003418803418803419,
+   "species_acc_when_answered": 0.0,
+   "genus_fallback": 0.305982905982906,
+   "genus_acc_fallback": 0.7486033519553073,
+   "wrong_overall": 0.08034188034188035
+  }
+ },
+ "perch+calls x1": {
+  "n": 585,
+  "species_acc": 0.6358974358974359,
+  "genus_acc": 0.811965811965812,
+  "conf0.5": {
+   "answered_species": 0.8034188034188035,
+   "species_acc_when_answered": 0.7212765957446808,
+   "genus_fallback": 0.06153846153846154,
+   "genus_acc_fallback": 0.9444444444444444,
+   "wrong_overall": 0.22735042735042735
+  },
+  "conf0.7": {
+   "answered_species": 0.588034188034188,
+   "species_acc_when_answered": 0.7994186046511628,
+   "genus_fallback": 0.22564102564102564,
+   "genus_acc_fallback": 0.946969696969697,
+   "wrong_overall": 0.12991452991452992
+  }
+ },
+ "perch+calls x3": {
+  "n": 585,
+  "species_acc": 0.6307692307692307,
+  "genus_acc": 0.8136752136752137,
+  "conf0.5": {
+   "answered_species": 0.8034188034188035,
+   "species_acc_when_answered": 0.7191489361702128,
+   "genus_fallback": 0.06495726495726496,
+   "genus_acc_fallback": 0.9736842105263158,
+   "wrong_overall": 0.22735042735042735
+  },
+  "conf0.7": {
+   "answered_species": 0.5931623931623932,
+   "species_acc_when_answered": 0.792507204610951,
+   "genus_fallback": 0.2188034188034188,
+   "genus_acc_fallback": 0.9453125,
+   "wrong_overall": 0.13504273504273503
+  }
+ },
+ "perch+calls x10": {
+  "n": 585,
+  "species_acc": 0.6358974358974359,
+  "genus_acc": 0.8153846153846154,
+  "conf0.5": {
+   "answered_species": 0.8102564102564103,
+   "species_acc_when_answered": 0.7109704641350211,
+   "genus_fallback": 0.06666666666666667,
+   "genus_acc_fallback": 0.8974358974358975,
+   "wrong_overall": 0.24102564102564103
+  },
+  "conf0.7": {
+   "answered_species": 0.6017094017094017,
+   "species_acc_when_answered": 0.7897727272727273,
+   "genus_fallback": 0.21196581196581196,
+   "genus_acc_fallback": 0.9193548387096774,
+   "wrong_overall": 0.14358974358974358
+  }
+ },
+ "perch +aug": {
+  "n": 585,
+  "species_acc": 0.6410256410256411,
+  "genus_acc": 0.8102564102564103,
+  "conf0.5": {
+   "answered_species": 0.8461538461538461,
+   "species_acc_when_answered": 0.7090909090909091,
+   "genus_fallback": 0.05299145299145299,
+   "genus_acc_fallback": 0.9354838709677419,
+   "wrong_overall": 0.24957264957264957
+  },
+  "conf0.7": {
+   "answered_species": 0.6478632478632479,
+   "species_acc_when_answered": 0.7467018469656992,
+   "genus_fallback": 0.1794871794871795,
+   "genus_acc_fallback": 0.9619047619047619,
+   "wrong_overall": 0.17094017094017094
+  }
+ },
+ "perch+calls x3 +aug": {
+  "n": 585,
+  "species_acc": 0.6410256410256411,
+  "genus_acc": 0.8102564102564103,
+  "conf0.5": {
+   "answered_species": 0.8461538461538461,
+   "species_acc_when_answered": 0.7090909090909091,
+   "genus_fallback": 0.05641025641025641,
+   "genus_acc_fallback": 0.8787878787878788,
+   "wrong_overall": 0.252991452991453
+  },
+  "conf0.7": {
+   "answered_species": 0.6376068376068376,
+   "species_acc_when_answered": 0.7587131367292225,
+   "genus_fallback": 0.19316239316239317,
+   "genus_acc_fallback": 0.9469026548672567,
+   "wrong_overall": 0.1641025641025641
+  }
+ }
+}

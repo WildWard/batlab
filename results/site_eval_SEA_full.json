@@ -1,0 +1,14 @@
+{
+ "perch/species": 0.6346483704974271,
+ "perch/genus": 0.8210526315789474,
+ "perch + site centre/species": 0.42538593481989706,
+ "perch + site centre/genus": 0.6842105263157895,
+ "perch + site z-score/species": 0.42710120068610635,
+ "perch + site z-score/genus": 0.7017543859649122,
+ "baseline/species": 0.5111492281303602,
+ "baseline/genus": 0.5280701754385965,
+ "baseline + site centre/species": 0.27101200686106347,
+ "baseline + site centre/genus": 0.39649122807017545,
+ "perch+baseline + site centre/species": 0.4305317324185249,
+ "perch+baseline + site centre/genus": 0.6807017543859649
+}

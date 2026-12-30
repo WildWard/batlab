@@ -1,0 +1,109 @@
+{
+ "events": 1935,
+ "scan": [
+  {
+   "k": 2,
+   "silhouette": 0.252,
+   "null_mean": 0.234,
+   "null_max": 0.24,
+   "prediction_strength": 0.757
+  },
+  {
+   "k": 3,
+   "silhouette": 0.247,
+   "null_mean": 0.217,
+   "null_max": 0.224,
+   "prediction_strength": 0.505
+  },
+  {
+   "k": 4,
+   "silhouette": 0.208,
+   "null_mean": 0.181,
+   "null_max": 0.186,
+   "prediction_strength": 0.391
+  },
+  {
+   "k": 5,
+   "silhouette": 0.223,
+   "null_mean": 0.155,
+   "null_max": 0.169,
+   "prediction_strength": 0.356
+  },
+  {
+   "k": 6,
+   "silhouette": 0.225,
+   "null_mean": 0.147,
+   "null_max": 0.158,
+   "prediction_strength": 0.306
+  },
+  {
+   "k": 7,
+   "silhouette": 0.212,
+   "null_mean": 0.151,
+   "null_max": 0.155,
+   "prediction_strength": 0.323
+  },
+  {
+   "k": 8,
+   "silhouette": 0.206,
+   "null_mean": 0.139,
+   "null_max": 0.146,
+   "prediction_strength": 0.352
+  },
+  {
+   "k": 9,
+   "silhouette": 0.218,
+   "null_mean": 0.135,
+   "null_max": 0.14,
+   "prediction_strength": 0.304
+  },
+  {
+   "k": 10,
+   "silhouette": 0.224,
+   "null_mean": 0.132,
+   "null_max": 0.136,
+   "prediction_strength": 0.289
+  }
+ ],
+ "chosen_k": 2,
+ "types": [
+  {
+   "type": 0,
+   "events": 1217,
+   "species": 40,
+   "genera": 13,
+   "devices": {
+    "Anabat Walkabout": 8,
+    "Echo Meter Touch 2 Pro": 642,
+    "Echo Meter EM3+": 335,
+    "M500": 109,
+    "D1000X": 123
+   },
+   "dur_ms": 29.0,
+   "f_peak_khz": 79.5,
+   "range_khz": 6.4,
+   "turns": 0.0,
+   "harm": 0.52,
+   "flat": 0.01
+  },
+  {
+   "type": 1,
+   "events": 718,
+   "species": 41,
+   "genera": 13,
+   "devices": {
+    "Anabat Walkabout": 83,
+    "Echo Meter Touch 2 Pro": 166,
+    "Echo Meter EM3+": 115,
+    "M500": 140,
+    "D1000X": 214
+   },
+   "dur_ms": 133.0,
+   "f_peak_khz": 29.8,
+   "range_khz": 25.5,
+   "turns": 7.0,
+   "harm": 0.89,
+   "flat": 0.07
+  }
+ ]
+}

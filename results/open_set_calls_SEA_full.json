@@ -1,0 +1,144 @@
+{
+ "constant-frequency bats": {
+  "fchar": {
+   "auroc": 0.652,
+   "known_flagged_at_50pct": 0.296,
+   "n_unknown": 317,
+   "n_known": 7368
+  },
+  "calls": {
+   "auroc": 0.625,
+   "known_flagged_at_50pct": 0.359,
+   "n_unknown": 317,
+   "n_known": 7368
+  },
+  "perch": {
+   "auroc": 0.622,
+   "known_flagged_at_50pct": 0.325,
+   "n_unknown": 317,
+   "n_known": 7368
+  }
+ },
+ "all species": {
+  "fchar": {
+   "auroc": 0.568,
+   "known_flagged_at_50pct": 0.419,
+   "n_unknown": 583,
+   "n_known": 26235
+  },
+  "calls": {
+   "auroc": 0.611,
+   "known_flagged_at_50pct": 0.362,
+   "n_unknown": 583,
+   "n_known": 26235
+  },
+  "perch": {
+   "auroc": 0.609,
+   "known_flagged_at_50pct": 0.356,
+   "n_unknown": 583,
+   "n_known": 26235
+  }
+ },
+ "per_species_cf": {
+  "Aselliscus stoliczkanus": {
+   "nearest_species_gap": 0.0147,
+   "auroc": 0.452
+  },
+  "Hipposideros armiger": {
+   "nearest_species_gap": 0.0121,
+   "auroc": 0.547
+  },
+  "Hipposideros bicolor": {
+   "nearest_species_gap": 0.0227,
+   "auroc": 0.78
+  },
+  "Hipposideros cervinus": {
+   "nearest_species_gap": 0.0663,
+   "auroc": 0.799
+  },
+  "Hipposideros cineraceus": {
+   "nearest_species_gap": 0.1146,
+   "auroc": 0.935
+  },
+  "Hipposideros coxi": {
+   "nearest_species_gap": 0.1195,
+   "auroc": 0.894
+  },
+  "Hipposideros diadema": {
+   "nearest_species_gap": 0.012,
+   "auroc": 0.508
+  },
+  "Hipposideros dyacorum": {
+   "nearest_species_gap": 0.0238,
+   "auroc": 0.842
+  },
+  "Hipposideros galeritus": {
+   "nearest_species_gap": 0.0506,
+   "auroc": 0.868
+  },
+  "Hipposideros gentilis": {
+   "nearest_species_gap": 0.0149,
+   "auroc": 0.755
+  },
+  "Hipposideros griffini": {
+   "nearest_species_gap": 0.0095,
+   "auroc": 0.282
+  },
+  "Hipposideros kunzi": {
+   "nearest_species_gap": 0.0244,
+   "auroc": 0.5
+  },
+  "Hipposideros larvatus": {
+   "nearest_species_gap": 0.0091,
+   "auroc": 0.825
+  },
+  "Rhinolophus affinis": {
+   "nearest_species_gap": 0.0094,
+   "auroc": 0.348
+  },
+  "Rhinolophus borneensis": {
+   "nearest_species_gap": 0.0086,
+   "auroc": 0.566
+  },
+  "Rhinolophus chaseni": {
+   "nearest_species_gap": 0.0023,
+   "auroc": 0.419
+  },
+  "Rhinolophus creaghi": {
+   "nearest_species_gap": 0.0205,
+   "auroc": 0.544
+  },
+  "Rhinolophus marshalli": {
+   "nearest_species_gap": 0.1358,
+   "auroc": 0.914
+  },
+  "Rhinolophus microglobosus": {
+   "nearest_species_gap": 0.0477,
+   "auroc": 0.891
+  },
+  "Rhinolophus pearsonii": {
+   "nearest_species_gap": 0.1282,
+   "auroc": 0.863
+  },
+  "Rhinolophus philippinensis": {
+   "nearest_species_gap": 0.1188,
+   "auroc": 0.759
+  },
+  "Rhinolophus pusillus": {
+   "nearest_species_gap": 0.0072,
+   "auroc": 0.555
+  },
+  "Rhinolophus rex": {
+   "nearest_species_gap": 0.1349,
+   "auroc": 0.679
+  },
+  "Rhinolophus siamensis": {
+   "nearest_species_gap": 0.0323,
+   "auroc": 0.423
+  },
+  "Rhinolophus thomasi": {
+   "nearest_species_gap": 0.0023,
+   "auroc": 0.468
+  }
+ }
+}

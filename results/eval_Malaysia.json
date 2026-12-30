@@ -1,0 +1,90 @@
+{
+ "baseline/species": {
+  "window_acc": 0.6261682242990654,
+  "recording_acc": 0.729957805907173,
+  "n_recordings": 237,
+  "chance": 0.047619047619047616,
+  "per_class": {
+   "Chaerephon plicatus": 0.8333333333333334,
+   "Hipposideros bicolor": 0.75,
+   "Hipposideros cervinus": 0.5,
+   "Hipposideros coxi": 0.8333333333333334,
+   "Hipposideros diadema": 0.75,
+   "Hipposideros dyacorum": 0.75,
+   "Hipposideros galeritus": 0.75,
+   "Hipposideros kunzi": 1.0,
+   "Hipposideros larvatus": 0.6666666666666666,
+   "Kerivoula hardwickii": 0.5,
+   "Kerivoula minuta": 0.7,
+   "Kerivoula papillosa": 0.6666666666666666,
+   "Kerivoula pellucida": 0.25,
+   "Miniopterus australis": 0.9166666666666666,
+   "Myotis muricola": 0.4166666666666667,
+   "Nycteris tragata": 0.9166666666666666,
+   "Rhinolophus affinis": 0.9166666666666666,
+   "Rhinolophus borneensis": 0.75,
+   "Rhinolophus creaghi": 0.8333333333333334,
+   "Rhinolophus lepidus": 1.0,
+   "Rhinolophus philippinensis": 0.9166666666666666
+  }
+ },
+ "baseline/genus": {
+  "window_acc": 0.7336448598130841,
+  "recording_acc": 0.8059071729957806,
+  "n_recordings": 237,
+  "chance": 0.14285714285714285,
+  "per_class": {
+   "Chaerephon": 0.8333333333333334,
+   "Hipposideros": 0.8461538461538461,
+   "Kerivoula": 0.8043478260869565,
+   "Miniopterus": 0.9166666666666666,
+   "Myotis": 0.4166666666666667,
+   "Nycteris": 0.5833333333333334,
+   "Rhinolophus": 0.8461538461538461
+  }
+ },
+ "perch/species": {
+  "window_acc": 0.7364485981308411,
+  "recording_acc": 0.810126582278481,
+  "n_recordings": 237,
+  "chance": 0.047619047619047616,
+  "per_class": {
+   "Chaerephon plicatus": 1.0,
+   "Hipposideros bicolor": 0.8333333333333334,
+   "Hipposideros cervinus": 0.4166666666666667,
+   "Hipposideros coxi": 0.8333333333333334,
+   "Hipposideros diadema": 0.9166666666666666,
+   "Hipposideros dyacorum": 1.0,
+   "Hipposideros galeritus": 0.6666666666666666,
+   "Hipposideros kunzi": 0.7142857142857143,
+   "Hipposideros larvatus": 0.6666666666666666,
+   "Kerivoula hardwickii": 0.4166666666666667,
+   "Kerivoula minuta": 0.9,
+   "Kerivoula papillosa": 0.8333333333333334,
+   "Kerivoula pellucida": 0.6666666666666666,
+   "Miniopterus australis": 1.0,
+   "Myotis muricola": 0.75,
+   "Nycteris tragata": 0.9166666666666666,
+   "Rhinolophus affinis": 0.8333333333333334,
+   "Rhinolophus borneensis": 0.8333333333333334,
+   "Rhinolophus creaghi": 0.9166666666666666,
+   "Rhinolophus lepidus": 1.0,
+   "Rhinolophus philippinensis": 1.0
+  }
+ },
+ "perch/genus": {
+  "window_acc": 0.8794392523364486,
+  "recording_acc": 0.9240506329113924,
+  "n_recordings": 237,
+  "chance": 0.14285714285714285,
+  "per_class": {
+   "Chaerephon": 1.0,
+   "Hipposideros": 0.9560439560439561,
+   "Kerivoula": 0.8913043478260869,
+   "Miniopterus": 1.0,
+   "Myotis": 0.75,
+   "Nycteris": 0.9166666666666666,
+   "Rhinolophus": 0.9038461538461539
+  }
+ }
+}

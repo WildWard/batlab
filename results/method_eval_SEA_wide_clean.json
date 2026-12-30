@@ -1,0 +1,76 @@
+{
+ "A": {
+  "enclosure": [
+   0.4375,
+   480
+  ],
+  "free flight": [
+   0.03571428571428571,
+   28
+  ],
+  "hand held": [
+   0.5,
+   156
+  ],
+  "hand release": [
+   0.5714285714285714,
+   217
+  ]
+ },
+ "B": {
+  "hand release": {
+   "without": 0.4975845410628019,
+   "control": 0.6747181964573269,
+   "n": 621
+  },
+  "hand held": {
+   "without": 0.5057736720554272,
+   "control": 0.5519630484988453,
+   "n": 433
+  },
+  "enclosure": {
+   "without": 0.4287011807447775,
+   "control": 0.5467756584922797,
+   "n": 1101
+  },
+  "free flight": {
+   "without": 0.0,
+   "control": 0.0625,
+   "n": 80
+  }
+ },
+ "C": {
+  "D1000X": {
+   "accuracy": 0.7387033398821218,
+   "n": 509,
+   "majority": 0.7367387033398821,
+   "methods": {
+    "enclosure": 375,
+    "hand held": 70,
+    "hand release": 64
+   },
+   "sites": 35
+  },
+  "M500-384": {
+   "accuracy": 0.8894736842105263,
+   "n": 190,
+   "majority": 0.5157894736842106,
+   "methods": {
+    "enclosure": 98,
+    "hand release": 92
+   },
+   "sites": 68
+  },
+  "M500": {
+   "accuracy": 0.5,
+   "n": 82,
+   "majority": 0.6341463414634146,
+   "methods": {
+    "hand release": 52,
+    "enclosure": 12,
+    "hand held": 18
+   },
+   "sites": 21
+  }
+ }
+}

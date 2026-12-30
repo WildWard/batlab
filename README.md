@@ -2,7 +2,7 @@
 
 Open experiments in recognising **Southeast Asian bat species from their echolocation calls**, by [WildWard](https://wildward.github.io).
 
-Most free bat-call AI was trained on European and North American bats. This repo tests how those tools do on Asian bats, and tries a simple alternative: reuse Google's **Perch 2.0** (a bioacoustics model trained mostly on birds) by time-expanding ultrasonic calls into its hearing range, then train a small classifier on top.
+Most free bat-call AI was trained on European and North American bats. This repo tries a simple way to get further in Asia: reuse Google's **Perch 2.0** (a bioacoustics model trained mostly on birds; [its makers took all bat recordings out of the training data](https://arxiv.org/abs/2508.04665)) by time-expanding ultrasonic calls into its hearing range, then train a small classifier on top. The idea is not ours. [BattyBirdNET](https://github.com/rdz-oss/BattyBirdNET-Analyzer) did something similar with BirdNET, and [EarthChirp](https://ecoevorxiv.org/repository/view/13579/) (2026 preprint) slows insect and bat calls down for Perch 2.0 too. What we add are tests on Southeast Asian species at places the model has not heard.
 
 ## Results so far
 
@@ -12,23 +12,25 @@ Most free bat-call AI was trained on European and North American bats. This repo
 | Spectrum baseline + logistic regression | 237 recordings, 21 Malaysian species | 73% species / 81% genus |
 | **Perch 2.0 embeddings + logistic regression** | same | **81% species / 92% genus** |
 | Perch 2.0, tested on place names kept out of the training | same | 53% species / 84% genus |
-| **Perch 2.0, many sites** | 319 recordings, 34 species, 66 sites in Vietnam, Malaysia, Indonesia | **78% species (95% CI 73-82) / 91% genus (87-94); 62% (56-67) / 86% (82-89) at place names kept out of the training** |
-| **Perch 2.0, 49 species** | 595 recordings, 85 sites, each species at 3+ sites | **83% species (80-86) / 90% genus (87-92); 63% (59-67) / 82% (79-85) at place names kept out of the training** |
-| **Perch 2.0, 91 species** | 855 recordings, every confirmed ChiroVox species in Vietnam, Malaysia, Indonesia | **78% species (75-81) / 90% genus (87-91)** |
+| **Perch 2.0, many sites** | 319 recordings, 34 species, 66 place names in Vietnam, Malaysia, Indonesia | **78% species (95% CI 73-82) / 91% genus (87-94); 62% (56-67) / 86% (82-89) at place names kept out of the training** |
+| **Perch 2.0, 49 species** | 595 recordings, 85 place names, species that ChiroVox lists from 3 or more sites | **83% species (80-86) / 90% genus (87-92); 63% (59-67) / 82% (79-85) at place names kept out of the training** |
+| **Perch 2.0, 91 species** | 855 recordings, 91 of the 103 confirmed species that ChiroVox has real-time recordings of (384 or 500 kHz) from Vietnam, Malaysia and Indonesia | **78% species (75-81) / 90% genus (87-91)** |
 | Talking (distress) vs sonar, unseen species, matched species, site, method and device | 27 recordings, 9 species, one device | Call shape 1.00, Perch 0.95, background between calls 0.58 (chance 0.5); small set, no reliable call types found, details in Test 12 |
-| Recording method (Test 13): library missing one method vs a species-matched control | 1,072 recordings, 122 species, 142 sites | Hand release -18 points, flight tent or enclosure -12, hand held -5 on calls recorded that way |
-| **Europe, first test (Test 14): Hungary and Bulgaria** | 374 ChiroVox recordings, 28 species; about 8 per species and country | Train Bulgaria, test Hungary: 38% species / 57% genus (horseshoe bats 70%, FM and QCF bats 33%). Unseen Hungarian sites: 43% with Hungarian calls, **49% with Bulgarian calls added**. Far too little data for a real tool |
-| Telling the classifier the recording method (Test 15): three simple ways, each with a shuffled-label control | 339 European and 983 Southeast Asian recordings, unseen sites | No gain from the sound (within 1 point, intervals include zero). A species-mix prior adds 0.8 points in the Southeast Asian set only |
-| Per-species accuracy at unseen sites and "answer only when sure" (Test 16) | 585 recordings, 47 species, unseen sites, 5 repeats | 11 of 41 species right 80%+ of the time, 10 below 50%; pairs inside a genus swap. Answering only the surer half lifts Listen from 63% to 82% species and 86% to 98% genus, but a few species stay confidently wrong |
-| **Really new places (Test 18)**: 5 km or more from every training place | 488 recordings, 47 species, 15 places | **45% species (41-49) / 81% genus (77-84)** with Listen's own recipe. The number to expect somewhere new |
-| More places instead of more recordings (Test 18) | 2 or 3 recordings per species, 27 and 11 species | No gain seen. Tests 4 and 6 had said +16 and +18 points; that was a mistake and is withdrawn |
-<!-- t17 -->
+| Recording method (Test 13): library missing one method vs a species-matched control | 1,072 recordings, 122 species, 142 place names | Hand release -18 points, flight tent or enclosure -12, hand held -5 on calls recorded that way |
+| **Europe, first test (Test 14): Hungary and Bulgaria** | 374 ChiroVox recordings, 28 species; about 8 per species and country | Train Bulgaria, test Hungary: 38% species / 57% genus (horseshoe bats 70%, FM and QCF bats 33%). Hungarian map squares (0.1 degree) kept out of the training: 43% with Hungarian calls, **49% with Bulgarian calls added**. Far too little data for a real tool |
+| Telling the classifier the recording method (Test 15): three simple ways, each with a shuffled-label control | 339 European and 983 Southeast Asian recordings, place names (Europe: map squares of 0.1 degree) kept out of the training | No gain from the sound (within 1 point, intervals include zero). A species-mix prior adds 0.8 points in the Southeast Asian set only |
+| Per-species accuracy at place names kept out of the training, and "answer only when sure" (Test 16) | 590 recordings, 47 species, 5 repeats | 11 of 41 species right 80%+ of the time, 10 below 50%; pairs inside a genus swap. Answering only the surer half lifts Listen from 63% to 82% species and 86% to 98% genus, but a few species stay confidently wrong |
+| **Really new places (Test 18)**: 5 km or more from every training place | 488 recordings, 38 species, 15 places | **45% species (41-49) / 81% genus (77-84)** with Listen's own recipe. Counted over places instead of recordings the intervals are 39-54 and 74-86. The number to expect somewhere new |
+| More places instead of more recordings (Test 18) | 2 or 3 recordings per species, 27 and 11 species | No gain seen, in a weak test. Tests 4 and 6 had said +16 and +18 points; that was a mistake and is withdrawn |
+| **First real evenings (Test 17)** | 45 hours from three oil palm plantation sites in Jambi, Sumatra (Darras et al. 2021, CC BY) | {T17} |
 
-Scores are per recording (window predictions averaged), with cross-validation grouped by recording so no recording is used for both training and testing. Chance is 5% for species and 14% for genus.
+Scores are per recording (window predictions averaged), with cross-validation grouped by recording so no recording is used for both training and testing. Chance depends on the test. For the species it is 5% with 21 species, 3% with 34, 2% with 47 to 49 and 1% with 91. For the genus, always answering *Hipposideros* would get 38% in the Malaysian set and 29 to 31% in the sets of 47 and 49 species.
+
+**Rules first.** For Test 17 and for every test from 19 on, the rules (what is measured, and what counts as a success or a failure) were written down and saved in this repository before the run: [PROTOCOL_JAMBI.md](PROTOCOL_JAMBI.md) and [PROTOCOL_BETTER.md](PROTOCOL_BETTER.md). They are published together with the results, so the order rests on the dates of our own commits. Before the rules of Test 17 there was a small trial; the file describes it. The earlier tests have no such file.
 
 > **Correction, 24 Oct 2026:** 157 of the 237 recordings are stored in ChiroVox time-expanded (slowed 16x, saved at 24 kHz). The first version read them as real-time audio, which filtered most of their calls away. `prepare_windows.py` now uses the library's recorded sample rate. Every score went up; earlier numbers were 74% / 88% / 36%.
 
-**In short:** the method learns Southeast Asian species from about ten examples each. At places it knows it names about four in five recordings right. Somewhere new it names the genus right for about four in five and the species for fewer than half. So we do not offer a ready-made "name my bats" model: [WildWard Listen](https://github.com/WildWard/listen) learns from each user's own calls instead. Scope: 91 of 390+ Southeast Asian species, mostly clean close-range library recordings, about ten per species. The model cannot tell when it hears a species it was never shown. Details and caveats are in [FINDINGS.md](FINDINGS.md).
+**In short:** the method learns Southeast Asian species from about ten examples each. At places it knows it names about four in five recordings right. Somewhere new it names the genus right for about four in five and the species for fewer than half. So we do not offer a ready-made "name my bats" model: [WildWard Listen](https://github.com/WildWard/listen) learns from each user's own calls instead. Scope: these numbers come from 47 species, 38 of them at new places. The widest set from the region held 94 species (Test 10), out of the more than 388 bat species that live there ([Yoh et al. 2022](https://doi.org/10.1016/j.ecolind.2022.108696)). Nearly all are clean close-range library recordings of caught bats, at most 15 per species. The model cannot tell when it hears a species it was never shown. Details and caveats are in [FINDINGS.md](FINDINGS.md).
 
 ## How it works
 
@@ -47,21 +49,26 @@ Python 3.12, CPU only.
 python -m venv .venv
 .venv/Scripts/python -m pip install -r requirements.txt
 cd tools
-python fetch_dataset.py Malaysia 12 14
-python prepare_windows.py Malaysia 5
-python embed_perch.py Malaysia
-python evaluate.py Malaysia
+../.venv/Scripts/python fetch_dataset.py Malaysia 12 14
+../.venv/Scripts/python prepare_windows.py Malaysia 5
+../.venv/Scripts/python embed_perch.py Malaysia
+../.venv/Scripts/python evaluate.py Malaysia
 ```
+
+On Mac and Linux it is `.venv/bin/python` instead of `.venv/Scripts/python`.
 
 Perch 2.0 (CPU build) is downloaded from Kaggle with `kagglehub` on first use.
 
 ## Data and licences
 
 - **No audio is included in this repo.** ChiroVox recordings are mostly CC BY-NC-ND 4.0. They were used locally for non-commercial research and are not redistributed. If you use them, cite: Görföl T. et al. (2022) *ChiroVox: a public library of bat calls.* PeerJ 10:e12445, and respect each recording's licence. Commercial use needs the rights holders' permission.
+- **Test 17:** recordings and tags by Kevin Darras, Ellena Yusti, Ilham and colleagues, ecoSound-web collection 34, CC BY, described in [Darras et al. 2021](https://doi.org/10.1002/ece3.8356). They are not in this repo either.
+- **Result files:** `results/` holds the numbers behind most tests as small JSON files. In the names, `Malaysia` stands for Test 2, `SEA` for Tests 3 to 5, `SEA_full` for Tests 6, 8, 9 and 16, `SEA_all` for Test 7, `SEA_sites` for Test 10, `SEA_wide` for Tests 10, 13 and 15, `SEA_context` and `silence_control` for Test 12, `Europe` for Tests 14 and 15, and `retest_sites` for Test 18. The `site_curve` files belong to the withdrawn claim of Tests 4 and 6. `recordings_test18.csv` lists the 590 recordings of Test 18 by ChiroVox number, with the species and the place group (1 to 15).
+- **Not here:** pictures made from other people's recordings, the single answers behind Test 16 (one file over 1 MB, written by `tools/per_species.py`), and ChiroVox's own lists with dates and coordinates (`raw/`). The scripts of Tests 12 to 15 and of most tests from 18 on read those lists, so they do not run from this repo alone. Some scripts also need [Listen](https://github.com/WildWard/listen) next to this folder, under the name `wildward-listen`. For parts of Tests 9 and 10 and for the table of Test 11 no result file was kept.
 - Perch 2.0: Google DeepMind, see its model card on Kaggle for its licence.
 - BatDetect2: Mac Aodha et al., [github.com/macaodha/batdetect2](https://github.com/macaodha/batdetect2).
 - Code in this repo: MIT licence.
 
 ## Want to help?
 
-If you hold identified bat recordings from Southeast Asia, or you're tired of identifying calls by hand, we'd like to hear from you: **wildward.org@gmail.com**. The goal is a free, offline tool that researchers can train on their own species, and recordings from many sites are what it needs most.
+If you hold identified bat recordings from Southeast Asia, or you're tired of identifying calls by hand, we'd like to hear from you: **wildward.org@gmail.com**. The goal is a free, offline tool that researchers can train on their own species. What it needs most are identified recordings of bats flying free in the region.

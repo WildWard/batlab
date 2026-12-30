@@ -1,0 +1,153 @@
+{
+ "bg_to_hu": {
+  "n": 159,
+  "species": 0.37735849056603776,
+  "genus": 0.5723270440251572,
+  "species_n": 19,
+  "sure_share": 0.41509433962264153,
+  "sure_right": 0.6666666666666666
+ },
+ "bg_to_hu/CF (Rhinolophus)": {
+  "n": 20,
+  "species": 0.7,
+  "genus": 1.0,
+  "species_n": 2,
+  "sure_share": 0.6,
+  "sure_right": 1.0
+ },
+ "bg_to_hu/FM / QCF": {
+  "n": 139,
+  "species": 0.33093525179856115,
+  "genus": 0.5107913669064749,
+  "species_n": 17,
+  "sure_share": 0.38848920863309355,
+  "sure_right": 0.5925925925925926
+ },
+ "bg_to_hu/enclosure": {
+  "n": 15,
+  "species": 0.6666666666666666,
+  "genus": 1.0,
+  "species_n": 2,
+  "sure_share": 0.7333333333333333,
+  "sure_right": 0.9090909090909091
+ },
+ "bg_to_hu/free fly": {
+  "n": 106,
+  "species": 0.3867924528301887,
+  "genus": 0.5754716981132075,
+  "species_n": 15,
+  "sure_share": 0.44339622641509435,
+  "sure_right": 0.6382978723404256
+ },
+ "bg_to_hu/hand held": {
+  "n": 10,
+  "species": 0.1,
+  "genus": 0.1,
+  "species_n": 5,
+  "sure_share": 0.1,
+  "sure_right": 0.0
+ },
+ "bg_to_hu/hand release": {
+  "n": 28,
+  "species": 0.2857142857142857,
+  "genus": 0.5,
+  "species_n": 9,
+  "sure_share": 0.25,
+  "sure_right": 0.5714285714285714
+ },
+ "hu_only": {
+  "n": 197,
+  "species": 0.43147208121827413,
+  "genus": 0.6446700507614214,
+  "species_n": 25,
+  "sure_share": 0.49238578680203043,
+  "sure_right": 0.5876288659793815
+ },
+ "hu_only/shared": {
+  "n": 159,
+  "species": 0.4779874213836478,
+  "genus": 0.6666666666666666,
+  "species_n": 19,
+  "sure_share": 0.5157232704402516,
+  "sure_right": 0.6219512195121951
+ },
+ "hu_plus_bg": {
+  "n": 197,
+  "species": 0.4873096446700508,
+  "genus": 0.649746192893401,
+  "species_n": 25,
+  "sure_share": 0.49746192893401014,
+  "sure_right": 0.6836734693877551
+ },
+ "hu_plus_bg/shared": {
+  "n": 159,
+  "species": 0.5471698113207547,
+  "genus": 0.6666666666666666,
+  "species_n": 19,
+  "sure_share": 0.5157232704402516,
+  "sure_right": 0.7317073170731707
+ },
+ "bg_to_hu_per_species": {
+  "Barbastella barbastellus": "0/20",
+  "Eptesicus serotinus": "0/7",
+  "Hypsugo savii": "9/10",
+  "Miniopterus schreibersii": "1/10",
+  "Myotis bechsteinii": "1/10",
+  "Myotis brandtii": "0/3",
+  "Myotis daubentonii": "0/10",
+  "Myotis emarginatus": "4/4",
+  "Myotis myotis": "5/8",
+  "Myotis mystacinus": "0/3",
+  "Nyctalus lasiopterus": "4/9",
+  "Nyctalus leisleri": "1/5",
+  "Nyctalus noctula": "5/10",
+  "Pipistrellus pipistrellus": "10/10",
+  "Pipistrellus pygmaeus": "6/10",
+  "Plecotus auritus": "0/9",
+  "Rhinolophus ferrumequinum": "4/10",
+  "Rhinolophus hipposideros": "10/10",
+  "Vespertilio murinus": "0/1"
+ },
+ "bg_to_hu_confusions": [
+  [
+   "Barbastella barbastellus -> Rhinolophus hipposideros",
+   20
+  ],
+  [
+   "Miniopterus schreibersii -> Pipistrellus pipistrellus",
+   7
+  ],
+  [
+   "Plecotus auritus -> Rhinolophus hipposideros",
+   6
+  ],
+  [
+   "Rhinolophus ferrumequinum -> Rhinolophus hipposideros",
+   6
+  ],
+  [
+   "Eptesicus serotinus -> Myotis myotis",
+   4
+  ],
+  [
+   "Myotis bechsteinii -> Myotis mystacinus",
+   4
+  ],
+  [
+   "Myotis daubentonii -> Myotis bechsteinii",
+   4
+  ],
+  [
+   "Nyctalus lasiopterus -> Rhinolophus hipposideros",
+   4
+  ],
+  [
+   "Nyctalus noctula -> Nyctalus lasiopterus",
+   4
+  ],
+  [
+   "Nyctalus leisleri -> Myotis myotis",
+   3
+  ]
+ ]
+}

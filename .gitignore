@@ -1,5 +1,46 @@
 .venv/
 data/
 raw/
-results/
 __pycache__/
+
+# results/ is public file by file: only small files that hold nothing but our own numbers.
+# It stays closed for files over 1 MB, pictures and detections made from other people's recordings,
+# data copied from ChiroVox or the Red List, models trained on other people's recordings, and logs.
+results/*
+!results/accuracy_SEA_full.json
+!results/context_eval_Europe.json
+!results/context_eval_SEA_wide_clean.json
+!results/cross_country_Europe.json
+!results/eval_Malaysia.json
+!results/eval_SEA.json
+!results/eval_SEA_all.json
+!results/eval_SEA_all_clean.json
+!results/eval_SEA_full.json
+!results/eval_SEA_sites_clean.json
+!results/eval_SEA_wide_clean.json
+!results/method_eval_SEA_wide_clean.json
+!results/open_set_SEA.json
+!results/open_set_SEA_full.json
+!results/open_set_calls_SEA_full.json
+!results/per_species_SEA_full.json
+!results/per_species_ci_SEA_full.json
+!results/retest_sites.json
+!results/silence_control.json
+!results/site_curve_SEA.json
+!results/site_curve_SEA_full.json
+!results/site_eval_Malaysia.json
+!results/site_eval_SEA.json
+!results/site_eval_SEA_all_clean.json
+!results/site_eval_SEA_full.json
+!results/site_eval_SEA_sites_clean.json
+!results/social_paired_SEA_context.json
+!results/social_test_SEA_context.json
+!results/social_types_SEA_context.json
+!results/recordings_test18.csv
+# Tests 17 and 19 to 23: added together with their write-up
+!results/jambi_test.json
+!results/better_names.json
+!results/is_it_a_bat.json
+!results/name_a_few.json
+!results/trust_the_user.json
+!results/newcomer_button.json

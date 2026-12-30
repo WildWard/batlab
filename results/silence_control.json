@@ -1,0 +1,15 @@
+{
+ "recordings": 226,
+ "talking": 23,
+ "seconds_median": {
+  "talking": 2.1,
+  "sonar": 2.4
+ },
+ "duration_only_auroc": 0.51,
+ "gaps": {
+  "auroc": 0.872,
+  "exact_auroc": 0.639,
+  "exact_recordings": 27,
+  "exact_talking": 11
+ }
+}

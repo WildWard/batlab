@@ -1,0 +1,1187 @@
+{
+ "set": "SEA_full",
+ "repeats": 5,
+ "note": "unseen recording sites, 5 folds grouped by site; recall is over all (recording, repeat) pairs",
+ "perch": {
+  "species_accuracy": 0.6541609822646658,
+  "genus_accuracy": 0.8564120054570259,
+  "answers": 2932,
+  "per_species": [
+   {
+    "species": "Miniopterus magnater",
+    "recordings": 2,
+    "recall": 0.0,
+    "genus_recall": 0.0,
+    "answered_when_sure": 0.4,
+    "recall_when_sure": 0.0,
+    "mostly_mistaken_for": "Pipistrellus javanicus",
+    "share_of_errors": 1.0
+   },
+   {
+    "species": "Kerivoula hardwickii",
+    "recordings": 14,
+    "recall": 0.014285714285714285,
+    "genus_recall": 0.7857142857142857,
+    "answered_when_sure": 0.1,
+    "recall_when_sure": 0.0,
+    "mostly_mistaken_for": "Kerivoula papillosa",
+    "share_of_errors": 0.49
+   },
+   {
+    "species": "Glischropus tylopus",
+    "recordings": 8,
+    "recall": 0.025,
+    "genus_recall": 0.025,
+    "answered_when_sure": 0.17,
+    "recall_when_sure": 0.14285714285714285,
+    "mostly_mistaken_for": "Pipistrellus coromandra",
+    "share_of_errors": 0.41
+   },
+   {
+    "species": "Tylonycteris pachypus",
+    "recordings": 6,
+    "recall": 0.03333333333333333,
+    "genus_recall": 0.03333333333333333,
+    "answered_when_sure": 0.4,
+    "recall_when_sure": 0.0,
+    "mostly_mistaken_for": "Myotis ridleyi",
+    "share_of_errors": 0.34
+   },
+   {
+    "species": "Pipistrellus javanicus",
+    "recordings": 15,
+    "recall": 0.3333333333333333,
+    "genus_recall": 0.41333333333333333,
+    "answered_when_sure": 0.47,
+    "recall_when_sure": 0.2857142857142857,
+    "mostly_mistaken_for": "Scotophilus heathii",
+    "share_of_errors": 0.32
+   },
+   {
+    "species": "Hipposideros kunzi",
+    "recordings": 7,
+    "recall": 0.35714285714285715,
+    "genus_recall": 1.0,
+    "answered_when_sure": 0.46,
+    "recall_when_sure": 0.3076923076923077,
+    "mostly_mistaken_for": "Hipposideros gentilis",
+    "share_of_errors": 1.0
+   },
+   {
+    "species": "Murina cyclotis",
+    "recordings": 15,
+    "recall": 0.37333333333333335,
+    "genus_recall": 0.88,
+    "answered_when_sure": 0.56,
+    "recall_when_sure": 0.40476190476190477,
+    "mostly_mistaken_for": "Murina annamitica",
+    "share_of_errors": 0.47
+   },
+   {
+    "species": "Kerivoula pellucida",
+    "recordings": 15,
+    "recall": 0.38666666666666666,
+    "genus_recall": 0.9333333333333333,
+    "answered_when_sure": 0.15,
+    "recall_when_sure": 0.36363636363636365,
+    "mostly_mistaken_for": "Kerivoula hardwickii",
+    "share_of_errors": 0.67
+   },
+   {
+    "species": "Miniopterus australis",
+    "recordings": 15,
+    "recall": 0.4,
+    "genus_recall": 0.8,
+    "answered_when_sure": 0.15,
+    "recall_when_sure": 0.5454545454545454,
+    "mostly_mistaken_for": "Miniopterus pusillus",
+    "share_of_errors": 0.44
+   },
+   {
+    "species": "Pipistrellus coromandra",
+    "recordings": 13,
+    "recall": 0.4153846153846154,
+    "genus_recall": 0.47692307692307695,
+    "answered_when_sure": 0.25,
+    "recall_when_sure": 0.5625,
+    "mostly_mistaken_for": "Glischropus tylopus",
+    "share_of_errors": 0.55
+   },
+   {
+    "species": "Hipposideros galeritus",
+    "recordings": 15,
+    "recall": 0.48,
+    "genus_recall": 0.9333333333333333,
+    "answered_when_sure": 0.55,
+    "recall_when_sure": 0.5365853658536586,
+    "mostly_mistaken_for": "Hipposideros cervinus",
+    "share_of_errors": 0.59
+   },
+   {
+    "species": "Hipposideros cervinus",
+    "recordings": 15,
+    "recall": 0.5066666666666667,
+    "genus_recall": 0.9333333333333333,
+    "answered_when_sure": 0.24,
+    "recall_when_sure": 0.8888888888888888,
+    "mostly_mistaken_for": "Hipposideros galeritus",
+    "share_of_errors": 0.59
+   },
+   {
+    "species": "Hipposideros dyacorum",
+    "recordings": 15,
+    "recall": 0.5333333333333333,
+    "genus_recall": 0.92,
+    "answered_when_sure": 0.4,
+    "recall_when_sure": 0.8333333333333334,
+    "mostly_mistaken_for": "Hipposideros cineraceus",
+    "share_of_errors": 0.57
+   },
+   {
+    "species": "Myotis muricola",
+    "recordings": 15,
+    "recall": 0.5333333333333333,
+    "genus_recall": 0.68,
+    "answered_when_sure": 0.44,
+    "recall_when_sure": 0.6060606060606061,
+    "mostly_mistaken_for": "Tylonycteris pachypus",
+    "share_of_errors": 0.34
+   },
+   {
+    "species": "Hipposideros coxi",
+    "recordings": 14,
+    "recall": 0.5571428571428572,
+    "genus_recall": 0.7285714285714285,
+    "answered_when_sure": 0.3,
+    "recall_when_sure": 0.7619047619047619,
+    "mostly_mistaken_for": "Rhinolophus creaghi",
+    "share_of_errors": 0.35
+   },
+   {
+    "species": "Aselliscus stoliczkanus",
+    "recordings": 15,
+    "recall": 0.56,
+    "genus_recall": 0.49333333333333335,
+    "answered_when_sure": 0.32,
+    "recall_when_sure": 0.6666666666666666,
+    "mostly_mistaken_for": "Hipposideros cineraceus",
+    "share_of_errors": 0.58
+   },
+   {
+    "species": "Miniopterus pusillus",
+    "recordings": 5,
+    "recall": 0.6,
+    "genus_recall": 1.0,
+    "answered_when_sure": 0.7,
+    "recall_when_sure": 0.5,
+    "mostly_mistaken_for": "Miniopterus australis",
+    "share_of_errors": 1.0
+   },
+   {
+    "species": "Hipposideros bicolor",
+    "recordings": 15,
+    "recall": 0.64,
+    "genus_recall": 0.9333333333333333,
+    "answered_when_sure": 0.43,
+    "recall_when_sure": 0.65625,
+    "mostly_mistaken_for": "Hipposideros kunzi",
+    "share_of_errors": 0.37
+   },
+   {
+    "species": "Hipposideros diadema",
+    "recordings": 15,
+    "recall": 0.64,
+    "genus_recall": 0.9333333333333333,
+    "answered_when_sure": 0.36,
+    "recall_when_sure": 0.6296296296296297,
+    "mostly_mistaken_for": "Hipposideros armiger",
+    "share_of_errors": 0.44
+   },
+   {
+    "species": "Hipposideros gentilis",
+    "recordings": 15,
+    "recall": 0.64,
+    "genus_recall": 0.8,
+    "answered_when_sure": 0.56,
+    "recall_when_sure": 0.8333333333333334,
+    "mostly_mistaken_for": "Aselliscus stoliczkanus",
+    "share_of_errors": 0.37
+   },
+   {
+    "species": "Hipposideros larvatus",
+    "recordings": 15,
+    "recall": 0.64,
+    "genus_recall": 0.96,
+    "answered_when_sure": 0.68,
+    "recall_when_sure": 0.7254901960784313,
+    "mostly_mistaken_for": "Hipposideros galeritus",
+    "share_of_errors": 0.74
+   },
+   {
+    "species": "Rhinolophus pusillus",
+    "recordings": 15,
+    "recall": 0.64,
+    "genus_recall": 0.96,
+    "answered_when_sure": 0.79,
+    "recall_when_sure": 0.6779661016949152,
+    "mostly_mistaken_for": "Rhinolophus lepidus",
+    "share_of_errors": 0.89
+   },
+   {
+    "species": "Murina feae",
+    "recordings": 10,
+    "recall": 0.66,
+    "genus_recall": 0.88,
+    "answered_when_sure": 0.38,
+    "recall_when_sure": 0.7894736842105263,
+    "mostly_mistaken_for": "Murina cyclotis",
+    "share_of_errors": 0.59
+   },
+   {
+    "species": "Rhinolophus borneensis",
+    "recordings": 15,
+    "recall": 0.6666666666666666,
+    "genus_recall": 0.8,
+    "answered_when_sure": 0.53,
+    "recall_when_sure": 0.85,
+    "mostly_mistaken_for": "Hipposideros cervinus",
+    "share_of_errors": 0.6
+   },
+   {
+    "species": "Myotis ridleyi",
+    "recordings": 5,
+    "recall": 0.68,
+    "genus_recall": 1.0,
+    "answered_when_sure": 0.32,
+    "recall_when_sure": 1.0,
+    "mostly_mistaken_for": "Myotis muricola",
+    "share_of_errors": 0.88
+   },
+   {
+    "species": "Kerivoula papillosa",
+    "recordings": 15,
+    "recall": 0.6933333333333334,
+    "genus_recall": 0.8133333333333334,
+    "answered_when_sure": 0.25,
+    "recall_when_sure": 1.0,
+    "mostly_mistaken_for": "Kerivoula hardwickii",
+    "share_of_errors": 0.35
+   },
+   {
+    "species": "Rhinolophus siamensis",
+    "recordings": 8,
+    "recall": 0.7,
+    "genus_recall": 1.0,
+    "answered_when_sure": 0.38,
+    "recall_when_sure": 1.0,
+    "mostly_mistaken_for": "Rhinolophus creaghi",
+    "share_of_errors": 0.83
+   },
+   {
+    "species": "Hipposideros armiger",
+    "recordings": 15,
+    "recall": 0.7066666666666667,
+    "genus_recall": 1.0,
+    "answered_when_sure": 0.55,
+    "recall_when_sure": 0.8780487804878049,
+    "mostly_mistaken_for": "Hipposideros diadema",
+    "share_of_errors": 0.77
+   },
+   {
+    "species": "Rhinolophus thomasi",
+    "recordings": 15,
+    "recall": 0.7066666666666667,
+    "genus_recall": 0.92,
+    "answered_when_sure": 0.4,
+    "recall_when_sure": 0.9666666666666667,
+    "mostly_mistaken_for": "Rhinolophus affinis",
+    "share_of_errors": 0.45
+   },
+   {
+    "species": "Rhinolophus rex",
+    "recordings": 9,
+    "recall": 0.7111111111111111,
+    "genus_recall": 1.0,
+    "answered_when_sure": 0.31,
+    "recall_when_sure": 1.0,
+    "mostly_mistaken_for": "Rhinolophus philippinensis",
+    "share_of_errors": 1.0
+   },
+   {
+    "species": "Rhinolophus affinis",
+    "recordings": 15,
+    "recall": 0.72,
+    "genus_recall": 1.0,
+    "answered_when_sure": 0.45,
+    "recall_when_sure": 0.9117647058823529,
+    "mostly_mistaken_for": "Rhinolophus creaghi",
+    "share_of_errors": 0.57
+   },
+   {
+    "species": "Murina annamitica",
+    "recordings": 13,
+    "recall": 0.7384615384615385,
+    "genus_recall": 0.9692307692307692,
+    "answered_when_sure": 0.45,
+    "recall_when_sure": 0.7931034482758621,
+    "mostly_mistaken_for": "Murina cyclotis",
+    "share_of_errors": 0.53
+   },
+   {
+    "species": "Scotophilus kuhlii",
+    "recordings": 15,
+    "recall": 0.7733333333333333,
+    "genus_recall": 0.92,
+    "answered_when_sure": 0.56,
+    "recall_when_sure": 0.7857142857142857,
+    "mostly_mistaken_for": "Scotophilus heathii",
+    "share_of_errors": 0.65
+   },
+   {
+    "species": "Megaderma spasma",
+    "recordings": 9,
+    "recall": 0.7777777777777778,
+    "genus_recall": 0.7555555555555555,
+    "answered_when_sure": 0.53,
+    "recall_when_sure": 1.0,
+    "mostly_mistaken_for": "Miniopterus australis",
+    "share_of_errors": 0.5
+   },
+   {
+    "species": "Rhinolophus chaseni",
+    "recordings": 6,
+    "recall": 0.7916666666666666,
+    "genus_recall": 1.0,
+    "answered_when_sure": 0.5,
+    "recall_when_sure": 1.0,
+    "mostly_mistaken_for": "Rhinolophus borneensis",
+    "share_of_errors": 0.6
+   },
+   {
+    "species": "Myotis alticraniatus",
+    "recordings": 9,
+    "recall": 0.8,
+    "genus_recall": 0.8,
+    "answered_when_sure": 0.51,
+    "recall_when_sure": 1.0,
+    "mostly_mistaken_for": "Kerivoula hardwickii",
+    "share_of_errors": 0.56
+   },
+   {
+    "species": "Harpiocephalus harpia",
+    "recordings": 12,
+    "recall": 0.85,
+    "genus_recall": 0.8333333333333334,
+    "answered_when_sure": 0.57,
+    "recall_when_sure": 1.0,
+    "mostly_mistaken_for": "Pipistrellus coromandra",
+    "share_of_errors": 0.44
+   },
+   {
+    "species": "Hipposideros cineraceus",
+    "recordings": 15,
+    "recall": 0.8533333333333334,
+    "genus_recall": 0.9333333333333333,
+    "answered_when_sure": 0.52,
+    "recall_when_sure": 1.0,
+    "mostly_mistaken_for": "Hipposideros dyacorum",
+    "share_of_errors": 0.55
+   },
+   {
+    "species": "Rhinolophus philippinensis",
+    "recordings": 15,
+    "recall": 0.8666666666666667,
+    "genus_recall": 1.0,
+    "answered_when_sure": 0.89,
+    "recall_when_sure": 0.8507462686567164,
+    "mostly_mistaken_for": "Rhinolophus rex",
+    "share_of_errors": 1.0
+   },
+   {
+    "species": "Rhinolophus pearsonii",
+    "recordings": 15,
+    "recall": 0.9066666666666666,
+    "genus_recall": 1.0,
+    "answered_when_sure": 0.89,
+    "recall_when_sure": 1.0,
+    "mostly_mistaken_for": "Rhinolophus affinis",
+    "share_of_errors": 0.71
+   },
+   {
+    "species": "Myotis horsfieldii",
+    "recordings": 15,
+    "recall": 0.9333333333333333,
+    "genus_recall": 0.9333333333333333,
+    "answered_when_sure": 0.71,
+    "recall_when_sure": 0.9811320754716981,
+    "mostly_mistaken_for": "Scotophilus kuhlii",
+    "share_of_errors": 0.6
+   },
+   {
+    "species": "Scotophilus heathii",
+    "recordings": 15,
+    "recall": 0.9333333333333333,
+    "genus_recall": 0.9466666666666667,
+    "answered_when_sure": 0.61,
+    "recall_when_sure": 1.0,
+    "mostly_mistaken_for": "Pipistrellus javanicus",
+    "share_of_errors": 1.0
+   },
+   {
+    "species": "Rhinolophus marshalli",
+    "recordings": 8,
+    "recall": 0.975,
+    "genus_recall": 1.0,
+    "answered_when_sure": 0.9,
+    "recall_when_sure": 1.0,
+    "mostly_mistaken_for": "Rhinolophus malayanus",
+    "share_of_errors": 1.0
+   },
+   {
+    "species": "Rhinolophus creaghi",
+    "recordings": 15,
+    "recall": 0.9866666666666667,
+    "genus_recall": 1.0,
+    "answered_when_sure": 0.63,
+    "recall_when_sure": 1.0,
+    "mostly_mistaken_for": "Rhinolophus affinis",
+    "share_of_errors": 1.0
+   },
+   {
+    "species": "Hipposideros griffini",
+    "recordings": 15,
+    "recall": 1.0,
+    "genus_recall": 1.0,
+    "answered_when_sure": 0.88,
+    "recall_when_sure": 1.0,
+    "mostly_mistaken_for": "",
+    "share_of_errors": 0.0
+   },
+   {
+    "species": "Rhinolophus malayanus",
+    "recordings": 15,
+    "recall": 1.0,
+    "genus_recall": 1.0,
+    "answered_when_sure": 0.92,
+    "recall_when_sure": 1.0,
+    "mostly_mistaken_for": "",
+    "share_of_errors": 0.0
+   },
+   {
+    "species": "Rhinolophus microglobosus",
+    "recordings": 12,
+    "recall": 1.0,
+    "genus_recall": 1.0,
+    "answered_when_sure": 0.7,
+    "recall_when_sure": 1.0,
+    "mostly_mistaken_for": "",
+    "share_of_errors": 0.0
+   }
+  ],
+  "risk_coverage": {
+   "species": [
+    {
+     "coverage": 1.0,
+     "answered": 2932,
+     "accuracy": 0.6541609822646658,
+     "min_confidence": 0.12482848018407822
+    },
+    {
+     "coverage": 0.9,
+     "answered": 2639,
+     "accuracy": 0.6930655551345206,
+     "min_confidence": 0.37110620737075806
+    },
+    {
+     "coverage": 0.8,
+     "answered": 2346,
+     "accuracy": 0.7254901960784313,
+     "min_confidence": 0.47126272320747375
+    },
+    {
+     "coverage": 0.7,
+     "answered": 2052,
+     "accuracy": 0.767056530214425,
+     "min_confidence": 0.5547837018966675
+    },
+    {
+     "coverage": 0.6,
+     "answered": 1759,
+     "accuracy": 0.7885162023877202,
+     "min_confidence": 0.6393269896507263
+    },
+    {
+     "coverage": 0.5,
+     "answered": 1466,
+     "accuracy": 0.8144611186903138,
+     "min_confidence": 0.733905553817749
+    },
+    {
+     "coverage": 0.4,
+     "answered": 1173,
+     "accuracy": 0.8533674339300937,
+     "min_confidence": 0.820415735244751
+    },
+    {
+     "coverage": 0.3,
+     "answered": 880,
+     "accuracy": 0.8761363636363636,
+     "min_confidence": 0.8959481120109558
+    },
+    {
+     "coverage": 0.2,
+     "answered": 586,
+     "accuracy": 0.8856655290102389,
+     "min_confidence": 0.9520139694213867
+    }
+   ],
+   "genus": [
+    {
+     "coverage": 1.0,
+     "answered": 2932,
+     "accuracy": 0.8564120054570259,
+     "min_confidence": 0.22380077838897705
+    },
+    {
+     "coverage": 0.9,
+     "answered": 2639,
+     "accuracy": 0.9018567639257294,
+     "min_confidence": 0.5285406708717346
+    },
+    {
+     "coverage": 0.8,
+     "answered": 2346,
+     "accuracy": 0.9296675191815856,
+     "min_confidence": 0.6612927913665771
+    },
+    {
+     "coverage": 0.7,
+     "answered": 2052,
+     "accuracy": 0.9512670565302144,
+     "min_confidence": 0.8001817464828491
+    },
+    {
+     "coverage": 0.6,
+     "answered": 1759,
+     "accuracy": 0.9596361569073337,
+     "min_confidence": 0.8874059915542603
+    },
+    {
+     "coverage": 0.5,
+     "answered": 1466,
+     "accuracy": 0.9665757162346521,
+     "min_confidence": 0.942836344242096
+    },
+    {
+     "coverage": 0.4,
+     "answered": 1173,
+     "accuracy": 0.9786871270247229,
+     "min_confidence": 0.9754863381385803
+    },
+    {
+     "coverage": 0.3,
+     "answered": 880,
+     "accuracy": 0.9852272727272727,
+     "min_confidence": 0.9914555549621582
+    },
+    {
+     "coverage": 0.2,
+     "answered": 586,
+     "accuracy": 0.9829351535836177,
+     "min_confidence": 0.9967426657676697
+    }
+   ]
+  }
+ },
+ "listen": {
+  "species_accuracy": 0.6326739427012278,
+  "genus_accuracy": 0.859481582537517,
+  "answers": 2932,
+  "per_species": [
+   {
+    "species": "Glischropus tylopus",
+    "recordings": 8,
+    "recall": 0.025,
+    "genus_recall": 0.025,
+    "answered_when_sure": 0.2,
+    "recall_when_sure": 0.125,
+    "mostly_mistaken_for": "Myotis muricola",
+    "share_of_errors": 0.46
+   },
+   {
+    "species": "Tylonycteris pachypus",
+    "recordings": 6,
+    "recall": 0.06666666666666667,
+    "genus_recall": 0.0,
+    "answered_when_sure": 0.23,
+    "recall_when_sure": 0.0,
+    "mostly_mistaken_for": "Myotis ridleyi",
+    "share_of_errors": 0.32
+   },
+   {
+    "species": "Kerivoula hardwickii",
+    "recordings": 14,
+    "recall": 0.07142857142857142,
+    "genus_recall": 0.8571428571428571,
+    "answered_when_sure": 0.13,
+    "recall_when_sure": 0.0,
+    "mostly_mistaken_for": "Kerivoula papillosa",
+    "share_of_errors": 0.54
+   },
+   {
+    "species": "Pipistrellus javanicus",
+    "recordings": 15,
+    "recall": 0.32,
+    "genus_recall": 0.38666666666666666,
+    "answered_when_sure": 0.49,
+    "recall_when_sure": 0.35135135135135137,
+    "mostly_mistaken_for": "Scotophilus heathii",
+    "share_of_errors": 0.31
+   },
+   {
+    "species": "Kerivoula pellucida",
+    "recordings": 15,
+    "recall": 0.3333333333333333,
+    "genus_recall": 0.9333333333333333,
+    "answered_when_sure": 0.07,
+    "recall_when_sure": 0.8,
+    "mostly_mistaken_for": "Kerivoula hardwickii",
+    "share_of_errors": 0.5
+   },
+   {
+    "species": "Hipposideros coxi",
+    "recordings": 14,
+    "recall": 0.34285714285714286,
+    "genus_recall": 0.7285714285714285,
+    "answered_when_sure": 0.29,
+    "recall_when_sure": 0.75,
+    "mostly_mistaken_for": "Hipposideros diadema",
+    "share_of_errors": 0.41
+   },
+   {
+    "species": "Hipposideros kunzi",
+    "recordings": 7,
+    "recall": 0.39285714285714285,
+    "genus_recall": 1.0,
+    "answered_when_sure": 0.32,
+    "recall_when_sure": 0.4444444444444444,
+    "mostly_mistaken_for": "Hipposideros gentilis",
+    "share_of_errors": 1.0
+   },
+   {
+    "species": "Miniopterus australis",
+    "recordings": 15,
+    "recall": 0.4,
+    "genus_recall": 0.7866666666666666,
+    "answered_when_sure": 0.11,
+    "recall_when_sure": 0.625,
+    "mostly_mistaken_for": "Miniopterus pusillus",
+    "share_of_errors": 0.53
+   },
+   {
+    "species": "Murina cyclotis",
+    "recordings": 15,
+    "recall": 0.4,
+    "genus_recall": 0.8666666666666667,
+    "answered_when_sure": 0.32,
+    "recall_when_sure": 0.5416666666666666,
+    "mostly_mistaken_for": "Murina annamitica",
+    "share_of_errors": 0.51
+   },
+   {
+    "species": "Hipposideros cervinus",
+    "recordings": 15,
+    "recall": 0.4266666666666667,
+    "genus_recall": 0.9866666666666667,
+    "answered_when_sure": 0.25,
+    "recall_when_sure": 0.8421052631578947,
+    "mostly_mistaken_for": "Hipposideros galeritus",
+    "share_of_errors": 0.58
+   },
+   {
+    "species": "Pipistrellus coromandra",
+    "recordings": 13,
+    "recall": 0.46153846153846156,
+    "genus_recall": 0.5076923076923077,
+    "answered_when_sure": 0.25,
+    "recall_when_sure": 0.625,
+    "mostly_mistaken_for": "Glischropus tylopus",
+    "share_of_errors": 0.34
+   },
+   {
+    "species": "Hipposideros galeritus",
+    "recordings": 15,
+    "recall": 0.49333333333333335,
+    "genus_recall": 1.0,
+    "answered_when_sure": 0.55,
+    "recall_when_sure": 0.5121951219512195,
+    "mostly_mistaken_for": "Hipposideros cervinus",
+    "share_of_errors": 0.68
+   },
+   {
+    "species": "Miniopterus magnater",
+    "recordings": 2,
+    "recall": 0.5,
+    "genus_recall": 0.5,
+    "answered_when_sure": 0.4,
+    "recall_when_sure": 0.0,
+    "mostly_mistaken_for": "Pipistrellus javanicus",
+    "share_of_errors": 1.0
+   },
+   {
+    "species": "Myotis muricola",
+    "recordings": 15,
+    "recall": 0.5066666666666667,
+    "genus_recall": 0.7733333333333333,
+    "answered_when_sure": 0.43,
+    "recall_when_sure": 0.5625,
+    "mostly_mistaken_for": "Myotis ridleyi",
+    "share_of_errors": 0.32
+   },
+   {
+    "species": "Hipposideros bicolor",
+    "recordings": 15,
+    "recall": 0.5333333333333333,
+    "genus_recall": 0.9333333333333333,
+    "answered_when_sure": 0.37,
+    "recall_when_sure": 0.5357142857142857,
+    "mostly_mistaken_for": "Hipposideros kunzi",
+    "share_of_errors": 0.29
+   },
+   {
+    "species": "Miniopterus pusillus",
+    "recordings": 5,
+    "recall": 0.55,
+    "genus_recall": 1.0,
+    "answered_when_sure": 0.8,
+    "recall_when_sure": 0.5625,
+    "mostly_mistaken_for": "Miniopterus australis",
+    "share_of_errors": 1.0
+   },
+   {
+    "species": "Aselliscus stoliczkanus",
+    "recordings": 15,
+    "recall": 0.56,
+    "genus_recall": 0.36,
+    "answered_when_sure": 0.32,
+    "recall_when_sure": 0.625,
+    "mostly_mistaken_for": "Hipposideros cineraceus",
+    "share_of_errors": 0.48
+   },
+   {
+    "species": "Rhinolophus thomasi",
+    "recordings": 15,
+    "recall": 0.5733333333333334,
+    "genus_recall": 0.96,
+    "answered_when_sure": 0.36,
+    "recall_when_sure": 0.9629629629629629,
+    "mostly_mistaken_for": "Rhinolophus affinis",
+    "share_of_errors": 0.56
+   },
+   {
+    "species": "Murina feae",
+    "recordings": 10,
+    "recall": 0.58,
+    "genus_recall": 0.86,
+    "answered_when_sure": 0.34,
+    "recall_when_sure": 0.6470588235294118,
+    "mostly_mistaken_for": "Murina cyclotis",
+    "share_of_errors": 0.48
+   },
+   {
+    "species": "Rhinolophus borneensis",
+    "recordings": 15,
+    "recall": 0.5866666666666667,
+    "genus_recall": 0.8,
+    "answered_when_sure": 0.67,
+    "recall_when_sure": 0.82,
+    "mostly_mistaken_for": "Hipposideros cervinus",
+    "share_of_errors": 0.48
+   },
+   {
+    "species": "Rhinolophus pusillus",
+    "recordings": 15,
+    "recall": 0.5866666666666667,
+    "genus_recall": 0.9333333333333333,
+    "answered_when_sure": 0.73,
+    "recall_when_sure": 0.6545454545454545,
+    "mostly_mistaken_for": "Rhinolophus lepidus",
+    "share_of_errors": 0.84
+   },
+   {
+    "species": "Hipposideros diadema",
+    "recordings": 15,
+    "recall": 0.64,
+    "genus_recall": 0.9333333333333333,
+    "answered_when_sure": 0.49,
+    "recall_when_sure": 0.7297297297297297,
+    "mostly_mistaken_for": "Hipposideros armiger",
+    "share_of_errors": 0.26
+   },
+   {
+    "species": "Hipposideros larvatus",
+    "recordings": 15,
+    "recall": 0.64,
+    "genus_recall": 0.9866666666666667,
+    "answered_when_sure": 0.65,
+    "recall_when_sure": 0.7142857142857143,
+    "mostly_mistaken_for": "Hipposideros galeritus",
+    "share_of_errors": 0.81
+   },
+   {
+    "species": "Kerivoula papillosa",
+    "recordings": 15,
+    "recall": 0.64,
+    "genus_recall": 0.8533333333333334,
+    "answered_when_sure": 0.4,
+    "recall_when_sure": 0.9,
+    "mostly_mistaken_for": "Kerivoula hardwickii",
+    "share_of_errors": 0.48
+   },
+   {
+    "species": "Myotis ridleyi",
+    "recordings": 5,
+    "recall": 0.64,
+    "genus_recall": 1.0,
+    "answered_when_sure": 0.08,
+    "recall_when_sure": 0.5,
+    "mostly_mistaken_for": "Myotis muricola",
+    "share_of_errors": 1.0
+   },
+   {
+    "species": "Rhinolophus affinis",
+    "recordings": 15,
+    "recall": 0.6666666666666666,
+    "genus_recall": 1.0,
+    "answered_when_sure": 0.35,
+    "recall_when_sure": 0.9615384615384616,
+    "mostly_mistaken_for": "Rhinolophus creaghi",
+    "share_of_errors": 0.48
+   },
+   {
+    "species": "Rhinolophus rex",
+    "recordings": 9,
+    "recall": 0.6666666666666666,
+    "genus_recall": 1.0,
+    "answered_when_sure": 0.56,
+    "recall_when_sure": 0.8,
+    "mostly_mistaken_for": "Rhinolophus philippinensis",
+    "share_of_errors": 1.0
+   },
+   {
+    "species": "Murina annamitica",
+    "recordings": 13,
+    "recall": 0.676923076923077,
+    "genus_recall": 0.9230769230769231,
+    "answered_when_sure": 0.42,
+    "recall_when_sure": 0.8518518518518519,
+    "mostly_mistaken_for": "Kerivoula papillosa",
+    "share_of_errors": 0.38
+   },
+   {
+    "species": "Hipposideros cineraceus",
+    "recordings": 15,
+    "recall": 0.6933333333333334,
+    "genus_recall": 1.0,
+    "answered_when_sure": 0.39,
+    "recall_when_sure": 1.0,
+    "mostly_mistaken_for": "Aselliscus stoliczkanus",
+    "share_of_errors": 0.43
+   },
+   {
+    "species": "Hipposideros gentilis",
+    "recordings": 15,
+    "recall": 0.7066666666666667,
+    "genus_recall": 0.8266666666666667,
+    "answered_when_sure": 0.53,
+    "recall_when_sure": 0.775,
+    "mostly_mistaken_for": "Aselliscus stoliczkanus",
+    "share_of_errors": 0.5
+   },
+   {
+    "species": "Hipposideros dyacorum",
+    "recordings": 15,
+    "recall": 0.72,
+    "genus_recall": 0.8666666666666667,
+    "answered_when_sure": 0.55,
+    "recall_when_sure": 1.0,
+    "mostly_mistaken_for": "Kerivoula pellucida",
+    "share_of_errors": 0.48
+   },
+   {
+    "species": "Scotophilus kuhlii",
+    "recordings": 15,
+    "recall": 0.7333333333333333,
+    "genus_recall": 0.8666666666666667,
+    "answered_when_sure": 0.8,
+    "recall_when_sure": 0.8,
+    "mostly_mistaken_for": "Scotophilus heathii",
+    "share_of_errors": 0.5
+   },
+   {
+    "species": "Hipposideros armiger",
+    "recordings": 15,
+    "recall": 0.7466666666666667,
+    "genus_recall": 1.0,
+    "answered_when_sure": 0.53,
+    "recall_when_sure": 0.875,
+    "mostly_mistaken_for": "Hipposideros diadema",
+    "share_of_errors": 0.79
+   },
+   {
+    "species": "Rhinolophus siamensis",
+    "recordings": 8,
+    "recall": 0.75,
+    "genus_recall": 1.0,
+    "answered_when_sure": 0.28,
+    "recall_when_sure": 1.0,
+    "mostly_mistaken_for": "Rhinolophus creaghi",
+    "share_of_errors": 1.0
+   },
+   {
+    "species": "Myotis alticraniatus",
+    "recordings": 9,
+    "recall": 0.7777777777777778,
+    "genus_recall": 0.8,
+    "answered_when_sure": 0.38,
+    "recall_when_sure": 1.0,
+    "mostly_mistaken_for": "Kerivoula hardwickii",
+    "share_of_errors": 0.5
+   },
+   {
+    "species": "Rhinolophus chaseni",
+    "recordings": 6,
+    "recall": 0.8333333333333334,
+    "genus_recall": 1.0,
+    "answered_when_sure": 0.5,
+    "recall_when_sure": 1.0,
+    "mostly_mistaken_for": "Rhinolophus borneensis",
+    "share_of_errors": 1.0
+   },
+   {
+    "species": "Myotis horsfieldii",
+    "recordings": 15,
+    "recall": 0.84,
+    "genus_recall": 0.88,
+    "answered_when_sure": 0.76,
+    "recall_when_sure": 0.9824561403508771,
+    "mostly_mistaken_for": "Tylonycteris pachypus",
+    "share_of_errors": 0.42
+   },
+   {
+    "species": "Rhinolophus philippinensis",
+    "recordings": 15,
+    "recall": 0.8666666666666667,
+    "genus_recall": 1.0,
+    "answered_when_sure": 0.76,
+    "recall_when_sure": 0.8245614035087719,
+    "mostly_mistaken_for": "Rhinolophus rex",
+    "share_of_errors": 1.0
+   },
+   {
+    "species": "Scotophilus heathii",
+    "recordings": 15,
+    "recall": 0.8666666666666667,
+    "genus_recall": 0.88,
+    "answered_when_sure": 0.73,
+    "recall_when_sure": 0.9818181818181818,
+    "mostly_mistaken_for": "Pipistrellus javanicus",
+    "share_of_errors": 0.9
+   },
+   {
+    "species": "Megaderma spasma",
+    "recordings": 9,
+    "recall": 0.8888888888888888,
+    "genus_recall": 0.8888888888888888,
+    "answered_when_sure": 0.78,
+    "recall_when_sure": 1.0,
+    "mostly_mistaken_for": "Miniopterus australis",
+    "share_of_errors": 0.6
+   },
+   {
+    "species": "Harpiocephalus harpia",
+    "recordings": 12,
+    "recall": 0.9,
+    "genus_recall": 0.9,
+    "answered_when_sure": 0.57,
+    "recall_when_sure": 1.0,
+    "mostly_mistaken_for": "Myotis muricola",
+    "share_of_errors": 0.67
+   },
+   {
+    "species": "Rhinolophus microglobosus",
+    "recordings": 12,
+    "recall": 0.9166666666666666,
+    "genus_recall": 0.9833333333333333,
+    "answered_when_sure": 0.68,
+    "recall_when_sure": 1.0,
+    "mostly_mistaken_for": "Hipposideros cineraceus",
+    "share_of_errors": 0.8
+   },
+   {
+    "species": "Rhinolophus creaghi",
+    "recordings": 15,
+    "recall": 0.92,
+    "genus_recall": 1.0,
+    "answered_when_sure": 0.55,
+    "recall_when_sure": 1.0,
+    "mostly_mistaken_for": "Rhinolophus affinis",
+    "share_of_errors": 1.0
+   },
+   {
+    "species": "Rhinolophus pearsonii",
+    "recordings": 15,
+    "recall": 0.92,
+    "genus_recall": 0.9333333333333333,
+    "answered_when_sure": 0.85,
+    "recall_when_sure": 1.0,
+    "mostly_mistaken_for": "Hipposideros cineraceus",
+    "share_of_errors": 0.5
+   },
+   {
+    "species": "Hipposideros griffini",
+    "recordings": 15,
+    "recall": 0.9866666666666667,
+    "genus_recall": 1.0,
+    "answered_when_sure": 0.97,
+    "recall_when_sure": 1.0,
+    "mostly_mistaken_for": "Hipposideros armiger",
+    "share_of_errors": 1.0
+   },
+   {
+    "species": "Rhinolophus malayanus",
+    "recordings": 15,
+    "recall": 1.0,
+    "genus_recall": 1.0,
+    "answered_when_sure": 0.93,
+    "recall_when_sure": 1.0,
+    "mostly_mistaken_for": "",
+    "share_of_errors": 0.0
+   },
+   {
+    "species": "Rhinolophus marshalli",
+    "recordings": 8,
+    "recall": 1.0,
+    "genus_recall": 1.0,
+    "answered_when_sure": 0.93,
+    "recall_when_sure": 1.0,
+    "mostly_mistaken_for": "",
+    "share_of_errors": 0.0
+   }
+  ],
+  "risk_coverage": {
+   "species": [
+    {
+     "coverage": 1.0,
+     "answered": 2932,
+     "accuracy": 0.6326739427012278,
+     "min_confidence": 0.07591098546981812
+    },
+    {
+     "coverage": 0.9,
+     "answered": 2639,
+     "accuracy": 0.6790450928381963,
+     "min_confidence": 0.302007257938385
+    },
+    {
+     "coverage": 0.8,
+     "answered": 2346,
+     "accuracy": 0.7114236999147485,
+     "min_confidence": 0.39334791898727417
+    },
+    {
+     "coverage": 0.7,
+     "answered": 2052,
+     "accuracy": 0.7426900584795322,
+     "min_confidence": 0.4719794988632202
+    },
+    {
+     "coverage": 0.6,
+     "answered": 1759,
+     "accuracy": 0.7839681637293917,
+     "min_confidence": 0.5528382062911987
+    },
+    {
+     "coverage": 0.5,
+     "answered": 1466,
+     "accuracy": 0.8233287858117326,
+     "min_confidence": 0.6267756819725037
+    },
+    {
+     "coverage": 0.4,
+     "answered": 1173,
+     "accuracy": 0.8576300085251491,
+     "min_confidence": 0.725602388381958
+    },
+    {
+     "coverage": 0.3,
+     "answered": 880,
+     "accuracy": 0.8897727272727273,
+     "min_confidence": 0.8172462582588196
+    },
+    {
+     "coverage": 0.2,
+     "answered": 586,
+     "accuracy": 0.9266211604095563,
+     "min_confidence": 0.8808218240737915
+    }
+   ],
+   "genus": [
+    {
+     "coverage": 1.0,
+     "answered": 2932,
+     "accuracy": 0.859481582537517,
+     "min_confidence": 0.21532835066318512
+    },
+    {
+     "coverage": 0.9,
+     "answered": 2639,
+     "accuracy": 0.8946570670708601,
+     "min_confidence": 0.4800942540168762
+    },
+    {
+     "coverage": 0.8,
+     "answered": 2346,
+     "accuracy": 0.9305200341005968,
+     "min_confidence": 0.606624960899353
+    },
+    {
+     "coverage": 0.7,
+     "answered": 2052,
+     "accuracy": 0.9483430799220273,
+     "min_confidence": 0.7592071890830994
+    },
+    {
+     "coverage": 0.6,
+     "answered": 1759,
+     "accuracy": 0.9647527003979534,
+     "min_confidence": 0.8471513390541077
+    },
+    {
+     "coverage": 0.5,
+     "answered": 1466,
+     "accuracy": 0.9788540245566166,
+     "min_confidence": 0.9023292064666748
+    },
+    {
+     "coverage": 0.4,
+     "answered": 1173,
+     "accuracy": 0.9872122762148338,
+     "min_confidence": 0.9381552934646606
+    },
+    {
+     "coverage": 0.3,
+     "answered": 880,
+     "accuracy": 0.9863636363636363,
+     "min_confidence": 0.962847888469696
+    },
+    {
+     "coverage": 0.2,
+     "answered": 586,
+     "accuracy": 0.9829351535836177,
+     "min_confidence": 0.9751907587051392
+    }
+   ]
+  }
+ }
+}

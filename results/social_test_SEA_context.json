@@ -1,0 +1,78 @@
+{
+ "one_device": {
+  "n": 280,
+  "talking": 29,
+  "species": 50,
+  "species_with_both": 12,
+  "exact_subset": 50,
+  "exact_talking": 19,
+  "shape": {
+   "all": {
+    "auroc": 0.948,
+    "p": null
+   },
+   "exact": {
+    "auroc": 0.944,
+    "p": null
+   }
+  },
+  "perch": {
+   "all": {
+    "auroc": 0.903,
+    "p": null
+   },
+   "exact": {
+    "auroc": 0.92,
+    "p": null
+   }
+  },
+  "quiet": {
+   "all": {
+    "auroc": 0.914,
+    "p": null
+   },
+   "exact": {
+    "auroc": 0.903,
+    "p": null
+   }
+  }
+ },
+ "all_devices": {
+  "n": 536,
+  "talking": 82,
+  "species": 77,
+  "species_with_both": 19,
+  "exact_subset": 50,
+  "exact_talking": 19,
+  "shape": {
+   "all": {
+    "auroc": 0.858,
+    "p": null
+   },
+   "exact": {
+    "auroc": 0.92,
+    "p": null
+   }
+  },
+  "perch": {
+   "all": {
+    "auroc": 0.978,
+    "p": null
+   },
+   "exact": {
+    "auroc": 0.912,
+    "p": null
+   }
+  },
+  "quiet": {
+   "all": {
+    "auroc": 0.97,
+    "p": null
+   },
+   "exact": {
+    "auroc": 0.864,
+    "p": null
+   }
+  }
+ }
+}
