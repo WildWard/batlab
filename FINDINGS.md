@@ -8,7 +8,7 @@ Every test we ran on recognising bats from their calls, in the order we ran them
 > 3. **Tests 2, 3, 5, 6, 8, 9, 10, 11, 13, 15 (Southeast Asia) and 16:** "unseen sites" there means place names kept out of the training, and many of them lie close to a place that was used. How much that matters is in Test 18. (This one is not marked again in each test.)
 > 4. **Tests 11 and 16:** the "real survey night" was a set of 48 library recordings with night-time file names. The first real evenings, 45 hours from three oil palm plantation sites in Sumatra, are in Test 17 ([rules](PROTOCOL_JAMBI.md)): {T17}
 >
-> Smaller corrections of the same day, made in the text: how the twelve files of Test 1 are stored; the licence note; the number of bat species in the region; which ChiroVox species Tests 6 and 7 hold; the number of genera in Tests 7 and 10 (27 and 35, not 28 and 36), and what that mistake did to the genus scores (note under Test 6); one example in Test 8; the sample of Test 14; which set of Test 15 is mostly free flight; two numbers in Test 16. The older versions are in the history of this file.
+> Smaller corrections of the same day, made in the text: how the twelve files of Test 1 are stored; the licence note; the number of bat species in the region; which ChiroVox species Tests 3, 6 and 7 hold; the number of genera in Tests 7 and 10 (27 and 35, not 28 and 36), and what that mistake did to the genus scores (note under Test 6); one example in Test 8; the sample of Test 14; which set of Test 15 is mostly free flight; two numbers in Test 16. The older versions are in the history of this file.
 
 ## Test 1: BatDetect2 v1.3.1 (off the shelf) on Southeast Asian bats (2026-10-24) Partly withdrawn
 
@@ -83,7 +83,7 @@ Site normalisation (subtracting each site's mean embedding) made unseen-site acc
 
 ## Test 3: many sites, three countries (2026-10-24, night)
 
-**Data:** 319 ChiroVox recordings, 34 species recorded at 3 or more sites each, **66 sites** in Vietnam (166), Malaysia (142) and Indonesia (11). Sampled round-robin across sites (`tools/fetch_multisite.py`, files over 8 MB skipped, 1.2 GB cap). Same pipeline as Test 2 (time-expanded files read correctly).
+**Data:** 319 ChiroVox recordings, 34 species that ChiroVox lists from 3 or more sites, **66 sites** in Vietnam (166), Malaysia (142) and Indonesia (11). Sampled round-robin across sites (`tools/fetch_multisite.py`, files over 8 MB skipped, 1.2 GB cap). Same pipeline as Test 2 (time-expanded files read correctly).
 
 | Features | Species (34, chance 3%) | Genus | Species, unseen sites | Genus, unseen sites |
 |---|---|---|---|---|
