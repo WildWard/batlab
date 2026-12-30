@@ -1,15 +1,19 @@
-# Test 17, the rules (written 30 December 2026, before any result was seen)
+# Test 17, the rules (written 30 December 2026, before any score of this test was computed; a small trial by an AI agent of the project came first, see the amendment)
+
+*The title said "before any result was seen". That left out the small trial (description corrected on 30 December 2026, before the scores were computed).*
 
 **Question.** Listen promises two things to someone with a new survey: it finds the bat passes, and it learns the survey's bats from the
-labels the user gives. Both were only ever tested on short library recordings. Do they hold on real rainforest evenings?
+labels the user gives. Both were only ever tested on short library recordings. Do they hold on real evenings in the field? The three places are
+oil palm plantations, not forest ([Darras et al. 2021](https://doi.org/10.1002/ece3.8356)) (description corrected on 30 December 2026, before the scores were computed).
 
 **Recordings.** ecoSound-web collection 34 (Jambi, Sumatra; Darras, Yusti, Ilham and colleagues; CC BY): 106 recordings, 45.3 hours, three
 places (BPC1 to BPC3), passive recorders and point counts, 192 kHz (two files at 352.8 kHz). 3,971 tags by three people. Nothing above 96 kHz can be heard in
-192 kHz files. The tags name two species (*Pipistrellus stenopterus*, *Rhinolophus sedulus*), sound types ("B bat call", "C bat call",
-"G bat call") and insects. A sound type is not a species: this is a test of telling this survey's voices apart, not of naming species.
+192 kHz files. Only two species have more than one tag (*Pipistrellus stenopterus*, *Rhinolophus sedulus*). The rest are sound types ("B bat call", "C bat call",
+"G bat call"), insects and a few names with one to nine tags each, three more species among them (description corrected on 30 December 2026, before the scores were computed). A sound type is not a species: this is a test of telling this survey's voices apart, not of naming species.
 
-**Program.** WildWard Listen 0.6.0 as it is: its pass finder with fixed settings, its call measurements, Perch 2.0 embeddings, its classifier
-(`engine.Survey.suggest`: Perch plus measurements, logistic regression, C = 0.05). Nothing is tuned on these recordings.
+**Program.** WildWard Listen 0.6.0: its pass finder with fixed settings, its call measurements, Perch 2.0 embeddings, its classifier
+(`engine.Survey.suggest`: Perch plus measurements, logistic regression, C = 0.05). The passes were found and measured with the program as it was at 15:17 that day,
+before the last repairs to the constant-tone rule (description corrected on 30 December 2026, before the scores were computed). Nothing is tuned on these recordings.
 
 ## Part 1: does it find the bats?
 - Unit: one expert bat tag of 0.3 s or longer that is not marked uncertain (Rhinolophus tags of any length).

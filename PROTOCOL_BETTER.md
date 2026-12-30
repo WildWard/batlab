@@ -1,8 +1,8 @@
 # Tests 19 and 20, the rules (written 30 December 2026, before any of these runs)
 
 Test 18 gave the number to beat: at places 5 km or more from every training place, Listen names the right species for 45% of the recordings
-(41 to 49) and the right genus for 81%. Test 17 (still running while this is written) showed something else: 45 hours of rainforest evenings hold about
-46,500 "passes", and more than half of them have no expert tag. Most of those we looked at were insects. These two tests ask whether both can be made better.
+(41 to 49) and the right genus for 81%. Test 17 (still running while this is written) showed something else: 45 hours of evenings in oil palm plantations hold about
+46,500 "passes" (description corrected on 30 December 2026, before the scores of Tests 19 and 20 were computed), and more than half of them have no expert tag. Most of those we looked at were insects. These two tests ask whether both can be made better.
 
 ## Test 19: naming the species at a new place
 
