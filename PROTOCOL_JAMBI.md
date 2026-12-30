@@ -32,3 +32,26 @@ places (BPC1 to BPC3), passive recorders and point counts, 192 kHz (two files at
 - Also reported: how often it is right when its shown confidence is 70% or more, and the confusion table.
 
 **What would count against us, and gets published the same way:** less than 70% of tags found in Part 1, or no gain over frequency alone in Part 2.
+
+---
+# Amendment, 30 December 2026, still before any score was computed
+
+A reviewer (an AI agent working in the same project) had tried a miniature of this test on the 18 point counts of BPC1 the same day, before these rules were
+written. Its numbers were known when this amendment was made, and they are the reason for it:
+- With labels matched by time **and** frequency, a plain frequency rule beat Listen by about 14 points; with labels matched by time only the two tied. A match that demands
+  the right frequency throws out exactly the passes where the frequency was measured wrongly, so it favours the frequency rule.
+- About half of the passes in the pilot had no tag. Sorting bats from everything else is most of a user's work, and the first version did not test it.
+
+Changes:
+1. **Matching is by time only** for the main scores: a pass gets the class of the tags it overlaps when they are all of one class and cover at least half of the pass.
+   The time-and-frequency version is reported next to it, for Part 1 and Part 2.
+2. **Part 3, new, as important as Part 2: bat or not?** Passes with a bat tag against passes without any tag or with an insect tag (at most 300 of each per place). Train on two
+   places, test on the third, with 10, 25, 50 and 100 labelled passes, half and half, 20 draws. Score: the chance that a tagged bat pass is ranked above
+   one of the others (AUC). Same rivals. An untagged pass can still be a bat nobody tagged, so this score is a lower limit.
+3. **"Better than frequency"** now means: at least 5 points on average **and** the same direction at all three places. Three places in one oil palm region are a
+   description of this survey, not proof for others.
+4. The two recordings at 352.8 kHz count in Part 1 only: Perch would hear sounds in them that no other recording holds.
+
+Also said in advance: the recordings were on our disk before these rules existed, and the BPC1 point counts (used in the pilot) are scored with the rest; the
+result without them is reported too. If the frequency rule wins, that is the headline, and Listen changes: frequency first for telling
+sound types apart, Perch for what it is better at.
