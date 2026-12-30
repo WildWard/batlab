@@ -1,0 +1,454 @@
+{
+ "really new places": {
+  "recordings": 488,
+  "species": 38,
+  "right, all answers": 0.455,
+  "right, surest half": 0.62,
+  "right, surest third": 0.681,
+  "species with 8 or more recordings": 35,
+  "clearly right": [
+   "Harpiocephalus harpia",
+   "Megaderma spasma",
+   "Myotis alticraniatus",
+   "Myotis horsfieldii",
+   "Rhinolophus marshalli",
+   "Rhinolophus pearsonii",
+   "Rhinolophus pusillus"
+  ],
+  "clearly wrong": [
+   "Aselliscus stoliczkanus",
+   "Glischropus tylopus",
+   "Hipposideros bicolor",
+   "Hipposideros cineraceus",
+   "Hipposideros gentilis",
+   "Miniopterus australis",
+   "Pipistrellus javanicus",
+   "Rhinolophus borneensis",
+   "Rhinolophus philippinensis"
+  ],
+  "cannot tell": 19,
+  "typical width": 0.4,
+  "genus": {
+   "species": 32,
+   "genus explains": 0.49,
+   "shuffled": 0.31,
+   "p": 0.057,
+   "wrong by suggested genus": {
+    "Aselliscus": [
+     1.0,
+     1
+    ],
+    "Glischropus": [
+     0.88,
+     5
+    ],
+    "Harpiocephalus": [
+     0.0,
+     10
+    ],
+    "Hipposideros": [
+     0.41,
+     95
+    ],
+    "Kerivoula": [
+     0.56,
+     20
+    ],
+    "Megaderma": [
+     0.0,
+     8
+    ],
+    "Miniopterus": [
+     1.0,
+     9
+    ],
+    "Murina": [
+     0.3,
+     22
+    ],
+    "Myotis": [
+     0.1,
+     29
+    ],
+    "Pipistrellus": [
+     0.69,
+     18
+    ],
+    "Rhinolophus": [
+     0.23,
+     80
+    ],
+    "Tylonycteris": [
+     1.0,
+     2
+    ]
+   }
+  },
+  "table": [
+   {
+    "species": "Rhinolophus marshalli",
+    "recordings": 8,
+    "right": 1.0,
+    "from": 0.676,
+    "to": 1.0
+   },
+   {
+    "species": "Rhinolophus pusillus",
+    "recordings": 15,
+    "right": 0.933,
+    "from": 0.702,
+    "to": 0.988
+   },
+   {
+    "species": "Harpiocephalus harpia",
+    "recordings": 12,
+    "right": 0.917,
+    "from": 0.646,
+    "to": 0.985
+   },
+   {
+    "species": "Megaderma spasma",
+    "recordings": 9,
+    "right": 0.867,
+    "from": 0.541,
+    "to": 0.973
+   },
+   {
+    "species": "Myotis alticraniatus",
+    "recordings": 9,
+    "right": 0.867,
+    "from": 0.541,
+    "to": 0.973
+   },
+   {
+    "species": "Myotis horsfieldii",
+    "recordings": 15,
+    "right": 0.853,
+    "from": 0.606,
+    "to": 0.957
+   },
+   {
+    "species": "Rhinolophus pearsonii",
+    "recordings": 15,
+    "right": 0.813,
+    "from": 0.562,
+    "to": 0.937
+   },
+   {
+    "species": "Rhinolophus thomasi",
+    "recordings": 15,
+    "right": 0.72,
+    "from": 0.468,
+    "to": 0.883
+   },
+   {
+    "species": "Rhinolophus rex",
+    "recordings": 9,
+    "right": 0.689,
+    "from": 0.373,
+    "to": 0.892
+   },
+   {
+    "species": "Myotis muricola",
+    "recordings": 15,
+    "right": 0.667,
+    "from": 0.417,
+    "to": 0.848
+   },
+   {
+    "species": "Hipposideros diadema",
+    "recordings": 15,
+    "right": 0.64,
+    "from": 0.393,
+    "to": 0.83
+   },
+   {
+    "species": "Hipposideros dyacorum",
+    "recordings": 15,
+    "right": 0.64,
+    "from": 0.393,
+    "to": 0.83
+   },
+   {
+    "species": "Murina annamitica",
+    "recordings": 13,
+    "right": 0.631,
+    "from": 0.369,
+    "to": 0.833
+   },
+   {
+    "species": "Murina feae",
+    "recordings": 10,
+    "right": 0.625,
+    "from": 0.333,
+    "to": 0.848
+   },
+   {
+    "species": "Kerivoula hardwickii",
+    "recordings": 14,
+    "right": 0.6,
+    "from": 0.35,
+    "to": 0.807
+   },
+   {
+    "species": "Hipposideros armiger",
+    "recordings": 15,
+    "right": 0.573,
+    "from": 0.335,
+    "to": 0.782
+   },
+   {
+    "species": "Hipposideros larvatus",
+    "recordings": 15,
+    "right": 0.48,
+    "from": 0.258,
+    "to": 0.71
+   },
+   {
+    "species": "Pipistrellus coromandra",
+    "recordings": 13,
+    "right": 0.477,
+    "from": 0.244,
+    "to": 0.721
+   },
+   {
+    "species": "Murina cyclotis",
+    "recordings": 15,
+    "right": 0.453,
+    "from": 0.238,
+    "to": 0.688
+   },
+   {
+    "species": "Hipposideros galeritus",
+    "recordings": 15,
+    "right": 0.413,
+    "from": 0.208,
+    "to": 0.654
+   },
+   {
+    "species": "Rhinolophus siamensis",
+    "recordings": 8,
+    "right": 0.406,
+    "from": 0.155,
+    "to": 0.718
+   },
+   {
+    "species": "Hipposideros coxi",
+    "recordings": 14,
+    "right": 0.371,
+    "from": 0.173,
+    "to": 0.625
+   },
+   {
+    "species": "Hipposideros cervinus",
+    "recordings": 15,
+    "right": 0.347,
+    "from": 0.161,
+    "to": 0.595
+   },
+   {
+    "species": "Kerivoula papillosa",
+    "recordings": 15,
+    "right": 0.347,
+    "from": 0.161,
+    "to": 0.595
+   },
+   {
+    "species": "Rhinolophus affinis",
+    "recordings": 15,
+    "right": 0.333,
+    "from": 0.152,
+    "to": 0.583
+   },
+   {
+    "species": "Kerivoula pellucida",
+    "recordings": 15,
+    "right": 0.28,
+    "from": 0.117,
+    "to": 0.532
+   },
+   {
+    "species": "Rhinolophus philippinensis",
+    "recordings": 15,
+    "right": 0.217,
+    "from": 0.08,
+    "to": 0.469
+   },
+   {
+    "species": "Hipposideros gentilis",
+    "recordings": 15,
+    "right": 0.173,
+    "from": 0.056,
+    "to": 0.423
+   },
+   {
+    "species": "Rhinolophus borneensis",
+    "recordings": 15,
+    "right": 0.173,
+    "from": 0.056,
+    "to": 0.423
+   },
+   {
+    "species": "Glischropus tylopus",
+    "recordings": 8,
+    "right": 0.125,
+    "from": 0.022,
+    "to": 0.471
+   },
+   {
+    "species": "Hipposideros bicolor",
+    "recordings": 15,
+    "right": 0.107,
+    "from": 0.026,
+    "to": 0.348
+   },
+   {
+    "species": "Miniopterus australis",
+    "recordings": 15,
+    "right": 0.107,
+    "from": 0.026,
+    "to": 0.348
+   },
+   {
+    "species": "Miniopterus pusillus",
+    "recordings": 5,
+    "right": 0.08,
+    "from": 0.007,
+    "to": 0.518
+   },
+   {
+    "species": "Tylonycteris pachypus",
+    "recordings": 6,
+    "right": 0.042,
+    "from": 0.002,
+    "to": 0.439
+   },
+   {
+    "species": "Hipposideros cineraceus",
+    "recordings": 15,
+    "right": 0.033,
+    "from": 0.003,
+    "to": 0.253
+   },
+   {
+    "species": "Aselliscus stoliczkanus",
+    "recordings": 15,
+    "right": 0.0,
+    "from": 0.0,
+    "to": 0.204
+   },
+   {
+    "species": "Myotis ridleyi",
+    "recordings": 5,
+    "right": 0.0,
+    "from": 0.0,
+    "to": 0.434
+   },
+   {
+    "species": "Pipistrellus javanicus",
+    "recordings": 15,
+    "right": 0.0,
+    "from": 0.0,
+    "to": 0.204
+   }
+  ]
+ },
+ "Test 16, place names": {
+  "recordings": 590,
+  "species": 47,
+  "right, all answers": 0.633,
+  "right, surest half": 0.823,
+  "right, surest third": 0.872,
+  "species with 8 or more recordings": 41,
+  "clearly right": [
+   "Harpiocephalus harpia",
+   "Hipposideros griffini",
+   "Megaderma spasma",
+   "Myotis horsfieldii",
+   "Rhinolophus creaghi",
+   "Rhinolophus malayanus",
+   "Rhinolophus marshalli",
+   "Rhinolophus microglobosus",
+   "Rhinolophus pearsonii",
+   "Rhinolophus philippinensis",
+   "Scotophilus heathii"
+  ],
+  "clearly wrong": [
+   "Glischropus tylopus",
+   "Kerivoula hardwickii"
+  ],
+  "cannot tell": 28,
+  "typical width": 0.41,
+  "genus": {
+   "species": 43,
+   "genus explains": 0.47,
+   "shuffled": 0.25,
+   "p": 0.03,
+   "wrong by suggested genus": {
+    "Aselliscus": [
+     0.29,
+     5
+    ],
+    "Glischropus": [
+     0.92,
+     5
+    ],
+    "Harpiocephalus": [
+     0.0,
+     8
+    ],
+    "Hipposideros": [
+     0.2,
+     102
+    ],
+    "Kerivoula": [
+     0.26,
+     12
+    ],
+    "Megaderma": [
+     0.0,
+     7
+    ],
+    "Miniopterus": [
+     0.52,
+     11
+    ],
+    "Murina": [
+     0.3,
+     18
+    ],
+    "Myotis": [
+     0.16,
+     31
+    ],
+    "Pipistrellus": [
+     0.47,
+     15
+    ],
+    "Rhinolophus": [
+     0.06,
+     115
+    ],
+    "Scotophilus": [
+     0.19,
+     32
+    ],
+    "Tylonycteris": [
+     1.0,
+     1
+    ]
+   }
+  }
+ },
+ "species recorded at one place only": [
+  "Hipposideros griffini",
+  "Hipposideros kunzi",
+  "Miniopterus magnater",
+  "Rhinolophus chaseni",
+  "Rhinolophus creaghi",
+  "Rhinolophus malayanus",
+  "Rhinolophus microglobosus",
+  "Scotophilus heathii",
+  "Scotophilus kuhlii"
+ ]
+}

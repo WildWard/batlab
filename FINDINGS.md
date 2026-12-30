@@ -363,57 +363,57 @@ Set: the 49-species set of Test 6 (595 recordings, 85 sites). Unseen sites as be
 - **Perch test model** (the one behind the published 63%): 65% species, 86% genus here. A little above the published figure because the folds are cut on recordings here and on windows there.
 - **Listen's own classifier** as rebuilt in Test 11 (Perch plus measured call parameters): 63% species, 86% genus. This is what a user of the app gets, so the table below is this one. The Perch test model gives the same picture (`results/per_species_SEA_full.json` has both).
 
-**Per species, Listen's classifier, unseen sites.** "When sure" means a shown confidence of 0.63 or more, the level at which it answers half of all recordings.
+**Per species, Listen's classifier, unseen sites.** (The intervals were added on 30 December 2026: Wilson, 95%, counted over recordings. Many of these "unseen" sites lie next door to a known one. What is left at really new places stands below the table.) "When sure" means a shown confidence of 0.63 or more, the level at which it answers half of all recordings.
 
-| Species | Recordings | Species right | Genus right | When sure: answers | When sure: right | Mostly mistaken for |
-|---|---|---|---|---|---|---|
-| *Glischropus tylopus* | 8 | 2% | 2% | 20% | 12% | *Myotis muricola* |
-| *Tylonycteris pachypus* | 6 | 7% | 0% | 23% | 0% | *Myotis ridleyi* |
-| *Kerivoula hardwickii* | 14 | 7% | 86% | 13% | 0% | *Kerivoula papillosa* |
-| *Pipistrellus javanicus* | 15 | 32% | 39% | 49% | 35% | *Scotophilus heathii* |
-| *Kerivoula pellucida* | 15 | 33% | 93% | 7% | 80% | *Kerivoula hardwickii* |
-| *Hipposideros coxi* | 14 | 34% | 73% | 29% | 75% | *Hipposideros diadema* |
-| *Hipposideros kunzi* | 7 | 39% | 100% | 32% | 44% | *Hipposideros gentilis* |
-| *Miniopterus australis* | 15 | 40% | 79% | 11% | 62% | *Miniopterus pusillus* |
-| *Murina cyclotis* | 15 | 40% | 87% | 32% | 54% | *Murina annamitica* |
-| *Hipposideros cervinus* | 15 | 43% | 99% | 25% | 84% | *Hipposideros galeritus* |
-| *Pipistrellus coromandra* | 13 | 46% | 51% | 25% | 62% | *Glischropus tylopus* |
-| *Hipposideros galeritus* | 15 | 49% | 100% | 55% | 51% | *Hipposideros cervinus* |
-| *Miniopterus magnater* | 2 | 50% | 50% | 40% | 0% | *Pipistrellus javanicus* |
-| *Myotis muricola* | 15 | 51% | 77% | 43% | 56% | *Myotis ridleyi* |
-| *Hipposideros bicolor* | 15 | 53% | 93% | 37% | 54% | *Hipposideros kunzi* |
-| *Miniopterus pusillus* | 5 | 55% | 100% | 80% | 56% | *Miniopterus australis* |
-| *Aselliscus stoliczkanus* | 15 | 56% | 36% | 32% | 62% | *Hipposideros cineraceus* |
-| *Rhinolophus thomasi* | 15 | 57% | 96% | 36% | 96% | *Rhinolophus affinis* |
-| *Murina feae* | 10 | 58% | 86% | 34% | 65% | *Murina cyclotis* |
-| *Rhinolophus borneensis* | 15 | 59% | 80% | 67% | 82% | *Hipposideros cervinus* |
-| *Rhinolophus pusillus* | 15 | 59% | 93% | 73% | 65% | *Rhinolophus lepidus* |
-| *Hipposideros diadema* | 15 | 64% | 93% | 49% | 73% | *Hipposideros armiger* |
-| *Hipposideros larvatus* | 15 | 64% | 99% | 65% | 71% | *Hipposideros galeritus* |
-| *Kerivoula papillosa* | 15 | 64% | 85% | 40% | 90% | *Kerivoula hardwickii* |
-| *Myotis ridleyi* | 5 | 64% | 100% | 8% | 50% | *Myotis muricola* |
-| *Rhinolophus affinis* | 15 | 67% | 100% | 35% | 96% | *Rhinolophus creaghi* |
-| *Rhinolophus rex* | 9 | 67% | 100% | 56% | 80% | *Rhinolophus philippinensis* |
-| *Murina annamitica* | 13 | 68% | 92% | 42% | 85% | *Kerivoula papillosa* |
-| *Hipposideros cineraceus* | 15 | 69% | 100% | 39% | 100% | *Aselliscus stoliczkanus* |
-| *Hipposideros gentilis* | 15 | 71% | 83% | 53% | 78% | *Aselliscus stoliczkanus* |
-| *Hipposideros dyacorum* | 15 | 72% | 87% | 55% | 100% | *Kerivoula pellucida* |
-| *Scotophilus kuhlii* | 15 | 73% | 87% | 80% | 80% | *Scotophilus heathii* |
-| *Hipposideros armiger* | 15 | 75% | 100% | 53% | 88% | *Hipposideros diadema* |
-| *Rhinolophus siamensis* | 8 | 75% | 100% | 28% | 100% | *Rhinolophus creaghi* |
-| *Myotis alticraniatus* | 9 | 78% | 80% | 38% | 100% | *Kerivoula hardwickii* |
-| *Rhinolophus chaseni* | 6 | 83% | 100% | 50% | 100% | *Rhinolophus borneensis* |
-| *Myotis horsfieldii* | 15 | 84% | 88% | 76% | 98% | *Tylonycteris pachypus* |
-| *Rhinolophus philippinensis* | 15 | 87% | 100% | 76% | 82% | *Rhinolophus rex* |
-| *Scotophilus heathii* | 15 | 87% | 88% | 73% | 98% | *Pipistrellus javanicus* |
-| *Megaderma spasma* | 9 | 89% | 89% | 78% | 100% | *Miniopterus australis* |
-| *Harpiocephalus harpia* | 12 | 90% | 90% | 57% | 100% | *Myotis muricola* |
-| *Rhinolophus microglobosus* | 12 | 92% | 98% | 68% | 100% | *Hipposideros cineraceus* |
-| *Rhinolophus creaghi* | 15 | 92% | 100% | 55% | 100% | *Rhinolophus affinis* |
-| *Rhinolophus pearsonii* | 15 | 92% | 93% | 85% | 100% | *Hipposideros cineraceus* |
-| *Hipposideros griffini* | 15 | 99% | 100% | 97% | 100% | *Hipposideros armiger* |
-| *Rhinolophus malayanus* | 15 | 100% | 100% | 93% | 100% |  |
-| *Rhinolophus marshalli* | 8 | 100% | 100% | 93% | 100% |  |
+| Species | Recordings | Species right | 95% interval | Genus right | When sure: answers | When sure: right | Mostly mistaken for |
+|---|---|---|---|---|---|---|---|
+| *Glischropus tylopus* | 8 | 2% | 0 to 36% | 2% | 20% | 12% | *Myotis muricola* |
+| *Tylonycteris pachypus* | 6 | 7% | 1 to 47% | 0% | 23% | 0% | *Myotis ridleyi* |
+| *Kerivoula hardwickii* | 14 | 7% | 1 to 31% | 86% | 13% | 0% | *Kerivoula papillosa* |
+| *Pipistrellus javanicus* | 15 | 32% | 14 to 57% | 39% | 49% | 35% | *Scotophilus heathii* |
+| *Kerivoula pellucida* | 15 | 33% | 15 to 58% | 93% | 7% | 80% | *Kerivoula hardwickii* |
+| *Hipposideros coxi* | 14 | 34% | 15 to 60% | 73% | 29% | 75% | *Hipposideros diadema* |
+| *Hipposideros kunzi* | 7 | 39% | 14 to 72% | 100% | 32% | 44% | *Hipposideros gentilis* |
+| *Miniopterus australis* | 15 | 40% | 20 to 64% | 79% | 11% | 62% | *Miniopterus pusillus* |
+| *Murina cyclotis* | 15 | 40% | 20 to 64% | 87% | 32% | 54% | *Murina annamitica* |
+| *Hipposideros cervinus* | 15 | 43% | 22 to 67% | 99% | 25% | 84% | *Hipposideros galeritus* |
+| *Pipistrellus coromandra* | 13 | 46% | 23 to 71% | 51% | 25% | 62% | *Glischropus tylopus* |
+| *Hipposideros galeritus* | 15 | 49% | 27 to 72% | 100% | 55% | 51% | *Hipposideros cervinus* |
+| *Miniopterus magnater* | 2 | 50% | 9 to 91% | 50% | 40% | 0% | *Pipistrellus javanicus* |
+| *Myotis muricola* | 15 | 51% | 28 to 73% | 77% | 43% | 56% | *Myotis ridleyi* |
+| *Hipposideros bicolor* | 15 | 53% | 30 to 75% | 93% | 37% | 54% | *Hipposideros kunzi* |
+| *Miniopterus pusillus* | 5 | 55% | 20 to 86% | 100% | 80% | 56% | *Miniopterus australis* |
+| *Aselliscus stoliczkanus* | 15 | 56% | 32 to 77% | 36% | 32% | 62% | *Hipposideros cineraceus* |
+| *Rhinolophus thomasi* | 15 | 57% | 33 to 78% | 96% | 36% | 96% | *Rhinolophus affinis* |
+| *Murina feae* | 10 | 58% | 30 to 82% | 86% | 34% | 65% | *Murina cyclotis* |
+| *Rhinolophus borneensis* | 15 | 59% | 35 to 79% | 80% | 67% | 82% | *Hipposideros cervinus* |
+| *Rhinolophus pusillus* | 15 | 59% | 35 to 79% | 93% | 73% | 65% | *Rhinolophus lepidus* |
+| *Hipposideros diadema* | 15 | 64% | 39 to 83% | 93% | 49% | 73% | *Hipposideros armiger* |
+| *Hipposideros larvatus* | 15 | 64% | 39 to 83% | 99% | 65% | 71% | *Hipposideros galeritus* |
+| *Kerivoula papillosa* | 15 | 64% | 39 to 83% | 85% | 40% | 90% | *Kerivoula hardwickii* |
+| *Myotis ridleyi* | 5 | 64% | 26 to 90% | 100% | 8% | 50% | *Myotis muricola* |
+| *Rhinolophus affinis* | 15 | 67% | 42 to 85% | 100% | 35% | 96% | *Rhinolophus creaghi* |
+| *Rhinolophus rex* | 9 | 67% | 35 to 88% | 100% | 56% | 80% | *Rhinolophus philippinensis* |
+| *Murina annamitica* | 13 | 68% | 41 to 86% | 92% | 42% | 85% | *Kerivoula papillosa* |
+| *Hipposideros cineraceus* | 15 | 69% | 44 to 87% | 100% | 39% | 100% | *Aselliscus stoliczkanus* |
+| *Hipposideros gentilis* | 15 | 71% | 45 to 87% | 83% | 53% | 78% | *Aselliscus stoliczkanus* |
+| *Hipposideros dyacorum* | 15 | 72% | 47 to 88% | 87% | 55% | 100% | *Kerivoula pellucida* |
+| *Scotophilus kuhlii* | 15 | 73% | 48 to 89% | 87% | 80% | 80% | *Scotophilus heathii* |
+| *Hipposideros armiger* | 15 | 75% | 49 to 90% | 100% | 53% | 88% | *Hipposideros diadema* |
+| *Rhinolophus siamensis* | 8 | 75% | 41 to 93% | 100% | 28% | 100% | *Rhinolophus creaghi* |
+| *Myotis alticraniatus* | 9 | 78% | 45 to 94% | 80% | 38% | 100% | *Kerivoula hardwickii* |
+| *Rhinolophus chaseni* | 6 | 83% | 44 to 97% | 100% | 50% | 100% | *Rhinolophus borneensis* |
+| *Myotis horsfieldii* | 15 | 84% | 59 to 95% | 88% | 76% | 98% | *Tylonycteris pachypus* |
+| *Rhinolophus philippinensis* | 15 | 87% | 62 to 96% | 100% | 76% | 82% | *Rhinolophus rex* |
+| *Scotophilus heathii* | 15 | 87% | 62 to 96% | 88% | 73% | 98% | *Pipistrellus javanicus* |
+| *Megaderma spasma* | 9 | 89% | 57 to 98% | 89% | 78% | 100% | *Miniopterus australis* |
+| *Harpiocephalus harpia* | 12 | 90% | 63 to 98% | 90% | 57% | 100% | *Myotis muricola* |
+| *Rhinolophus microglobosus* | 12 | 92% | 65 to 99% | 98% | 68% | 100% | *Hipposideros cineraceus* |
+| *Rhinolophus creaghi* | 15 | 92% | 68 to 98% | 100% | 55% | 100% | *Rhinolophus affinis* |
+| *Rhinolophus pearsonii* | 15 | 92% | 68 to 98% | 93% | 85% | 100% | *Hipposideros cineraceus* |
+| *Hipposideros griffini* | 15 | 99% | 78 to 100% | 100% | 97% | 100% | *Hipposideros armiger* |
+| *Rhinolophus malayanus* | 15 | 100% | 80 to 100% | 100% | 93% | 100% |  |
+| *Rhinolophus marshalli* | 8 | 100% | 68 to 100% | 100% | 93% | 100% |  |
 
 Of the 41 species with 8 or more recordings: 11 are right 80% of the time or more, 20 between 50 and 80%, 10 below 50%.
 
@@ -452,9 +452,15 @@ So the confidence carries real information at new sites: answering half the reco
 
 Do the species that stay confidently wrong share a genus? More than chance: grouped by the species Listen names, the genus explains 47% of the spread in confident mistakes, against 25% when genera are shuffled (p = 0.03, 43 species; a hint, not proof). Confident suggestions of *Pipistrellus* and *Miniopterus* are wrong about half the time, of *Rhinolophus* about 6% of the time. Inside *Hipposideros* it depends on the species: *H. cervinus* and *H. galeritus* are wrong about half the time, *H. griffini* never in 15 recordings. A "check by hand" note could start from the genus and be replaced by the species' own record once there is one.
 
+**The same at places that are really new** (added 30 December 2026, `tools/per_species_new_places.py`). The table above comes from the split by place name, where many "unseen" sites lie next door to a known one (Test 18). With the finished program and at least 5 km between the test and every training place, 488 recordings of 38 species can be tested, 35 species with eight or more recordings:
+- **Do not use the 11 species above as a list to trust.** Five of them were recorded at one place only and cannot be tested (*R. malayanus, creaghi, microglobosus, H. griffini, S. heathii*), and *R. philippinensis* falls from 87% to 22%.
+- 7 species are clearly right more often than not: *Rhinolophus marshalli, pearsonii, pusillus, Myotis horsfieldii, alticraniatus, Harpiocephalus harpia, Megaderma spasma*. 9 are clearly wrong more often than not: *Aselliscus stoliczkanus, Glischropus tylopus, Hipposideros bicolor, cineraceus, gentilis, Miniopterus australis, Pipistrellus javanicus, Rhinolophus borneensis, philippinensis*. For 19 the data cannot tell. The intervals count recordings, but 24 of these 35 species come from two or three places only, so they are still too narrow.
+- "Answer only when sure" helps less: the surer half of the answers is right 62% of the time (82% above), the surest third 68% (87%).
+- The genus pattern points the same way and is weaker: it explains 49% of the spread, shuffled 31% (p = 0.06, 32 species). Confident suggestions of *Miniopterus* were wrong every time (9 recordings), of *Pipistrellus* 69% of the time (18), of *Hipposideros* 41% (95), of *Rhinolophus* 23% (80), of *Myotis* 10% (29).
+
 ## Test 17: the first real evenings (30 December 2026, rules in [PROTOCOL_JAMBI.md](PROTOCOL_JAMBI.md); `tools/jambi_passes.py`, `jambi_test.py`, `jambi_rivals.py`, `jambi_rivals_bat.py`)
 
-**Recordings.** 106 recordings, 45.3 hours of evenings at three oil palm plantation sites in Jambi, Sumatra, by Kevin Darras, Ellena Yusti, Ilham and colleagues, with 3,971 marks by people who know bats ([Darras et al. 2021](https://doi.org/10.1002/ece3.8356), CC BY). Listen had never seen anything like them: everything before was library recordings, nearly all of caught bats.
+**Recordings.** 106 recordings, 45.3 hours of evenings at three oil palm plantation sites in Jambi, Sumatra, by Kevin Darras and colleagues, with 3,971 marks by Ellena Yusti, Ilham and Kevin Darras, checked by Joe Chun-Chia Huang ([Darras et al. 2021](https://doi.org/10.1002/ece3.8356), CC BY). Listen had never seen anything like them: everything before was library recordings, nearly all of caught bats.
 
 **In short**
 1. **It finds the bats.** 97.2% (96.5 to 97.9) of 3,357 bat marks have a Listen pass at the same moment and at the right pitch. In time alone it is 99.9%.
