@@ -1,6 +1,7 @@
 """Test 20: is it a bat at all? (rules: PROTOCOL_BETTER.md)
 
 python tools/is_it_a_bat.py embed      chosen passes of the Jambi evenings and of the library -> data/jambi/bat_or_not.npz, data/windows/library_passes.npz
+python tools/is_it_a_bat.py library    only the library part of it again
 python tools/is_it_a_bat.py score      results/is_it_a_bat.json ; the model for Listen -> results/bat_filter.npz (weights only, from CC BY recordings only)
 """
 import json, sys, time, warnings
@@ -22,7 +23,7 @@ def kind(p, ts):
     return 0 if all("insect" in t["name"] for t in over) else None
 
 
-def embed_all():
+def embed_all(only_library=False):
     from listen import calls, detect, embed
     T, R, rng = J.tags(), J.recs(), np.random.default_rng(20); pool = {(pl, k): [] for pl in PL for k in (0, 1)}
     for f, r in sorted(R.items()):
@@ -54,14 +55,15 @@ def embed_all():
         if f not in recs: recs.clear(); recs[f] = detect.Recording(J.J / "audio" / f)      # one evening at a time, they are big
         rec = recs[f]; p = R[f]["passes"][i]; o = max(0.0, p[0] - .6)
         return detect.pass_windows(rec.segment(o, p[1] + .6), detect.Pass(f, p[0], p[1], p[2], 0, p[3]), offset=o)
-    run(rows, jambi, OUT, F=np.array([calls.feature_vector(R[f]["passes"][i][4]) for f, i, _ in rows], float), rows=json.dumps(rows))
+    if not only_library: run(rows, jambi, OUT, F=np.array([calls.feature_vector(R[f]["passes"][i][4]) for f, i, _ in rows], float), rows=json.dumps(rows))
     # the library: up to two passes with clean calls per recording
     lib, F, info = [], [], []
     for m in json.loads((SEA / "manifest.json").read_text(encoding="utf8")):
         path = SEA / m["file"]
         if not path.exists() or path.stat().st_size > 12e6: continue
         import soundfile as sf
-        rec = detect.Recording(path, max(1, round(float(m["samplerate_khz"]) * 1000 / sf.info(path).samplerate))); n = 0
+        sr = sf.info(path).samplerate      # below 192 kHz a file is stored slowed down; above it the file is right even where the record says something else (14 recordings)
+        rec = detect.Recording(path, round(float(m["samplerate_khz"]) * 1000 / sr) if sr < 192000 else 1); n = 0
         for p in sorted(detect.find_in(rec, m["file"]), key=lambda p: -p.snr_db if hasattr(p, "snr_db") else 0):
             o = max(0.0, p.start - .6); ar = rec.segment(o, p.end + .6, p.channel); clip = ar[int((p.start - o) * detect.SR): int((p.end - o) * detect.SR)]
             s = calls.summarise(calls.measure_calls(clip, rec.real_sr, ar))
@@ -101,4 +103,4 @@ def score():
 
 
 if __name__ == "__main__":
-    {"embed": embed_all, "score": score}[sys.argv[1]]()
+    {"embed": embed_all, "library": lambda: embed_all(True), "score": score}[sys.argv[1]]()

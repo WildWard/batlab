@@ -18,7 +18,7 @@
   "auc": 0.888,
   "tagged bats that stay": 0.956,
   "others set aside": 0.388,
-  "library passes that stay": 0.923
+  "library passes that stay": 0.931
  },
  "BP2": {
   "threshold": 0.0196,
@@ -80,7 +80,7 @@
    ],
    "Rhinolophus": [
     0.99,
-    212
+    214
    ],
    "Scotophilus": [
     0.84,
@@ -94,7 +94,7 @@
   "by recording rate": {
    "384": [
     0.95,
-    398
+    400
    ],
    "500": [
     0.98,

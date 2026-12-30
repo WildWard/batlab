@@ -565,11 +565,11 @@ What limits the number is not the recipe. It is that a library from other places
 
 ## Test 20: is it a bat at all? (30 December 2026, rules in [PROTOCOL_BETTER.md](PROTOCOL_BETTER.md); `tools/is_it_a_bat.py`)
 
-About half of what Listen finds on a real evening is no bat. Can a small ready-made filter, trained on the expert marks of Test 17, set some of that aside before the user has named anything? It learns from 4,000 passes of two plantation sites and is tested on 2,000 passes of the third, and on 739 passes with clean calls from the library: 47 species, nearly all from other countries (23 of the 590 recordings are from Indonesia too), other recorders, 250 to 500 kHz.
+About half of what Listen finds on a real evening is no bat. Can a small ready-made filter, trained on the expert marks of Test 17, set some of that aside before the user has named anything? It learns from 4,000 passes of two plantation sites and is tested on 2,000 passes of the third, and on 741 passes with clean calls from the library: 47 species, nearly all from other countries (23 of the 590 recordings are from Indonesia too), other recorders, 250 to 500 kHz.
 
 | The site it had never heard | Marked bats that stay | Others set aside | Library passes that stay |
 |---|---|---|---|
-| BP1 | 95.6% | **38.8%** | **92.3%** |
+| BP1 | 95.6% | **38.8%** | **93.1%** |
 | BP2 | 98.0% | **30.8%** | 99.6% |
 | BP3 | 98.5% | **31.0%** | 97.3% |
 | *Needed at every site* | *95%* | *40%* | *97%* |
