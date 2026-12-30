@@ -656,7 +656,7 @@ In October our script had kept only recordings that ChiroVox lists with 384 or 5
 | Malaysia | 206 | 6 | 37.9% | 33.0% | -4.9 | -9.7 to -1.4 |
 | Indonesia | 23 | 3 | 21.7% | 30.4% | +8.7 | +0.0 to +11.1 |
 
-The largest step (41% to 63%) is at the places of one expedition near Hoa Binh in 2023. We checked it for a leak: the nearest added recording of the same species is usually more than 40 km away, by other people and at least nine years older. In Malaysia the added recordings hurt: more species to choose from, and none of them recorded there.
+The largest step (41% to 63%) is at the places of one expedition in Hoa Binh Province in 2023 (86 recordings). We checked it for a leak: the nearest added recording of the same species is more than 40 km away in 97% of the cases, never closer than 9 km, and at least four years older. In Malaysia the added recordings hurt: more species to choose from, and none of them recorded there.
 
 **Question 2: what to expect at a new place now.** Every place, old and added, is the new one once: 899 recordings, 52 places. **56% species** (48-66 over places), 88% genus (84-92), 80% right among three (76-85). **This is not a step from 45 to 56%.** The test itself has changed: three quarters of it is now from Vietnam, where the library is big.
 
