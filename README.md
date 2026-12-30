@@ -25,7 +25,7 @@ Most free bat-call AI was trained on European and North American bats. This repo
 | **First real evenings (Test 17)** | 45 hours from three oil palm plantation sites in Jambi, Sumatra (Darras et al. 2021, CC BY) | **97% of 3,357 expert bat marks found at the right frequency**; 57% of all passes carry no mark: of 100 looked at, 82 were insects or noise and 14 look like bats nobody marked. Ten labels per kind sort a third site 70% right, and **the plain call frequency does that just as well** (73%). Bat or not a bat: 0.88 after 25 labels, the best simple rule 0.82 |
 | Better recipes for new places (Test 19): 48 of them, chosen without seeing the test places | 488 recordings, 38 species, 15 places | No gain (44% against 45%) |
 | A ready-made filter for "not a bat" (Test 20) | trained on two plantation sites, tested on the third and on 741 library passes | Sets 31 to 39% of the other sounds aside (40% was needed) and loses library bats. Not adopted |
-| **A new place, and its user names a few recordings** (Tests 21 to 23, final program) | 435 recordings, 44 species, 11 places | Right at the first try: 31% before any answer, **69%** after one recording per species, **82%** after three. Right one among the three suggestions: 57%, 88%, **94%**. Bats not named there yet: 18% and 50% |
+| **A new place, and its user names a few recordings** (Tests 21 to 23, final program) | 435 recordings, 44 species, 11 places | Right at the first try: 31% before any answer (28% of these recordings are of bats the library does not hold), **69%** after one recording per species, **82%** after three. Right one among the three suggestions: 57%, 88%, **94%**. Bats not named there yet: 18% and 50% |
 | Frequency and sound together (Test 24) | the evenings and the new places | +4 points on the evenings, -3 to -4 at new places. Not adopted |
 
 Scores are per recording (window predictions averaged), with cross-validation grouped by recording so no recording is used for both training and testing. Chance depends on the test. For the species it is 5% with 21 species, 3% with 34, 2% with 47 to 49 and 1% with 91. For the genus, always answering *Hipposideros* would get 38% in the Malaysian set and 29 to 31% in the sets of 47 and 49 species.
@@ -38,7 +38,7 @@ Scores are per recording (window predictions averaged), with cross-validation gr
 
 ## How it works
 
-1. `tools/fetch_dataset.py` downloads a small balanced sample of recordings from the [ChiroVox](https://www.chirovox.org) public bat call library (politely rate-limited, licence noted per file).
+1. `tools/fetch_dataset.py` downloads a small balanced sample of recordings from the [ChiroVox](https://www.chirovox.org) public bat call library (about one per second, licence noted per file). Please ask ChiroVox before you run it, and put your own name and address into `UA` in `tools/fetch_chirovox.py`.
 2. `tools/prepare_windows.py` resamples to 384 kHz, high-passes at 12 kHz, and cuts the loudest call windows. Each window is 160,000 samples, so playing it at 32 kHz slows it down 12x and moves 12-192 kHz calls to 1-16 kHz.
 3. `tools/embed_perch.py` turns each window into a 1536-number Perch 2.0 embedding.
 4. `tools/evaluate.py` compares a hand-made spectrum baseline with Perch embeddings, at species and genus level.
@@ -61,7 +61,7 @@ cd tools
 
 On Mac and Linux it is `.venv/bin/python` instead of `.venv/Scripts/python`.
 
-Perch 2.0 (CPU build) is downloaded from Kaggle with `kagglehub` on first use.
+Perch 2.0 (CPU build, about 400 MB) is not fetched by these scripts. Get it once from Kaggle, before `embed_perch.py`: `python -c "import kagglehub; kagglehub.model_download('google/bird-vocalization-classifier/tensorFlow2/perch_v2_cpu/1')"`.
 
 ## Data and licences
 
