@@ -40,3 +40,16 @@ Nothing is ever deleted: what is set aside is a group of its own that the user c
 
 **Known weakness, said now:** a pass without a tag can be a bat nobody tagged. A random 100 of the set-aside passes without a tag are looked at as pictures, and the bats among them are counted.
 The looking is done by an AI, not by a bat expert.
+
+## Test 21: after naming a few bats at the new place (added 30 December 2026, before its run)
+
+**Why:** Tests 18 and 19 ask what the program can do alone. Listen promises something else: it learns the bats of a place from its user. That was never measured on species.
+
+- Every one of the 15 places of Test 18 is the new place once. The library is everything from the other places.
+- Species with at least 4 recordings at the new place take part, whether the library knows them or not. At k = 0 an unknown species counts as wrong, as it would for a user.
+- Per draw three recordings of each species are the pool a user could name; the user names k = 0, 1, 2 or 3 of them (weight 3, as in Listen). All other recordings of these species from this place are the
+  test, the same ones for every k. 20 random draws per place.
+- Score: right species, and right species among the first three suggestions (Listen shows three buttons). Averaged per recording. Intervals over recordings and over places.
+- Compared with the same labels without any library.
+- Reported next to it: only test recordings made on another day than every named recording of their species, because recordings of one evening can be the same animal or the same group.
+- Test 19 also prints how often the right species is among the first three.
