@@ -1,0 +1,226 @@
+{
+ "10 answers": {
+  "Listen": {
+   "mean": 0.824,
+   "BP1": 0.845,
+   "BP2": 0.843,
+   "BP3": 0.783
+  },
+  "all measurements, forest": {
+   "mean": 0.767,
+   "BP1": 0.788,
+   "BP2": 0.76,
+   "BP3": 0.751
+  },
+  "all measurements, nearest neighbours": {
+   "mean": 0.755,
+   "BP1": 0.777,
+   "BP2": 0.744,
+   "BP3": 0.743
+  },
+  "all measurements, free regression": {
+   "mean": 0.754,
+   "BP1": 0.786,
+   "BP2": 0.728,
+   "BP3": 0.748
+  },
+  "pitch, free regression": {
+   "mean": 0.736,
+   "BP1": 0.724,
+   "BP2": 0.707,
+   "BP3": 0.776
+  },
+  "pitch, bell curves": {
+   "mean": 0.718,
+   "BP1": 0.695,
+   "BP2": 0.73,
+   "BP3": 0.73
+  },
+  "all measurements, bell curves": {
+   "mean": 0.698,
+   "BP1": 0.72,
+   "BP2": 0.685,
+   "BP3": 0.69
+  },
+  "pitch, forest": {
+   "mean": 0.682,
+   "BP1": 0.688,
+   "BP2": 0.65,
+   "BP3": 0.707
+  },
+  "pitch, nearest neighbours": {
+   "mean": 0.676,
+   "BP1": 0.685,
+   "BP2": 0.658,
+   "BP3": 0.686
+  }
+ },
+ "25 answers": {
+  "Listen": {
+   "mean": 0.878,
+   "BP1": 0.901,
+   "BP2": 0.888,
+   "BP3": 0.846
+  },
+  "all measurements, free regression": {
+   "mean": 0.824,
+   "BP1": 0.832,
+   "BP2": 0.817,
+   "BP3": 0.823
+  },
+  "all measurements, forest": {
+   "mean": 0.816,
+   "BP1": 0.825,
+   "BP2": 0.823,
+   "BP3": 0.801
+  },
+  "all measurements, nearest neighbours": {
+   "mean": 0.8,
+   "BP1": 0.801,
+   "BP2": 0.811,
+   "BP3": 0.788
+  },
+  "all measurements, bell curves": {
+   "mean": 0.799,
+   "BP1": 0.784,
+   "BP2": 0.812,
+   "BP3": 0.8
+  },
+  "pitch, free regression": {
+   "mean": 0.76,
+   "BP1": 0.755,
+   "BP2": 0.75,
+   "BP3": 0.776
+  },
+  "pitch, bell curves": {
+   "mean": 0.752,
+   "BP1": 0.739,
+   "BP2": 0.754,
+   "BP3": 0.763
+  },
+  "pitch, forest": {
+   "mean": 0.698,
+   "BP1": 0.71,
+   "BP2": 0.69,
+   "BP3": 0.694
+  },
+  "pitch, nearest neighbours": {
+   "mean": 0.687,
+   "BP1": 0.698,
+   "BP2": 0.669,
+   "BP3": 0.693
+  }
+ },
+ "50 answers": {
+  "Listen": {
+   "mean": 0.89,
+   "BP1": 0.904,
+   "BP2": 0.896,
+   "BP3": 0.871
+  },
+  "all measurements, free regression": {
+   "mean": 0.847,
+   "BP1": 0.863,
+   "BP2": 0.835,
+   "BP3": 0.844
+  },
+  "all measurements, forest": {
+   "mean": 0.84,
+   "BP1": 0.847,
+   "BP2": 0.843,
+   "BP3": 0.83
+  },
+  "all measurements, bell curves": {
+   "mean": 0.822,
+   "BP1": 0.817,
+   "BP2": 0.837,
+   "BP3": 0.813
+  },
+  "all measurements, nearest neighbours": {
+   "mean": 0.816,
+   "BP1": 0.807,
+   "BP2": 0.833,
+   "BP3": 0.808
+  },
+  "pitch, free regression": {
+   "mean": 0.764,
+   "BP1": 0.755,
+   "BP2": 0.754,
+   "BP3": 0.783
+  },
+  "pitch, bell curves": {
+   "mean": 0.761,
+   "BP1": 0.746,
+   "BP2": 0.755,
+   "BP3": 0.783
+  },
+  "pitch, forest": {
+   "mean": 0.722,
+   "BP1": 0.728,
+   "BP2": 0.71,
+   "BP3": 0.729
+  },
+  "pitch, nearest neighbours": {
+   "mean": 0.702,
+   "BP1": 0.699,
+   "BP2": 0.701,
+   "BP3": 0.705
+  }
+ },
+ "100 answers": {
+  "Listen": {
+   "mean": 0.896,
+   "BP1": 0.904,
+   "BP2": 0.895,
+   "BP3": 0.89
+  },
+  "all measurements, free regression": {
+   "mean": 0.87,
+   "BP1": 0.88,
+   "BP2": 0.854,
+   "BP3": 0.875
+  },
+  "all measurements, forest": {
+   "mean": 0.856,
+   "BP1": 0.86,
+   "BP2": 0.861,
+   "BP3": 0.848
+  },
+  "all measurements, bell curves": {
+   "mean": 0.847,
+   "BP1": 0.843,
+   "BP2": 0.863,
+   "BP3": 0.835
+  },
+  "all measurements, nearest neighbours": {
+   "mean": 0.834,
+   "BP1": 0.837,
+   "BP2": 0.845,
+   "BP3": 0.819
+  },
+  "pitch, bell curves": {
+   "mean": 0.767,
+   "BP1": 0.755,
+   "BP2": 0.766,
+   "BP3": 0.78
+  },
+  "pitch, free regression": {
+   "mean": 0.767,
+   "BP1": 0.756,
+   "BP2": 0.765,
+   "BP3": 0.781
+  },
+  "pitch, forest": {
+   "mean": 0.731,
+   "BP1": 0.74,
+   "BP2": 0.727,
+   "BP3": 0.726
+  },
+  "pitch, nearest neighbours": {
+   "mean": 0.72,
+   "BP1": 0.722,
+   "BP2": 0.721,
+   "BP3": 0.716
+  }
+ }
+}

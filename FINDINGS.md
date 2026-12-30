@@ -452,7 +452,7 @@ So the confidence carries real information at new sites: answering half the reco
 
 Do the species that stay confidently wrong share a genus? More than chance: grouped by the species Listen names, the genus explains 47% of the spread in confident mistakes, against 25% when genera are shuffled (p = 0.03, 43 species; a hint, not proof). Confident suggestions of *Pipistrellus* and *Miniopterus* are wrong about half the time, of *Rhinolophus* about 6% of the time. Inside *Hipposideros* it depends on the species: *H. cervinus* and *H. galeritus* are wrong about half the time, *H. griffini* never in 15 recordings. A "check by hand" note could start from the genus and be replaced by the species' own record once there is one.
 
-## Test 17: the first real evenings (30 December 2026, rules in [PROTOCOL_JAMBI.md](PROTOCOL_JAMBI.md); `tools/jambi_passes.py`, `jambi_test.py`, `jambi_rivals.py`)
+## Test 17: the first real evenings (30 December 2026, rules in [PROTOCOL_JAMBI.md](PROTOCOL_JAMBI.md); `tools/jambi_passes.py`, `jambi_test.py`, `jambi_rivals.py`, `jambi_rivals_bat.py`)
 
 **Recordings.** 106 recordings, 45.3 hours of evenings at three oil palm plantation sites in Jambi, Sumatra, by Kevin Darras, Ellena Yusti, Ilham and colleagues, with 3,971 marks by people who know bats ([Darras et al. 2021](https://doi.org/10.1002/ece3.8356), CC BY). Listen had never seen anything like them: everything before was library recordings, nearly all of caught bats.
 
@@ -461,7 +461,7 @@ Do the species that stay confidently wrong share a genus? More than chance: grou
 2. **It also finds a lot that is no bat.** 46,508 passes in 45 hours, and 57% of them carry no expert mark. Most of those we looked at were insects.
 3. **It learns from a few answers.** With ten named passes of each of five kinds, from two sites, it sorts the third site right in 70% of the cases (61 to 77). Guessing gives 20 to 25%.
 4. **But the plain pitch does that just as well** (73%). By our own rules that is the headline of this part.
-5. **Bat or not a bat** it learns better than the pitch: after 25 answers a marked bat is ranked above one of the others in 88% of the cases, with the pitch alone in 75%.
+5. **Bat or not a bat** it learns better than the pitch: after 25 answers a marked bat is ranked above one of the others in 88% of the cases, with the pitch alone in 76%, with all measurements in 82%.
 
 ### Part 1: does it find the bats?
 
@@ -494,14 +494,14 @@ Five kinds: *P. stenopterus*, *R. sedulus*, the sound types B and C, and insects
 
 ### Part 3: bat or not?
 
-| Answers given | Listen | All measurements | Pitch alone |
+| Answers given | Listen | All measurements, best of four simple methods | Pitch alone, best of four |
 |---|---|---|---|
-| 10 | 0.82 | 0.72 | 0.73 |
-| 25 | **0.88** | 0.78 | 0.75 |
-| 50 | 0.89 | 0.79 | 0.75 |
-| 100 | 0.90 | 0.80 | 0.76 |
+| 10 | 0.82 | 0.77 | 0.74 |
+| 25 | **0.88** | 0.82 | 0.76 |
+| 50 | 0.89 | 0.85 | 0.76 |
+| 100 | 0.90 | 0.87 | 0.77 |
 
-The chance that a marked bat pass is ranked above one of the others. An unmarked pass can be a bat nobody marked, so these are lower limits. The simple methods had the restrained classifier here too.
+The chance that a marked bat pass is ranked above one of the others. An unmarked pass can be a bat nobody marked, so these are lower limits. The simple methods got the same fair chance as in part 2 (`tools/jambi_rivals_bat.py`), and here Listen stays ahead of all of them, at every number of answers.
 
 ### What we repaired because of these evenings
 - **Echoes counted as calls.** Listen saw 50 "calls" in a pass of 2.5 seconds, five times too many, most of them 1 to 3 ms long. Library recordings had hidden this.
