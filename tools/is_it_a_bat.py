@@ -33,7 +33,7 @@ def embed_all():
     print({f"{a}:{b}": len(v) for (a, b), v in pool.items()}, "chosen", len(rows), flush=True)
     have = {}
     if (J.J / "chosen.npz").exists():      # Test 17 has embedded some of them already, in the same way
-        z = np.load(J.J / "chosen.npz"); have = {(r["f"], r["i"]): z["E"][n] for n, r in enumerate(json.loads(str(z["rows"])))}
+        z = np.load(J.J / "chosen.npz"); done = z["E"]; have = {(r["f"], r["i"]): done[n] for n, r in enumerate(json.loads(str(z["rows"])))}
     def run(items, windows_of, path, **extra):
         E, buf, own, t0 = np.zeros((len(items), 1536), np.float32), [], [], time.time()
         def flush():

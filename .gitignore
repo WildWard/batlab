@@ -37,10 +37,13 @@ results/*
 !results/social_test_SEA_context.json
 !results/social_types_SEA_context.json
 !results/recordings_test18.csv
-# Tests 17 and 19 to 23: added together with their write-up
+# Tests 17 and 19 to 24, and the finished program
 !results/jambi_test.json
 !results/better_names.json
 !results/is_it_a_bat.json
 !results/name_a_few.json
 !results/trust_the_user.json
 !results/newcomer_button.json
+!results/jambi_rivals.json
+!results/both_together.json
+!results/final_listen.json

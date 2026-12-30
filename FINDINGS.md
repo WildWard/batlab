@@ -6,7 +6,7 @@ Every test we ran on recognising bats from their calls, in the order we ran them
 > 1. **Test 1:** six of the twelve files were read 16 times too slow. What it says about calls BatDetect2 "did not find" is withdrawn.
 > 2. **Tests 4 and 6:** the gain from more recording sites was not measured with the same amount of data. Repeated properly in Test 18.
 > 3. **Tests 2, 3, 5, 6, 8, 9, 10, 11, 13, 15 (Southeast Asia) and 16:** "unseen sites" there means place names kept out of the training, and many of them lie close to a place that was used. How much that matters is in Test 18. (This one is not marked again in each test.)
-> 4. **Tests 11 and 16:** the "real survey night" was a set of 48 library recordings with night-time file names. The first real evenings, 45 hours from three oil palm plantation sites in Sumatra, are in Test 17 ([rules](PROTOCOL_JAMBI.md)): {T17}
+> 4. **Tests 11 and 16:** the "real survey night" was a set of 48 library recordings with night-time file names. The first real evenings, 45 hours from three oil palm plantation sites in Sumatra, are in Test 17 ([rules](PROTOCOL_JAMBI.md)). The bats are found, learning from a few answers works, and the plain call frequency tells the sound types apart as well as the program does.
 >
 > Smaller corrections of the same day, made in the text: how the twelve files of Test 1 are stored; the licence note; the number of bat species in the region; which ChiroVox species Tests 3, 6 and 7 hold; the number of genera in Tests 7 and 10 (27 and 35, not 28 and 36), and what that mistake did to the genus scores (note under Test 6); one example in Test 8; the sample of Test 14; which set of Test 15 is mostly free flight; two numbers in Test 16. The older versions are in the history of this file.
 
@@ -452,6 +452,64 @@ So the confidence carries real information at new sites: answering half the reco
 
 Do the species that stay confidently wrong share a genus? More than chance: grouped by the species Listen names, the genus explains 47% of the spread in confident mistakes, against 25% when genera are shuffled (p = 0.03, 43 species; a hint, not proof). Confident suggestions of *Pipistrellus* and *Miniopterus* are wrong about half the time, of *Rhinolophus* about 6% of the time. Inside *Hipposideros* it depends on the species: *H. cervinus* and *H. galeritus* are wrong about half the time, *H. griffini* never in 15 recordings. A "check by hand" note could start from the genus and be replaced by the species' own record once there is one.
 
+## Test 17: the first real evenings (30 December 2026, rules in [PROTOCOL_JAMBI.md](PROTOCOL_JAMBI.md); `tools/jambi_passes.py`, `jambi_test.py`, `jambi_rivals.py`)
+
+**Recordings.** 106 recordings, 45.3 hours of evenings at three oil palm plantation sites in Jambi, Sumatra, by Kevin Darras, Ellena Yusti, Ilham and colleagues, with 3,971 marks by people who know bats ([Darras et al. 2021](https://doi.org/10.1002/ece3.8356), CC BY). Listen had never seen anything like them: everything before was library recordings, nearly all of caught bats.
+
+**In short**
+1. **It finds the bats.** 97.2% (96.5 to 97.9) of 3,357 bat marks have a Listen pass at the same moment and at the right pitch. In time alone it is 99.9%.
+2. **It also finds a lot that is no bat.** 46,508 passes in 45 hours, and 57% of them carry no expert mark. Most of those we looked at were insects.
+3. **It learns from a few answers.** With ten named passes of each of five kinds, from two sites, it sorts the third site right in 70% of the cases (61 to 77). Guessing gives 20 to 25%.
+4. **But the plain pitch does that just as well** (73%). By our own rules that is the headline of this part.
+5. **Bat or not a bat** it learns better than the pitch: after 25 answers a marked bat is ranked above one of the others in 88% of the cases, with the pitch alone in 75%.
+
+### Part 1: does it find the bats?
+
+| Marks | Number | Found in time | Found at the right pitch | 95% interval |
+|---|---|---|---|---|
+| All bats | 3,357 | 99.9% | **97.2%** | 96.5-97.9 |
+| "C bat call" | 1,155 | 100% | 97.0% | 95.8-98.1 |
+| *Pipistrellus stenopterus* | 1,120 | 99.7% | 98.1% | 97.1-99.0 |
+| "B bat call" | 971 | 99.9% | 97.1% | 95.8-98.4 |
+| *Rhinolophus sedulus* | 94 | 100% | 92.6% | 90.2-100 |
+
+**How hard is that?** Not as hard as it sounds. Listen's passes cover 44% of these evenings, so a mark put down at a random moment would still count as found at the right pitch in 61% of the cases. 97% is far above that, but it is not 97% against zero.
+
+**The measured pitch.** In passes that lie under marks of one kind, the characteristic frequency Listen measures is inside the expert's box (3 kHz margin) in 88 to 93% of the cases, and in 95 to 98% where Listen itself calls the calls clear. The exception is the rare *R. sedulus* (164 passes): 44%, because louder animals call over its faint 65 kHz tone and Listen gives one answer per pass.
+
+### Part 2: does it learn from a few labels?
+
+Five kinds: *P. stenopterus*, *R. sedulus*, the sound types B and C, and insects. Train on two sites, test on the third, 20 draws. Mean over the kinds of the share right.
+
+| Labels per kind | Listen | All measurements, best of five simple methods | **Pitch alone, best of five simple methods** |
+|---|---|---|---|
+| 5 | 67% | 68% | **72%** |
+| 10 | **70%** (61-77) | 70% | **73%** |
+| 40 | 72% | 72% | 71% |
+
+- **How the first reading was wrong.** The rules asked for a comparison with "call frequency alone, the simple rule a person would use". Our script gave the pitch to the same strongly restrained classifier that Listen uses, which cannot bend one number into five kinds. It got 39%, and Listen looked 31 points better. Before believing that, we gave the pitch five ordinary methods (`tools/jambi_rivals.py`): the nearest known calls, the nearest average, bell curves, a free regression, a forest. The best one is as good as Listen. That is what counts.
+- Where Listen shows 70% or more, it is right in 79% of the cases.
+- The most common mistake is B taken for *P. stenopterus* and the other way round. Their pitch overlaps.
+- Left out: passes with marks of several kinds (4,164) and passes less than half covered (694).
+
+### Part 3: bat or not?
+
+| Answers given | Listen | All measurements | Pitch alone |
+|---|---|---|---|
+| 10 | 0.82 | 0.72 | 0.73 |
+| 25 | **0.88** | 0.78 | 0.75 |
+| 50 | 0.89 | 0.79 | 0.75 |
+| 100 | 0.90 | 0.80 | 0.76 |
+
+The chance that a marked bat pass is ranked above one of the others. An unmarked pass can be a bat nobody marked, so these are lower limits. The simple methods had the restrained classifier here too.
+
+### What we repaired because of these evenings
+- **Echoes counted as calls.** Listen saw 50 "calls" in a pass of 2.5 seconds, five times too many, most of them 1 to 3 ms long. Library recordings had hidden this.
+- **Hiss first.** Passes without a clear call used to come first in the review, because Listen is least sure about them. Now they come last. "No clear call" alone already sets apart 62 to 69% of what has no bat mark, and 11 to 17% of the marked bats.
+- The numbers above are from the program as it was before these repairs. With the repaired measurements part 2 stays the same (70%).
+
+**Limits.** Three sites in one region, nine evenings, one kind of recorder, nothing above 96 kHz. B and C are sound types, not species. The experts' boxes are wide (about 20 kHz), so "the right pitch" is a mild test. A small trial on 18 of these recordings came before the rules, see there; without those files part 2 gives 72% instead of 70%.
+
 ## Test 18: Tests 4 and 6 again, without their two mistakes (30 December 2026, `tools/retest_sites.py`)
 
 The same library set as Test 6, downloaded again: 590 recordings, 47 species, 85 place names. Two questions, both answered wrongly or too kindly before.
@@ -490,3 +548,82 @@ By distance to the nearest training recording of the same species (Listen, the s
 - **How places are joined.** Names are joined in chains, and a name like "cave" can stand for several caves, so one group can hold places more than 5 km apart. The widest is 62 km across. That makes the test harder, not easier.
 - **The recordings** are the same ones as in October, checked by ChiroVox number: 590 of the 595. The five missing ones belong to two species that came from one place each (*R. lepidus*, *R. stheno*). The number, species and place group of all 590 are in `results/recordings_test18.csv`. Library recordings only.
 - **The call measurements** behind the Listen rows are from before the constant-tone repair of the same afternoon; repeated with fixed folds, the row for new places gives 45.2% species and 81.1% genus with those, and 45.1% and 81.1% with the repaired ones.
+
+## Test 19: can the species be named better at a new place? (30 December 2026, rules in [PROTOCOL_BETTER.md](PROTOCOL_BETTER.md); `tools/better_inputs.py`, `tools/better_names.py`) Negative
+
+48 recipes: noise removed first or not, calls slowed 12 or 24 times, two ways to read the numbers out of Perch, four classifiers. In every one of 25 folds the recipes compete inside the training places only; the winner then sees the test places once.
+
+| | Species at new places | 95% over recordings | over places | Genus |
+|---|---|---|---|---|
+| Listen as it is | 45.1% | 41-49 | 39-54 | 81.1% |
+| The winner of each fold | 44.2% | 41-48 | 38-54 | 81.6% |
+| Difference | -0.9 points | -3.3 to +1.4 | -2.9 to +2.2 | +0.5 |
+
+**No gain, so Listen stays as it is.** Looking back, the best single recipe (noise removed, slowed 24 times, differences between places weakened) reaches 47.8%. Picking it after seeing this table and writing 48% everywhere is what the rules are there to prevent: the choice made without the test places did not find it. The winners inside the training places also showed far too much confidence somewhere new (of the fifth they were surest about, 58% were right, against 77% for Listen as it is).
+
+What limits the number is not the recipe. It is that a library from other places knows the bats of this place only so well. See Test 21 for what helps.
+
+{TEST20}
+
+## Test 21: how good is Listen at a new place once its user has named a few bats there? (30 December 2026, rules in [PROTOCOL_BETTER.md](PROTOCOL_BETTER.md); `tools/name_a_few.py`)
+
+Tests 18 and 19 ask what the program can do alone. This one asks what it is made for. Every place of Test 18 is the new place once; the library is everything from the other places; the user names 0 to 3 recordings of each species with at least four recordings there; the rest is the test.
+
+| Named recordings per species | Right at the first try | Among the first three | Right, test from another day | Among three, another day | The same answers without a library |
+|---|---|---|---|---|---|
+| 0 | 31% (24-49) | 57% | 26% | 54% | - |
+| 1 | 60% (56-69) | 87% | 50% | 84% | 69% |
+| 2 | 72% (67-80) | 92% | 63% | 90% | 79% |
+| 3 | 79% (74-86) | 95% | 69% | 93% | 82% |
+
+In brackets: 95% intervals over places. 435 recordings, 44 species, 11 places; "another day": 292 recordings that were made on another day than every named recording of their species.
+
+**It learns fast.** Before any answer it is right in about three of ten cases, partly because 28% of the test recordings belong to species the library does not hold. After three named recordings of each species it is right in about eight of ten, and nearly always the right one is among the three it offers.
+
+**Limits.** 44 species at 11 places, library recordings, nearly all of caught bats. Every species of the place gets named here; a real survey also holds bats nobody has named yet, see Tests 22 and 23. Recordings of one evening can be the same animal, so the rows for "another day" are the more careful ones.
+
+## Tests 22 and 23: how much weight should the user's own answers get? (30 December 2026, `tools/trust_the_user.py`, `tools/newcomer_button.py`)
+
+In Test 21 the few answers alone did better than the same answers together with the library. So Listen trusted its user too little. In these two tests a random third of the species at a place has not been named yet, as in a real survey. The best setting for each place is chosen on the other places.
+
+**Test 22: not adopted.** Making a bat 30 times more likely once it was named here brought +5.7 points (3.5 to 10.9 over places) for the first suggestion. But a bat not named yet was then among the three suggestions in 29 to 31% of the cases instead of 52 to 55%. Our rule allowed a loss of 5 points at most. A program that hides the newcomer is the wrong program for a survey.
+
+**Test 23: adopted.** A bat named here becomes 3 times more likely, and the third of the three buttons is kept for the likeliest bat that has not been named here.
+
+| Named recordings per species | First suggestion right, before | now | Bats already named, before | now | Newcomer among the three, before | now |
+|---|---|---|---|---|---|---|
+| 1 | 50% | **56%** | 60% | **71%** | 55% | 52% |
+| 2 | 59% | **62%** | 75% | **81%** | 53% | 50% |
+| 3 | 63% | **64%** | 81% | **85%** | 52% | 49% |
+
+On average +3.5 points (2.1 to 5.3 over places) for the first suggestion, -2.7 points for the newcomers. Where Listen shows 70% or more it is right in 76 to 82% of the cases, as before, and it is that sure more often. Test 23 looks at the same recordings as Test 22 a second time. 9 places, 424 recordings, 44 species.
+
+## Test 24: frequency and sound together (30 December 2026, `tools/both_together.py`)
+
+After Test 17 the natural step: multiply Listen's probabilities with a rule for the pitch, learned from the same calls. One recipe, fixed before the run, three situations.
+
+| Situation | Listen | Both together | |
+|---|---|---|---|
+| Evenings from Jambi, 10 labels per kind | 70% | **73%** | better at all three sites |
+| New place, 3 named recordings per species | **78%** | 74% | |
+| New place, nothing named | **45%** | 42% | |
+
+**Not adopted.** With five kinds and no library the pitch helps. With 47 species from other places it hurts: many species share a pitch, and the same species can call at another pitch in another region. The rule said it must not lose more than 1 point anywhere. Listen stays as it is, and shows the known pitches next to each call for the person who decides.
+
+## The finished program: WildWard Listen 0.6.0 (30 December 2026, `tools/measure_library.py`, `tools/final_listen.py`)
+
+Nothing is chosen here. These are the recipes of Tests 18, 21 and 23 once more, with the measurements and the rule for named bats that go out with version 0.6.0. Library recordings, 95% intervals over places.
+
+| Situation | Right at the first try | Right one among the three it offers | Right genus | Right where 70% or more is shown |
+|---|---|---|---|---|
+| Places it knows (590 recordings, 47 species) | 82% (75-87) | 96% (92-97) | 92% | 94% (of 64% of the recordings) |
+| **New place, nothing named**, species the library holds (488, 38 species) | 45% (39-54) | 75% (69-81) | 81% | 69% (of 32% of the recordings) |
+| New place, nothing named, all species there (435, 44 species) | 31% (23-49) | 57% (41-77) | 77% | 51% (of 25% of the recordings) |
+| New place, 1 recording of each species named | 69% (64-78) | 88% (84-93) | 88% | 89% (of 48% of the recordings) |
+| New place, 2 named | 78% (73-86) | 91% (88-95) | 90% | 92% (of 61% of the recordings) |
+| **New place, 3 named** | 82% (78-90) | 94% (91-97) | 92% | 94% (of 67% of the recordings) |
+| New place, 3 named, tested on another day (292) | 75% (68-85) | 91% (88-97) | 90% | 88% (of 54% of the recordings) |
+| A third of the species not named yet, 3 named of the others: the named ones | 84% (80-90) | 95% (92-98) | 92% | 94% (of 70% of the recordings) |
+| the same, the newcomers | 18% (12-36) | 50% (36-68) | 74% | 23% (of 35% of the recordings) |
+
+Read the last row twice. A bat nobody has named here is offered as one of three in half of the cases only, and where Listen is sure of itself it is mostly wrong about it. So: listen to every pass before confirming, and use "Not in my library".

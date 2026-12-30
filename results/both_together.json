@@ -1,0 +1,246 @@
+{
+ "A": {
+  "1 labels": {
+   "Listen today": {
+    "mean": 0.518,
+    "BP1": 0.537,
+    "BP2": 0.535,
+    "BP3": 0.482
+   },
+   "both together": {
+    "mean": 0.562,
+    "BP1": 0.565,
+    "BP2": 0.57,
+    "BP3": 0.552
+   },
+   "Listen today, old measuring": {
+    "mean": 0.518,
+    "BP1": 0.537,
+    "BP2": 0.538,
+    "BP3": 0.48
+   },
+   "frequency alone, nearest neighbours": {
+    "mean": 0.217,
+    "BP1": 0.2,
+    "BP2": 0.2,
+    "BP3": 0.25
+   }
+  },
+  "2 labels": {
+   "Listen today": {
+    "mean": 0.618,
+    "BP1": 0.589,
+    "BP2": 0.679,
+    "BP3": 0.586
+   },
+   "both together": {
+    "mean": 0.642,
+    "BP1": 0.606,
+    "BP2": 0.688,
+    "BP3": 0.634
+   },
+   "Listen today, old measuring": {
+    "mean": 0.617,
+    "BP1": 0.589,
+    "BP2": 0.674,
+    "BP3": 0.587
+   },
+   "frequency alone, nearest neighbours": {
+    "mean": 0.332,
+    "BP1": 0.292,
+    "BP2": 0.313,
+    "BP3": 0.391
+   }
+  },
+  "5 labels": {
+   "Listen today": {
+    "mean": 0.666,
+    "BP1": 0.632,
+    "BP2": 0.729,
+    "BP3": 0.636
+   },
+   "both together": {
+    "mean": 0.698,
+    "BP1": 0.656,
+    "BP2": 0.755,
+    "BP3": 0.684
+   },
+   "Listen today, old measuring": {
+    "mean": 0.667,
+    "BP1": 0.634,
+    "BP2": 0.73,
+    "BP3": 0.637
+   },
+   "frequency alone, nearest neighbours": {
+    "mean": 0.721,
+    "BP1": 0.673,
+    "BP2": 0.791,
+    "BP3": 0.699
+   }
+  },
+  "10 labels": {
+   "Listen today": {
+    "mean": 0.697,
+    "BP1": 0.641,
+    "BP2": 0.77,
+    "BP3": 0.679
+   },
+   "both together": {
+    "mean": 0.733,
+    "BP1": 0.68,
+    "BP2": 0.798,
+    "BP3": 0.721
+   },
+   "Listen today, old measuring": {
+    "mean": 0.697,
+    "BP1": 0.643,
+    "BP2": 0.77,
+    "BP3": 0.678
+   },
+   "frequency alone, nearest neighbours": {
+    "mean": 0.731,
+    "BP1": 0.686,
+    "BP2": 0.798,
+    "BP3": 0.709
+   }
+  },
+  "20 labels": {
+   "Listen today": {
+    "mean": 0.709,
+    "BP1": 0.676,
+    "BP2": 0.77,
+    "BP3": 0.681
+   },
+   "both together": {
+    "mean": 0.74,
+    "BP1": 0.701,
+    "BP2": 0.799,
+    "BP3": 0.719
+   },
+   "Listen today, old measuring": {
+    "mean": 0.71,
+    "BP1": 0.678,
+    "BP2": 0.77,
+    "BP3": 0.682
+   },
+   "frequency alone, nearest neighbours": {
+    "mean": 0.727,
+    "BP1": 0.692,
+    "BP2": 0.788,
+    "BP3": 0.702
+   }
+  },
+  "40 labels": {
+   "Listen today": {
+    "mean": 0.716,
+    "BP1": 0.679,
+    "BP2": 0.774,
+    "BP3": 0.697
+   },
+   "both together": {
+    "mean": 0.75,
+    "BP1": 0.711,
+    "BP2": 0.806,
+    "BP3": 0.733
+   },
+   "Listen today, old measuring": {
+    "mean": 0.718,
+    "BP1": 0.681,
+    "BP2": 0.775,
+    "BP3": 0.697
+   },
+   "frequency alone, nearest neighbours": {
+    "mean": 0.722,
+    "BP1": 0.698,
+    "BP2": 0.757,
+    "BP3": 0.711
+   }
+  }
+ },
+ "B": {
+  "0 named (right, among the first three)": {
+   "Listen today": [
+    0.306,
+    0.564
+   ],
+   "both together": [
+    0.283,
+    0.589
+   ],
+   "difference": -0.023,
+   "over places": [
+    -0.079,
+    0.028
+   ],
+   "recordings": 431
+  },
+  "1 named (right, among the first three)": {
+   "Listen today": [
+    0.602,
+    0.865
+   ],
+   "both together": [
+    0.571,
+    0.868
+   ],
+   "difference": -0.031,
+   "over places": [
+    -0.116,
+    0.042
+   ],
+   "recordings": 431
+  },
+  "2 named (right, among the first three)": {
+   "Listen today": [
+    0.722,
+    0.922
+   ],
+   "both together": [
+    0.687,
+    0.928
+   ],
+   "difference": -0.035,
+   "over places": [
+    -0.054,
+    -0.003
+   ],
+   "recordings": 431
+  },
+  "3 named (right, among the first three)": {
+   "Listen today": [
+    0.783,
+    0.943
+   ],
+   "both together": [
+    0.742,
+    0.947
+   ],
+   "difference": -0.041,
+   "over places": [
+    -0.057,
+    -0.016
+   ],
+   "recordings": 431
+  }
+ },
+ "C": {
+  "new place, no label (right, right genus, among the first three)": {
+   "Listen today": [
+    0.45,
+    0.811,
+    0.754
+   ],
+   "both together": [
+    0.423,
+    0.784,
+    0.76
+   ],
+   "difference": -0.027,
+   "over places": [
+    -0.064,
+    0.018
+   ],
+   "recordings": 488
+  }
+ }
+}

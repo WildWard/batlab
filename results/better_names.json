@@ -1,0 +1,171 @@
+{
+ "recordings": 488,
+ "places": 15,
+ "Listen as it is": {
+  "species": 0.451,
+  "over recordings": [
+   0.412,
+   0.49
+  ],
+  "over places": [
+   0.386,
+   0.544
+  ],
+  "genus": 0.811,
+  "genus over recordings": [
+   0.778,
+   0.84
+  ]
+ },
+ "picked inside the training folds": {
+  "species": 0.442,
+  "over recordings": [
+   0.406,
+   0.479
+  ],
+  "over places": [
+   0.382,
+   0.535
+  ],
+  "genus": 0.816,
+  "genus over recordings": [
+   0.787,
+   0.844
+  ]
+ },
+ "difference": {
+  "species": -0.009,
+  "over recordings": [
+   -0.033,
+   0.014
+  ],
+  "over places": [
+   -0.029,
+   0.022
+  ],
+  "genus": 0.005,
+  "genus over recordings": [
+   -0.012,
+   0.022
+  ]
+ },
+ "right species among the first three": {
+  "Listen": 0.759,
+  "picked": 0.733
+ },
+ "picked how often": {
+  "clean24 / M / places": 5,
+  "plain12 / M / listen": 4,
+  "clean12+24 / M / listen": 3,
+  "clean24 / M / lda": 3,
+  "clean12+24 / M / places": 2,
+  "clean12+24 / M / frequency": 2,
+  "clean24 / M / listen": 2,
+  "clean24 / S / frequency": 1,
+  "clean24 / MS / listen": 1,
+  "clean24 / M / frequency": 1,
+  "plain12 / M / frequency": 1
+ },
+ "with hindsight": {
+  "clean24 / M / places": 0.478,
+  "clean24 / M / lda": 0.471,
+  "clean24 / M / frequency": 0.47,
+  "clean12+24 / M / listen": 0.47,
+  "clean12+24 / M / places": 0.47,
+  "clean12+24 / M / lda": 0.469,
+  "clean24 / M / listen": 0.468,
+  "clean24 / MS / frequency": 0.468,
+  "clean24 / MS / places": 0.467,
+  "clean12+24 / MS / places": 0.464,
+  "clean12+24 / M / frequency": 0.461,
+  "clean12+24 / MS / listen": 0.457,
+  "clean24 / MS / lda": 0.456,
+  "clean12+24 / S / places": 0.456,
+  "clean24 / S / places": 0.455,
+  "clean12+24 / MS / lda": 0.454,
+  "clean24 / MS / listen": 0.452,
+  "plain12 / M / listen": 0.451,
+  "clean24 / S / listen": 0.45,
+  "clean12 / M / listen": 0.445,
+  "clean12+24 / S / listen": 0.444,
+  "plain12 / M / places": 0.443,
+  "clean12 / M / places": 0.441,
+  "clean12+24 / MS / frequency": 0.441,
+  "plain12 / M / lda": 0.44,
+  "clean12 / M / lda": 0.439,
+  "clean24 / S / frequency": 0.439,
+  "plain12 / M / frequency": 0.438,
+  "clean24 / S / lda": 0.437,
+  "clean12 / M / frequency": 0.434,
+  "plain12 / MS / places": 0.433,
+  "clean12 / MS / listen": 0.432,
+  "plain12 / MS / listen": 0.429,
+  "clean12 / MS / places": 0.428,
+  "plain12 / MS / frequency": 0.424,
+  "plain12 / MS / lda": 0.423,
+  "clean12+24 / S / lda": 0.422,
+  "clean12+24 / S / frequency": 0.422,
+  "clean12 / MS / frequency": 0.407,
+  "clean12 / MS / lda": 0.406,
+  "clean12 / S / places": 0.398,
+  "clean12 / S / listen": 0.397,
+  "plain12 / S / places": 0.394,
+  "plain12 / S / frequency": 0.392,
+  "plain12 / S / listen": 0.39,
+  "clean12 / S / frequency": 0.382,
+  "clean12 / S / lda": 0.372,
+  "plain12 / S / lda": 0.366
+ },
+ "answering only the surest, Listen": {
+  "20%": {
+   "right": 0.771,
+   "from": 0.81
+  },
+  "30%": {
+   "right": 0.708,
+   "from": 0.72
+  },
+  "40%": {
+   "right": 0.665,
+   "from": 0.62
+  },
+  "50%": {
+   "right": 0.623,
+   "from": 0.54
+  },
+  "75%": {
+   "right": 0.529,
+   "from": 0.36
+  },
+  "100%": {
+   "right": 0.456,
+   "from": 0.08
+  }
+ },
+ "answering only the surest, picked": {
+  "20%": {
+   "right": 0.578,
+   "from": 0.96
+  },
+  "30%": {
+   "right": 0.582,
+   "from": 0.89
+  },
+  "40%": {
+   "right": 0.571,
+   "from": 0.79
+  },
+  "50%": {
+   "right": 0.561,
+   "from": 0.69
+  },
+  "75%": {
+   "right": 0.511,
+   "from": 0.44
+  },
+  "100%": {
+   "right": 0.449,
+   "from": 0.08
+  }
+ }
+}

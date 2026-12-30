@@ -1,0 +1,208 @@
+{
+ "share of the evening inside passes": 0.441,
+ "a mark put down at random would count as found, right frequency": 0.606,
+ "k=5": {
+  "frequency, nearest neighbours": {
+   "mean": 0.716,
+   "BP1": 0.673,
+   "BP2": 0.782,
+   "BP3": 0.692
+  },
+  "frequency, bell curves": {
+   "mean": 0.686,
+   "BP1": 0.681,
+   "BP2": 0.734,
+   "BP3": 0.643
+  },
+  "measurements, forest": {
+   "mean": 0.681,
+   "BP1": 0.62,
+   "BP2": 0.755,
+   "BP3": 0.67
+  },
+  "frequency, forest": {
+   "mean": 0.676,
+   "BP1": 0.638,
+   "BP2": 0.745,
+   "BP3": 0.644
+  },
+  "Listen": {
+   "mean": 0.667,
+   "BP1": 0.634,
+   "BP2": 0.73,
+   "BP3": 0.637
+  },
+  "frequency, nearest class centre": {
+   "mean": 0.654,
+   "BP1": 0.659,
+   "BP2": 0.704,
+   "BP3": 0.599
+  },
+  "frequency, free regression": {
+   "mean": 0.654,
+   "BP1": 0.659,
+   "BP2": 0.706,
+   "BP3": 0.598
+  },
+  "measurements, bell curves": {
+   "mean": 0.605,
+   "BP1": 0.541,
+   "BP2": 0.653,
+   "BP3": 0.62
+  },
+  "measurements, nearest class centre": {
+   "mean": 0.546,
+   "BP1": 0.49,
+   "BP2": 0.628,
+   "BP3": 0.519
+  },
+  "measurements, free regression": {
+   "mean": 0.515,
+   "BP1": 0.457,
+   "BP2": 0.582,
+   "BP3": 0.504
+  },
+  "measurements, nearest neighbours": {
+   "mean": 0.509,
+   "BP1": 0.459,
+   "BP2": 0.594,
+   "BP3": 0.474
+  }
+ },
+ "k=10": {
+  "frequency, nearest neighbours": {
+   "mean": 0.732,
+   "BP1": 0.701,
+   "BP2": 0.792,
+   "BP3": 0.702
+  },
+  "measurements, forest": {
+   "mean": 0.7,
+   "BP1": 0.643,
+   "BP2": 0.775,
+   "BP3": 0.682
+  },
+  "Listen": {
+   "mean": 0.697,
+   "BP1": 0.643,
+   "BP2": 0.77,
+   "BP3": 0.678
+  },
+  "frequency, bell curves": {
+   "mean": 0.695,
+   "BP1": 0.673,
+   "BP2": 0.751,
+   "BP3": 0.66
+  },
+  "frequency, free regression": {
+   "mean": 0.688,
+   "BP1": 0.698,
+   "BP2": 0.731,
+   "BP3": 0.636
+  },
+  "frequency, nearest class centre": {
+   "mean": 0.684,
+   "BP1": 0.7,
+   "BP2": 0.725,
+   "BP3": 0.629
+  },
+  "frequency, forest": {
+   "mean": 0.678,
+   "BP1": 0.638,
+   "BP2": 0.737,
+   "BP3": 0.659
+  },
+  "measurements, bell curves": {
+   "mean": 0.642,
+   "BP1": 0.565,
+   "BP2": 0.726,
+   "BP3": 0.635
+  },
+  "measurements, nearest class centre": {
+   "mean": 0.591,
+   "BP1": 0.549,
+   "BP2": 0.664,
+   "BP3": 0.56
+  },
+  "measurements, nearest neighbours": {
+   "mean": 0.582,
+   "BP1": 0.533,
+   "BP2": 0.65,
+   "BP3": 0.564
+  },
+  "measurements, free regression": {
+   "mean": 0.551,
+   "BP1": 0.499,
+   "BP2": 0.632,
+   "BP3": 0.523
+  }
+ },
+ "k=40": {
+  "measurements, forest": {
+   "mean": 0.724,
+   "BP1": 0.689,
+   "BP2": 0.777,
+   "BP3": 0.707
+  },
+  "Listen": {
+   "mean": 0.718,
+   "BP1": 0.681,
+   "BP2": 0.775,
+   "BP3": 0.697
+  },
+  "frequency, nearest neighbours": {
+   "mean": 0.714,
+   "BP1": 0.7,
+   "BP2": 0.74,
+   "BP3": 0.702
+  },
+  "frequency, forest": {
+   "mean": 0.699,
+   "BP1": 0.693,
+   "BP2": 0.74,
+   "BP3": 0.665
+  },
+  "frequency, bell curves": {
+   "mean": 0.695,
+   "BP1": 0.71,
+   "BP2": 0.719,
+   "BP3": 0.657
+  },
+  "frequency, free regression": {
+   "mean": 0.695,
+   "BP1": 0.702,
+   "BP2": 0.721,
+   "BP3": 0.662
+  },
+  "frequency, nearest class centre": {
+   "mean": 0.692,
+   "BP1": 0.703,
+   "BP2": 0.718,
+   "BP3": 0.656
+  },
+  "measurements, nearest neighbours": {
+   "mean": 0.688,
+   "BP1": 0.654,
+   "BP2": 0.728,
+   "BP3": 0.681
+  },
+  "measurements, bell curves": {
+   "mean": 0.68,
+   "BP1": 0.633,
+   "BP2": 0.741,
+   "BP3": 0.665
+  },
+  "measurements, nearest class centre": {
+   "mean": 0.634,
+   "BP1": 0.588,
+   "BP2": 0.676,
+   "BP3": 0.638
+  },
+  "measurements, free regression": {
+   "mean": 0.609,
+   "BP1": 0.567,
+   "BP2": 0.679,
+   "BP3": 0.582
+  }
+ }
+}

@@ -1,0 +1,574 @@
+{
+ "a third not named yet, 0 named": {
+  "right": 0.309,
+  "over recordings": [
+   0.267,
+   0.354
+  ],
+  "over places": [
+   0.231,
+   0.484
+  ],
+  "among the three": 0.559,
+  "among the three, over places": [
+   0.394,
+   0.768
+  ],
+  "right genus": 0.767,
+  "genus, over places": [
+   0.647,
+   0.848
+  ],
+  "shown 70% or more": 0.252,
+  "right when shown 70% or more": 0.509,
+  "recordings": 424,
+  "species": 44,
+  "places": 9
+ },
+ "a third not named yet, 0 named: bats already named": {
+  "right": 0.308,
+  "over recordings": [
+   0.265,
+   0.353
+  ],
+  "over places": [
+   0.234,
+   0.493
+  ],
+  "among the three": 0.557,
+  "among the three, over places": [
+   0.393,
+   0.755
+  ],
+  "right genus": 0.765,
+  "genus, over places": [
+   0.652,
+   0.845
+  ],
+  "shown 70% or more": 0.251,
+  "right when shown 70% or more": 0.528,
+  "recordings": 422,
+  "species": 44,
+  "places": 9
+ },
+ "a third not named yet, 0 named: newcomers": {
+  "right": 0.284,
+  "over recordings": [
+   0.24,
+   0.328
+  ],
+  "over places": [
+   0.208,
+   0.43
+  ],
+  "among the three": 0.542,
+  "among the three, over places": [
+   0.36,
+   0.755
+  ],
+  "right genus": 0.771,
+  "genus, over places": [
+   0.651,
+   0.852
+  ],
+  "shown 70% or more": 0.247,
+  "right when shown 70% or more": 0.462,
+  "recordings": 384,
+  "species": 43,
+  "places": 7
+ },
+ "a third not named yet, 1 named": {
+  "right": 0.552,
+  "over recordings": [
+   0.521,
+   0.584
+  ],
+  "over places": [
+   0.507,
+   0.692
+  ],
+  "among the three": 0.78,
+  "among the three, over places": [
+   0.746,
+   0.859
+  ],
+  "right genus": 0.853,
+  "genus, over places": [
+   0.821,
+   0.891
+  ],
+  "shown 70% or more": 0.443,
+  "right when shown 70% or more": 0.771,
+  "recordings": 424,
+  "species": 44,
+  "places": 9
+ },
+ "a third not named yet, 1 named: bats already named": {
+  "right": 0.702,
+  "over recordings": [
+   0.667,
+   0.736
+  ],
+  "over places": [
+   0.657,
+   0.798
+  ],
+  "among the three": 0.896,
+  "among the three, over places": [
+   0.87,
+   0.936
+  ],
+  "right genus": 0.884,
+  "genus, over places": [
+   0.845,
+   0.914
+  ],
+  "shown 70% or more": 0.505,
+  "right when shown 70% or more": 0.882,
+  "recordings": 422,
+  "species": 44,
+  "places": 9
+ },
+ "a third not named yet, 1 named: newcomers": {
+  "right": 0.195,
+  "over recordings": [
+   0.157,
+   0.233
+  ],
+  "over places": [
+   0.137,
+   0.349
+  ],
+  "among the three": 0.51,
+  "among the three, over places": [
+   0.354,
+   0.693
+  ],
+  "right genus": 0.781,
+  "genus, over places": [
+   0.735,
+   0.829
+  ],
+  "shown 70% or more": 0.299,
+  "right when shown 70% or more": 0.275,
+  "recordings": 384,
+  "species": 43,
+  "places": 7
+ },
+ "a third not named yet, 2 named": {
+  "right": 0.614,
+  "over recordings": [
+   0.585,
+   0.643
+  ],
+  "over places": [
+   0.57,
+   0.724
+  ],
+  "among the three": 0.798,
+  "among the three, over places": [
+   0.767,
+   0.865
+  ],
+  "right genus": 0.861,
+  "genus, over places": [
+   0.837,
+   0.897
+  ],
+  "shown 70% or more": 0.54,
+  "right when shown 70% or more": 0.812,
+  "recordings": 424,
+  "species": 44,
+  "places": 9
+ },
+ "a third not named yet, 2 named: bats already named": {
+  "right": 0.797,
+  "over recordings": [
+   0.768,
+   0.825
+  ],
+  "over places": [
+   0.748,
+   0.874
+  ],
+  "among the three": 0.929,
+  "among the three, over places": [
+   0.904,
+   0.966
+  ],
+  "right genus": 0.907,
+  "genus, over places": [
+   0.869,
+   0.94
+  ],
+  "shown 70% or more": 0.637,
+  "right when shown 70% or more": 0.921,
+  "recordings": 422,
+  "species": 44,
+  "places": 9
+ },
+ "a third not named yet, 2 named: newcomers": {
+  "right": 0.189,
+  "over recordings": [
+   0.151,
+   0.227
+  ],
+  "over places": [
+   0.127,
+   0.347
+  ],
+  "among the three": 0.503,
+  "among the three, over places": [
+   0.352,
+   0.679
+  ],
+  "right genus": 0.764,
+  "genus, over places": [
+   0.717,
+   0.822
+  ],
+  "shown 70% or more": 0.33,
+  "right when shown 70% or more": 0.248,
+  "recordings": 384,
+  "species": 43,
+  "places": 7
+ },
+ "a third not named yet, 3 named": {
+  "right": 0.636,
+  "over recordings": [
+   0.609,
+   0.663
+  ],
+  "over places": [
+   0.597,
+   0.738
+  ],
+  "among the three": 0.811,
+  "among the three, over places": [
+   0.779,
+   0.871
+  ],
+  "right genus": 0.864,
+  "genus, over places": [
+   0.841,
+   0.9
+  ],
+  "shown 70% or more": 0.589,
+  "right when shown 70% or more": 0.824,
+  "recordings": 424,
+  "species": 44,
+  "places": 9
+ },
+ "a third not named yet, 3 named: bats already named": {
+  "right": 0.838,
+  "over recordings": [
+   0.811,
+   0.864
+  ],
+  "over places": [
+   0.796,
+   0.899
+  ],
+  "among the three": 0.949,
+  "among the three, over places": [
+   0.924,
+   0.976
+  ],
+  "right genus": 0.922,
+  "genus, over places": [
+   0.893,
+   0.945
+  ],
+  "shown 70% or more": 0.7,
+  "right when shown 70% or more": 0.935,
+  "recordings": 422,
+  "species": 44,
+  "places": 9
+ },
+ "a third not named yet, 3 named: newcomers": {
+  "right": 0.179,
+  "over recordings": [
+   0.142,
+   0.217
+  ],
+  "over places": [
+   0.119,
+   0.357
+  ],
+  "among the three": 0.5,
+  "among the three, over places": [
+   0.356,
+   0.682
+  ],
+  "right genus": 0.737,
+  "genus, over places": [
+   0.69,
+   0.803
+  ],
+  "shown 70% or more": 0.346,
+  "right when shown 70% or more": 0.232,
+  "recordings": 384,
+  "species": 43,
+  "places": 7
+ },
+ "new place, 0 named": {
+  "right": 0.308,
+  "over recordings": [
+   0.269,
+   0.352
+  ],
+  "over places": [
+   0.231,
+   0.487
+  ],
+  "among the three": 0.566,
+  "among the three, over places": [
+   0.407,
+   0.77
+  ],
+  "right genus": 0.768,
+  "genus, over places": [
+   0.655,
+   0.85
+  ],
+  "shown 70% or more": 0.253,
+  "right when shown 70% or more": 0.506,
+  "recordings": 435,
+  "species": 44,
+  "places": 11
+ },
+ "new place, 0 named, another day": {
+  "right": 0.26,
+  "over recordings": [
+   0.212,
+   0.312
+  ],
+  "over places": [
+   0.191,
+   0.371
+  ],
+  "among the three": 0.538,
+  "among the three, over places": [
+   0.353,
+   0.742
+  ],
+  "right genus": 0.743,
+  "genus, over places": [
+   0.618,
+   0.866
+  ],
+  "shown 70% or more": 0.264,
+  "right when shown 70% or more": 0.438,
+  "recordings": 292,
+  "species": 40,
+  "places": 9
+ },
+ "new place, 1 named": {
+  "right": 0.69,
+  "over recordings": [
+   0.659,
+   0.721
+  ],
+  "over places": [
+   0.645,
+   0.78
+  ],
+  "among the three": 0.876,
+  "among the three, over places": [
+   0.845,
+   0.928
+  ],
+  "right genus": 0.881,
+  "genus, over places": [
+   0.845,
+   0.916
+  ],
+  "shown 70% or more": 0.481,
+  "right when shown 70% or more": 0.886,
+  "recordings": 435,
+  "species": 44,
+  "places": 11
+ },
+ "new place, 1 named, another day": {
+  "right": 0.615,
+  "over recordings": [
+   0.571,
+   0.655
+  ],
+  "over places": [
+   0.587,
+   0.697
+  ],
+  "among the three": 0.839,
+  "among the three, over places": [
+   0.804,
+   0.899
+  ],
+  "right genus": 0.86,
+  "genus, over places": [
+   0.79,
+   0.928
+  ],
+  "shown 70% or more": 0.389,
+  "right when shown 70% or more": 0.808,
+  "recordings": 292,
+  "species": 40,
+  "places": 9
+ },
+ "new place, 2 named": {
+  "right": 0.781,
+  "over recordings": [
+   0.752,
+   0.808
+  ],
+  "over places": [
+   0.732,
+   0.858
+  ],
+  "among the three": 0.912,
+  "among the three, over places": [
+   0.885,
+   0.949
+  ],
+  "right genus": 0.9,
+  "genus, over places": [
+   0.862,
+   0.928
+  ],
+  "shown 70% or more": 0.608,
+  "right when shown 70% or more": 0.916,
+  "recordings": 435,
+  "species": 44,
+  "places": 11
+ },
+ "new place, 2 named, another day": {
+  "right": 0.716,
+  "over recordings": [
+   0.673,
+   0.753
+  ],
+  "over places": [
+   0.655,
+   0.82
+  ],
+  "among the three": 0.888,
+  "among the three, over places": [
+   0.857,
+   0.939
+  ],
+  "right genus": 0.881,
+  "genus, over places": [
+   0.833,
+   0.939
+  ],
+  "shown 70% or more": 0.506,
+  "right when shown 70% or more": 0.85,
+  "recordings": 292,
+  "species": 40,
+  "places": 9
+ },
+ "new place, 3 named": {
+  "right": 0.825,
+  "over recordings": [
+   0.797,
+   0.851
+  ],
+  "over places": [
+   0.782,
+   0.896
+  ],
+  "among the three": 0.938,
+  "among the three, over places": [
+   0.913,
+   0.973
+  ],
+  "right genus": 0.918,
+  "genus, over places": [
+   0.882,
+   0.944
+  ],
+  "shown 70% or more": 0.673,
+  "right when shown 70% or more": 0.937,
+  "recordings": 435,
+  "species": 44,
+  "places": 11
+ },
+ "new place, 3 named, another day": {
+  "right": 0.749,
+  "over recordings": [
+   0.707,
+   0.788
+  ],
+  "over places": [
+   0.681,
+   0.854
+  ],
+  "among the three": 0.911,
+  "among the three, over places": [
+   0.881,
+   0.968
+  ],
+  "right genus": 0.897,
+  "genus, over places": [
+   0.858,
+   0.943
+  ],
+  "shown 70% or more": 0.544,
+  "right when shown 70% or more": 0.879,
+  "recordings": 292,
+  "species": 40,
+  "places": 9
+ },
+ "new places": {
+  "right": 0.45,
+  "over recordings": [
+   0.411,
+   0.487
+  ],
+  "over places": [
+   0.387,
+   0.544
+  ],
+  "among the three": 0.754,
+  "among the three, over places": [
+   0.687,
+   0.813
+  ],
+  "right genus": 0.811,
+  "genus, over places": [
+   0.732,
+   0.86
+  ],
+  "shown 70% or more": 0.321,
+  "right when shown 70% or more": 0.689,
+  "recordings": 488,
+  "species": 38,
+  "places": 15
+ },
+ "places it knows": {
+  "right": 0.817,
+  "over recordings": [
+   0.788,
+   0.844
+  ],
+  "over places": [
+   0.747,
+   0.869
+  ],
+  "among the three": 0.955,
+  "among the three, over places": [
+   0.917,
+   0.972
+  ],
+  "right genus": 0.917,
+  "genus, over places": [
+   0.877,
+   0.946
+  ],
+  "shown 70% or more": 0.636,
+  "right when shown 70% or more": 0.942,
+  "recordings": 590,
+  "species": 47,
+  "places": 15
+ }
+}
