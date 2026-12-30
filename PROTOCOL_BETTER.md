@@ -90,3 +90,19 @@ say what follows: frequency first, Perch for what it is better at. The two make 
 - **Three situations:** (A) Kevin Darras's evenings, Test 17 part 2, 1 to 40 labels per class, same draws; (B) a new place with 0 to 3 named recordings per species, Test 21, 10 draws; (C) a new place without any label, the folds of Test 19.
 - **It goes into Listen if** in (A) with 10 labels it is at least 3 points better than Listen today and not worse at any of the three places, and in (B) and (C) not more than 1 point worse than Listen today.
 - In (A) the best simple rule is shown next to it, whatever comes out.
+
+## Test 25: does a bigger library help at new places? (added 30 December 2026, before any of the added recordings was downloaded)
+
+**Why:** the weakest number of the program is 45% right species at a place 5 km or more from every known one (Test 18). 48 recipes did not lift it (Test 19). What is left is more recordings from more places. In October our script kept only ChiroVox recordings with 384 or 500 kHz in the record. The library lists 883 more from Vietnam, by Neil M. Furey, Vu Dinh Thong, Vuong Tan Tu, Gábor Csorba and Dai Fukui.
+
+**Which of them are used:** open licence (CC BY or CC BY-NC-ND, "restricted" stays out); a sure name (no "cf.", "sp", "aff." and no double names; spaces cleaned, *pearsoni* counted as *pearsonii*); a sure speed. Many were stored slowed down. The speed comes from the rate in the file, a note inside the file, or the detector's known factor (Pettersson D240x and D980: 10). It is checked per recordist and detector with bats that call at a constant tone: their tone must lie within 10% of what the same species shows in the library we have. A group that fails stays out. At most 15 recordings per species and place are used, drawn with a fixed seed.
+
+**Question 1: do they help?** The test recordings are the 488 of Test 18, each place once, the recipe is Listen 0.6.0 as it is.
+- A: the library of Test 18. B: the same plus the added recordings. Within 5 km of the test place everything is out on both sides.
+- Score: right species, right genus, right one among three, averaged per recording. The difference B minus A with 95% intervals over recordings and over places (2,000 draws).
+- **It counts as a gain if** the species score rises by at least 3 points and the interval over places lies above zero. Anything else is "no gain seen".
+- Control: B with only as many recordings per species as A has (random, 20 draws). It tells more places apart from simply more recordings.
+
+**Question 2: what to expect at a new place now.** Every place, old and added, is the new place once; species recorded at two places or more. This number is published next to the 45% whatever it is, also if it is lower.
+
+**Known weaknesses, said now:** the added recordings come from other detectors and other years, so a gain mixes "more places" with "more kinds of detectors". Most are of caught bats, in the hand or in a flight tent. The 488 test recordings have been used in Tests 18, 19 and 24; nothing is tuned on them here.
