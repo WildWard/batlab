@@ -458,7 +458,7 @@ Do the species that stay confidently wrong share a genus? More than chance: grou
 
 **In short**
 1. **It finds the bats.** 97.2% (96.5 to 97.9) of 3,357 bat marks have a Listen pass at the same moment and at the right pitch. In time alone it is 99.9%.
-2. **It also finds a lot that is no bat.** 46,508 passes in 45 hours, and 57% of them carry no expert mark. Most of those we looked at were insects.
+2. **It also finds a lot that is no bat.** 46,508 passes in 45 hours, and 57% of them carry no expert mark. We looked at 100 random ones of those as pictures: 82 are insects or noise, 14 look like bats that nobody marked, 4 are unclear. The looking was done by an AI, not by a bat expert (`tools/look_at_unmarked.py`, `results/unmarked_look.json`).
 3. **It learns from a few answers.** With ten named passes of each of five kinds, from two sites, it sorts the third site right in 70% of the cases (61 to 77). Guessing gives 20 to 25%.
 4. **But the plain pitch does that just as well** (73%). By our own rules that is the headline of this part.
 5. **Bat or not a bat** it learns better than the pitch: after 25 answers a marked bat is ranked above one of the others in 88% of the cases, with the pitch alone in 76%, with all measurements in 82%.
@@ -563,7 +563,22 @@ By distance to the nearest training recording of the same species (Listen, the s
 
 What limits the number is not the recipe. It is that a library from other places knows the bats of this place only so well. See Test 21 for what helps.
 
-{TEST20}
+## Test 20: is it a bat at all? (30 December 2026, rules in [PROTOCOL_BETTER.md](PROTOCOL_BETTER.md); `tools/is_it_a_bat.py`)
+
+More than half of what Listen finds on a real evening is no bat. Can a small ready-made filter, trained on the expert marks of Test 17, set some of that aside before the user has named anything? It learns from 4,000 passes of two plantation sites and is tested on 2,000 passes of the third, and on 739 passes with clean calls from the library: 47 species, nearly all from other countries (23 of the 590 recordings are from Indonesia too), other recorders, 250 to 500 kHz.
+
+| The site it had never heard | Marked bats that stay | Others set aside | Library passes that stay |
+|---|---|---|---|
+| BP1 | 95.6% | **38.8%** | **92.3%** |
+| BP2 | 98.0% | **30.8%** | 99.6% |
+| BP3 | 98.5% | **31.0%** | 97.3% |
+| *Needed at every site* | *95%* | *40%* | *97%* |
+
+**It does not go into Listen.** Bold is what missed the mark: too little is set aside at all three sites, and at one of them the filter also throws out library bats. Trained on all three sites it loses 3.5% of the library passes, and not evenly: about one in six of *Scotophilus* and *Pipistrellus*, 8% of *Myotis*, 4 of 9 *Megaderma*, close to none of the other nine genera.
+
+What it did set aside was mostly right. Of 925 passes without any expert mark in that pile we looked at 100 random ones as pictures: 2 look like bat calls, 3 are unclear, 95 are insects or noise. The looking was done by an AI, not by a bat expert (`tools/look_at_unmarked.py`, `results/unmarked_look.json`).
+
+So for now the user stays the filter: after 25 answers "bat" or "not a bat" Listen ranks a bat above something else in 88% of the cases (Test 17, part 3), and that knowledge comes from the user's own place.
 
 ## Test 21: how good is Listen at a new place once its user has named a few bats there? (30 December 2026, rules in [PROTOCOL_BETTER.md](PROTOCOL_BETTER.md); `tools/name_a_few.py`)
 

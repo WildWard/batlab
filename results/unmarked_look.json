@@ -1,0 +1,46 @@
+{
+ "looked at by": "an AI (Claude), as pictures, not by a bat expert; 30 December 2026",
+ "unmarked": {
+  "passes without any expert mark": 26550,
+  "drawn": 100,
+  "seed": 2030,
+  "look like bat calls": [
+   18,
+   19,
+   21,
+   31,
+   33,
+   36,
+   44,
+   59,
+   68,
+   73,
+   77,
+   80,
+   88,
+   89
+  ],
+  "unclear": [
+   24,
+   30,
+   54,
+   95
+  ],
+  "the rest": "insects or noise"
+ },
+ "aside": {
+  "passes without a mark that the filter set aside": 925,
+  "drawn": 100,
+  "seed": 100,
+  "look like bat calls": [
+   28,
+   80
+  ],
+  "unclear": [
+   8,
+   40,
+   67
+  ],
+  "the rest": "insects or noise"
+ }
+}

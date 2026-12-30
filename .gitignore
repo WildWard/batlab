@@ -41,6 +41,7 @@ results/*
 !results/jambi_test.json
 !results/better_names.json
 !results/is_it_a_bat.json
+!results/unmarked_look.json
 !results/name_a_few.json
 !results/trust_the_user.json
 !results/newcomer_button.json

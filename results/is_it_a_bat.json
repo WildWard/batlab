@@ -1,0 +1,105 @@
+{
+ "passes": {
+  "BP1": [
+   1000,
+   1000
+  ],
+  "BP2": [
+   1000,
+   1000
+  ],
+  "BP3": [
+   1000,
+   1000
+  ]
+ },
+ "BP1": {
+  "threshold": 0.0231,
+  "auc": 0.888,
+  "tagged bats that stay": 0.956,
+  "others set aside": 0.388,
+  "library passes that stay": 0.923
+ },
+ "BP2": {
+  "threshold": 0.0196,
+  "auc": 0.911,
+  "tagged bats that stay": 0.98,
+  "others set aside": 0.308,
+  "library passes that stay": 0.996
+ },
+ "BP3": {
+  "threshold": 0.0111,
+  "auc": 0.9,
+  "tagged bats that stay": 0.985,
+  "others set aside": 0.31,
+  "library passes that stay": 0.973
+ },
+ "all three places": {
+  "threshold": 0.0259,
+  "library passes that stay": 0.965,
+  "by genus": {
+   "Aselliscus": [
+    1.0,
+    15
+   ],
+   "Glischropus": [
+    1.0,
+    11
+   ],
+   "Harpiocephalus": [
+    1.0,
+    12
+   ],
+   "Hipposideros": [
+    1.0,
+    207
+   ],
+   "Kerivoula": [
+    1.0,
+    55
+   ],
+   "Megaderma": [
+    0.56,
+    9
+   ],
+   "Miniopterus": [
+    1.0,
+    29
+   ],
+   "Murina": [
+    1.0,
+    39
+   ],
+   "Myotis": [
+    0.92,
+    50
+   ],
+   "Pipistrellus": [
+    0.84,
+    37
+   ],
+   "Rhinolophus": [
+    0.99,
+    212
+   ],
+   "Scotophilus": [
+    0.84,
+    56
+   ],
+   "Tylonycteris": [
+    1.0,
+    7
+   ]
+  },
+  "by recording rate": {
+   "384": [
+    0.95,
+    398
+   ],
+   "500": [
+    0.98,
+    341
+   ]
+  }
+ }
+}
