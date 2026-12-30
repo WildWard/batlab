@@ -53,3 +53,16 @@ The looking is done by an AI, not by a bat expert.
 - Compared with the same labels without any library.
 - Reported next to it: only test recordings made on another day than every named recording of their species, because recordings of one evening can be the same animal or the same group.
 - Test 19 also prints how often the right species is among the first three.
+
+## Test 22: giving the user's own labels their due (added 30 December 2026, after Test 21 was read and before this run)
+
+**Why:** in Test 21 the few labels of the new place alone (69%, 79%, 82% after 1, 2, 3 named recordings) did better than the same labels together with the library (60%, 72%, 79%).
+So Listen gives its user too little weight. But "labels alone" had an unfair advantage: every species of the place had been named, so it only had to choose among those. A real survey also holds bats nobody has named yet.
+
+- Set-up as in Test 21, with one change: in every draw a random third of the species at the place (at least one, where there are three or more) has **not been named yet**. Its recordings stay in the test.
+- Two knobs, this list is closed: the weight of a user label against a library recording (1, 3, 10, 30; today 3), and how much more likely a species becomes once it has been named in this survey
+  (its probability times 1, 3, 10, 30 or 100, then all probabilities scaled back to 100%; today 1).
+- For every place the pair of knobs is chosen that does best on average over k = 1, 2, 3 at the OTHER places. The score of that choice at this place is the result. 15 draws per place.
+- **It goes into Listen if** the average gain over k = 1, 2, 3 is at least 3 points with an interval over places above zero, and for the species not named yet the right one is among the first three
+  suggestions at most 5 points less often than today. If it goes in, Listen gets the pair that is best over all places.
+- Also reported: how often a suggestion shown with 70% or more is right, before and after.
