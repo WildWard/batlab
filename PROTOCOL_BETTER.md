@@ -66,3 +66,15 @@ So Listen gives its user too little weight. But "labels alone" had an unfair adv
 - **It goes into Listen if** the average gain over k = 1, 2, 3 is at least 3 points with an interval over places above zero, and for the species not named yet the right one is among the first three
   suggestions at most 5 points less often than today. If it goes in, Listen gets the pair that is best over all places.
 - Also reported: how often a suggestion shown with 70% or more is right, before and after.
+
+## Test 23: the same idea without hiding newcomers (added 30 December 2026, after Test 22 was read and before this run)
+
+**Why:** Test 22 passed the first condition (+5.7 points on average, 3.5 to 10.9 over places) and failed the second: for species not named yet the right one was among the first three suggestions 24 points
+less often. By its own rule it does not go into Listen. This is a second look at the same recordings, and it is reported as one.
+
+- Set-up, draws and score as in Test 22, weight of a user label fixed at 3, as today.
+- Candidates, this list is closed: a species named in this survey becomes 3, 10 or 30 times more likely; and the three buttons are either simply the three most likely, or the two most likely and,
+  as the third, the most likely species that has NOT been named here yet.
+- For every place, the choice is made on the other places: the candidate with the best share of right first suggestions among those that keep the species not named yet among the three buttons
+  at most 5 points less often than today. If none does, Listen stays as it is there.
+- **It goes into Listen if** the result over all places gains at least 3 points (interval over places above zero) and loses at most 5 points for the species not named yet.
