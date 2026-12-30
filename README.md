@@ -8,26 +8,27 @@ Most free bat-call AI was trained on European and North American bats. This repo
 
 | Test | Data | Result |
 |---|---|---|
-| BatDetect2 v1.3.1, off the shelf | 12 Malaysian recordings, 6 genera | 0 of 12 species correct, calls found in 5 of 12 recordings |
+| ~~BatDetect2 v1.3.1, off the shelf~~ | 12 Malaysian recordings, 6 genera | Withdrawn: six of the files were read at the wrong speed, and the model never claimed to know Asian species (Test 1) |
 | Spectrum baseline + logistic regression | 237 recordings, 21 Malaysian species | 73% species / 81% genus |
 | **Perch 2.0 embeddings + logistic regression** | same | **81% species / 92% genus** |
-| Perch 2.0, tested only on unseen recording sites | same, grouped by locality | 53% species / 84% genus |
-| **Perch 2.0, many sites** | 319 recordings, 34 species, 66 sites in Vietnam, Malaysia, Indonesia | **78% species (95% CI 73-82) / 91% genus (87-94); 62% (56-67) / 86% (82-89) on unseen sites** |
-| **Perch 2.0, 49 species** | 595 recordings, 85 sites, each species at 3+ sites | **83% species (80-86) / 90% genus (87-92); 63% (59-67) / 82% (79-85) on unseen sites** |
+| Perch 2.0, tested on place names kept out of the training | same | 53% species / 84% genus |
+| **Perch 2.0, many sites** | 319 recordings, 34 species, 66 sites in Vietnam, Malaysia, Indonesia | **78% species (95% CI 73-82) / 91% genus (87-94); 62% (56-67) / 86% (82-89) at place names kept out of the training** |
+| **Perch 2.0, 49 species** | 595 recordings, 85 sites, each species at 3+ sites | **83% species (80-86) / 90% genus (87-92); 63% (59-67) / 82% (79-85) at place names kept out of the training** |
 | **Perch 2.0, 91 species** | 855 recordings, every confirmed ChiroVox species in Vietnam, Malaysia, Indonesia | **78% species (75-81) / 90% genus (87-91)** |
-| Controlled, repeated on 23 species with 5+ sites | 30 repeats | 1 site 49%, 4 sites 66%; 4 vs 1: +18 points (95% CI +14 to +22) |
 | Talking (distress) vs sonar, unseen species, matched species, site, method and device | 27 recordings, 9 species, one device | Call shape 1.00, Perch 0.95, background between calls 0.58 (chance 0.5); small set, no reliable call types found, details in Test 12 |
 | Recording method (Test 13): library missing one method vs a species-matched control | 1,072 recordings, 122 species, 142 sites | Hand release -18 points, flight tent or enclosure -12, hand held -5 on calls recorded that way |
 | **Europe, first test (Test 14): Hungary and Bulgaria** | 374 ChiroVox recordings, 28 species; about 8 per species and country | Train Bulgaria, test Hungary: 38% species / 57% genus (horseshoe bats 70%, FM and QCF bats 33%). Unseen Hungarian sites: 43% with Hungarian calls, **49% with Bulgarian calls added**. Far too little data for a real tool |
 | Telling the classifier the recording method (Test 15): three simple ways, each with a shuffled-label control | 339 European and 983 Southeast Asian recordings, unseen sites | No gain from the sound (within 1 point, intervals include zero). A species-mix prior adds 0.8 points in the Southeast Asian set only |
 | Per-species accuracy at unseen sites and "answer only when sure" (Test 16) | 585 recordings, 47 species, unseen sites, 5 repeats | 11 of 41 species right 80%+ of the time, 10 below 50%; pairs inside a genus swap. Answering only the surer half lifts Listen from 63% to 82% species and 86% to 98% genus, but a few species stay confidently wrong |
-| Controlled: more training sites, same amount of data | 18 species with 5+ sites, one held-out site each, 40 repeats | 1 site 49%, 2 sites 58%, 3 sites 62%, 4 sites 65%; 4 vs 1 on the same test: +16 points (95% CI +13 to +20) |
+| **Really new places (Test 18)**: 5 km or more from every training place | 488 recordings, 47 species, 15 places | **45% species (41-49) / 81% genus (77-84)** with Listen's own recipe. The number to expect somewhere new |
+| More places instead of more recordings (Test 18) | 2 or 3 recordings per species, 27 and 11 species | No gain seen. Tests 4 and 6 had said +16 and +18 points; that was a mistake and is withdrawn |
+<!-- t17 -->
 
 Scores are per recording (window predictions averaged), with cross-validation grouped by recording so no recording is used for both training and testing. Chance is 5% for species and 14% for genus.
 
 > **Correction, 24 Oct 2026:** 157 of the 237 recordings are stored in ChiroVox time-expanded (slowed 16x, saved at 24 kHz). The first version read them as real-time audio, which filtered most of their calls away. `prepare_windows.py` now uses the library's recorded sample rate. Every score went up; earlier numbers were 74% / 88% / 36%.
 
-**The honest headline:** the method learns Southeast Asian species from about ten examples each. Accuracy drops on sites it has never heard, and a controlled test shows that training on more sites, with the same amount of data, closes much of that gap. Scope matters: 91 of 390+ Southeast Asian species, mostly clean close-range library recordings, about ten per species, so these numbers are early evidence, not field accuracy. Field use needs survey recordings from many more sites and devices, and a way to flag species the model has never heard. Details and caveats are in [FINDINGS.md](FINDINGS.md).
+**In short:** the method learns Southeast Asian species from about ten examples each. At places it knows it names about four in five recordings right. Somewhere new it names the genus right for about four in five and the species for fewer than half. So we do not offer a ready-made "name my bats" model: [WildWard Listen](https://github.com/WildWard/listen) learns from each user's own calls instead. Scope: 91 of 390+ Southeast Asian species, mostly clean close-range library recordings, about ten per species. The model cannot tell when it hears a species it was never shown. Details and caveats are in [FINDINGS.md](FINDINGS.md).
 
 ## How it works
 

@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use these tests or numbers, please cite the repository with the date you read it, and the recordings: Görföl et al. (2022), PeerJ 10:e12445."
+type: software
+title: "batlab: open tests on recognising bat species from their echolocation calls"
+authors:
+  - family-names: Kiss
+    given-names: Antal
+    email: wildward.org@gmail.com
+date-released: 2026-12-30
+license: MIT
+repository-code: "https://github.com/WildWard/batlab"
+url: "https://wildward.github.io"
+keywords: [bats, bioacoustics, echolocation, conservation, Southeast Asia]
