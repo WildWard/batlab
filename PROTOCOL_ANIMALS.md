@@ -24,6 +24,8 @@
 
 **Known weaknesses, said now:** two places, two sets by the same group, few calls (5 and 7 for the hornbills), and the test recordings come from the same forests and the same kind of recorder as the examples. So this can show that the idea is worth following. It cannot show how good it is somewhere new.
 
+*Note after the run, 31 December 2026:* the rules above stay as they were. Learned since: three of the ten noise examples from Danum come from the two hours of the test recording, the 31 tarsier marks are 19 different duets (three recorders at once), and in Tangkoko examples and test come from different makes of recorder.
+
 # Test 27: do the examples work in the next forest? Rules, written before the run
 
 31 December 2026, 01:57. Test 26 had two weak spots: few calls, and examples and test from the same forest. A second open set by the same people ([Clink and Ahmad 2024, "A labelled dataset of the loud calls of four vertebrates"](https://zenodo.org/records/14213067), CC BY 4.0) holds short clips from other recorders in Danum Valley and from **Maliau Basin**, another forest roughly 100 km away, recorded in August 2019, a year after Danum. Only the names and numbers of the clips were looked at before these rules were written. No score was computed.
@@ -45,6 +47,8 @@
 3. *The cut-off travels* if the one set in Danum finds at least 70% of the gibbon calls in Maliau and wrongly shows at most 10% of the other clips.
 
 **Known weaknesses, said now:** one animal in one other forest, clips cut out by people instead of whole recordings, and the same team and make of recorder in both forests.
+
+*Note after the run:* Maliau was recorded about a year and a half after Danum, not one year. Three files lie in both folders of the Maliau set, as gibbon and as noise.
 
 # Test 28: a few answers from the new forest. Rules, written before the run
 
@@ -75,6 +79,8 @@
 **It works for a frog** if with ten examples, averaged over the draws, at least half of its pieces are found at that cut-off and the AUC inside the minutes is at least 0.75 (where there are at least 30 pieces of both kinds). **It works for unknown frogs** if it works for at least two of the three, and their average precision is above both rivals. **It works for frogs in general** if it works for at least 15 of the 29.
 
 **Known weaknesses, said now:** Brazil and not Asia, examples and test from the same microphone, few nights for *Physalaemus marmoratus*, and more than half of the marks are faint calls (8,870 of 16,068 are marked as low quality by the makers).
+
+*Note after the run:* the night counts above took the date in the file name as the night. From noon to noon it is 21, 10 and 5 nights, and the 29 frogs stay the same. *Elachistocleis matogrosso* is today counted as *E. bicolor*, which is in both lists. The marks were made by one herpetologist. The licence of AnuraSet is CC0 in the paper and CC BY 1.0 on Zenodo, not CC BY 4.0. And the two models know fewer than one in five frogs of Southeast Asia.
 
 # Test 30: a user who answers yes or no. Rules, written before the run
 

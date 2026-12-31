@@ -1,0 +1,471 @@
+{
+ "all 29 frogs": {
+  "as in the rules: picked by the program": {
+   "pieces found": 0.505,
+   "AUC inside the minutes": 0.808,
+   "found at its own line": 0.341,
+   "right among those shown there": 0.836,
+   "yes among the 50 answers": 40.021,
+   "of the 50 unasked pieces that hold the frog": 9.914,
+   "of the unasked pieces asked about later": 0.088
+  },
+  "as in the rules: picked at random": {
+   "pieces found": 0.483,
+   "AUC inside the minutes": 0.793,
+   "found at its own line": 0.357,
+   "right among those shown there": 0.771,
+   "yes among the 50 answers": 10.178,
+   "of the 50 unasked pieces that hold the frog": 9.914,
+   "of the unasked pieces asked about later": 1.036
+  },
+  "as in the rules: the ten closest to the line": {
+   "pieces found": 0.556,
+   "AUC inside the minutes": 0.818,
+   "found at its own line": 0.42,
+   "right among those shown there": 0.835,
+   "yes among the 50 answers": 34.257,
+   "of the 50 unasked pieces that hold the frog": 9.914,
+   "of the unasked pieces asked about later": 0.221
+  },
+  "as in the rules: the best ten": {
+   "pieces found": 0.414,
+   "AUC inside the minutes": 0.795,
+   "found at its own line": 0.247,
+   "right among those shown there": 0.817,
+   "yes among the 50 answers": 41.671,
+   "of the 50 unasked pieces that hold the frog": 9.914,
+   "of the unasked pieces asked about later": 0.081
+  },
+  "wrong ones left out: picked by the program": {
+   "pieces found": 0.663,
+   "AUC inside the minutes": 0.852,
+   "found at its own line": 0.597,
+   "right among those shown there": 0.841,
+   "yes among the 50 answers": 39.76,
+   "of the 50 unasked pieces that hold the frog": 9.914,
+   "of the unasked pieces asked about later": 0.01
+  },
+  "wrong ones left out: picked at random": {
+   "pieces found": 0.594,
+   "AUC inside the minutes": 0.832,
+   "found at its own line": 0.531,
+   "right among those shown there": 0.775,
+   "yes among the 50 answers": 10.178,
+   "of the 50 unasked pieces that hold the frog": 9.914,
+   "of the unasked pieces asked about later": 0.84
+  },
+  "50 sure ones instead: picked by the program": {
+   "pieces found": 0.669,
+   "AUC inside the minutes": 0.851,
+   "found at its own line": 0.583,
+   "right among those shown there": 0.852,
+   "yes among the 50 answers": 40.426,
+   "of the 50 unasked pieces that hold the frog": 9.914,
+   "of the unasked pieces asked about later": 0.01
+  },
+  "50 sure ones instead: picked at random": {
+   "pieces found": 0.597,
+   "AUC inside the minutes": 0.833,
+   "found at its own line": 0.521,
+   "right among those shown there": 0.784,
+   "yes among the 50 answers": 10.178,
+   "of the 50 unasked pieces that hold the frog": 9.914,
+   "of the unasked pieces asked about later": 1.102
+  },
+  "ten examples first: picked by the program": {
+   "pieces found": 0.593,
+   "AUC inside the minutes": 0.82,
+   "found at its own line": 0.507,
+   "right among those shown there": 0.813,
+   "yes among the 50 answers": 37.981,
+   "of the 50 unasked pieces that hold the frog": 9.914,
+   "of the unasked pieces asked about later": 0.066
+  },
+  "ten examples first: picked at random": {
+   "pieces found": 0.564,
+   "AUC inside the minutes": 0.815,
+   "found at its own line": 0.569,
+   "right among those shown there": 0.726,
+   "yes among the 50 answers": 9.771,
+   "of the 50 unasked pieces that hold the frog": 9.914,
+   "of the unasked pieces asked about later": 1.062
+  },
+  "ten examples, with the unasked pieces of the rules": {
+   "pieces found": 0.417,
+   "AUC inside the minutes": 0.78,
+   "found at its own line": 0.429,
+   "right among those shown there": 0.676,
+   "yes among the 50 answers": 0.0,
+   "of the 50 unasked pieces that hold the frog": 0.0,
+   "of the unasked pieces asked about later": 0.0
+  },
+  "ten examples, 50 sure ones (Test 29)": {
+   "pieces found": 0.625,
+   "AUC inside the minutes": 0.845,
+   "found at its own line": 0.662,
+   "right among those shown there": 0.714,
+   "yes among the 50 answers": 0.0,
+   "of the 50 unasked pieces that hold the frog": 0.0,
+   "of the unasked pieces asked about later": 0.0
+  },
+  "gain of the program over random pieces": {
+   "as in the rules": {
+    "mean": 0.023,
+    "95% over frogs": [
+     -0.031,
+     0.08
+    ]
+   },
+   "wrong ones left out": {
+    "mean": 0.068,
+    "95% over frogs": [
+     0.037,
+     0.105
+    ]
+   },
+   "50 sure ones instead": {
+    "mean": 0.072,
+    "95% over frogs": [
+     0.037,
+     0.11
+    ]
+   },
+   "ten examples first": {
+    "mean": 0.029,
+    "95% over frogs": [
+     -0.0,
+     0.06
+    ]
+   }
+  },
+  "gain of ten examples first over one example, picked by the program": {
+   "mean": 0.088,
+   "95% over frogs": [
+    0.069,
+    0.107
+   ]
+  },
+  "gain of the ten closest to the line over the mix": {
+   "mean": 0.05,
+   "95% over frogs": [
+    0.033,
+    0.067
+   ]
+  }
+ },
+ "the ten rarest": {
+  "as in the rules: picked by the program": {
+   "pieces found": 0.349,
+   "AUC inside the minutes": 0.836,
+   "found at its own line": 0.337,
+   "right among those shown there": 0.716,
+   "yes among the 50 answers": 32.155,
+   "of the 50 unasked pieces that hold the frog": 2.075,
+   "of the unasked pieces asked about later": 0.17
+  },
+  "as in the rules: picked at random": {
+   "pieces found": 0.173,
+   "AUC inside the minutes": 0.783,
+   "found at its own line": 0.148,
+   "right among those shown there": 0.558,
+   "yes among the 50 answers": 2.325,
+   "of the 50 unasked pieces that hold the frog": 2.075,
+   "of the unasked pieces asked about later": 1.0
+  },
+  "as in the rules: the ten closest to the line": {
+   "pieces found": 0.356,
+   "AUC inside the minutes": 0.837,
+   "found at its own line": 0.359,
+   "right among those shown there": 0.707,
+   "yes among the 50 answers": 24.42,
+   "of the 50 unasked pieces that hold the frog": 2.075,
+   "of the unasked pieces asked about later": 0.34
+  },
+  "as in the rules: the best ten": {
+   "pieces found": 0.322,
+   "AUC inside the minutes": 0.833,
+   "found at its own line": 0.31,
+   "right among those shown there": 0.704,
+   "yes among the 50 answers": 34.185,
+   "of the 50 unasked pieces that hold the frog": 2.075,
+   "of the unasked pieces asked about later": 0.15
+  },
+  "wrong ones left out: picked by the program": {
+   "pieces found": 0.373,
+   "AUC inside the minutes": 0.842,
+   "found at its own line": 0.379,
+   "right among those shown there": 0.714,
+   "yes among the 50 answers": 32.545,
+   "of the 50 unasked pieces that hold the frog": 2.075,
+   "of the unasked pieces asked about later": 0.03
+  },
+  "wrong ones left out: picked at random": {
+   "pieces found": 0.207,
+   "AUC inside the minutes": 0.796,
+   "found at its own line": 0.192,
+   "right among those shown there": 0.552,
+   "yes among the 50 answers": 2.325,
+   "of the 50 unasked pieces that hold the frog": 2.075,
+   "of the unasked pieces asked about later": 0.965
+  },
+  "50 sure ones instead: picked by the program": {
+   "pieces found": 0.382,
+   "AUC inside the minutes": 0.842,
+   "found at its own line": 0.381,
+   "right among those shown there": 0.737,
+   "yes among the 50 answers": 32.67,
+   "of the 50 unasked pieces that hold the frog": 2.075,
+   "of the unasked pieces asked about later": 0.03
+  },
+  "50 sure ones instead: picked at random": {
+   "pieces found": 0.209,
+   "AUC inside the minutes": 0.796,
+   "found at its own line": 0.189,
+   "right among those shown there": 0.56,
+   "yes among the 50 answers": 2.325,
+   "of the 50 unasked pieces that hold the frog": 2.075,
+   "of the unasked pieces asked about later": 0.995
+  },
+  "ten examples first: picked by the program": {
+   "pieces found": 0.391,
+   "AUC inside the minutes": 0.852,
+   "found at its own line": 0.449,
+   "right among those shown there": 0.681,
+   "yes among the 50 answers": 30.465,
+   "of the 50 unasked pieces that hold the frog": 2.075,
+   "of the unasked pieces asked about later": 0.11
+  },
+  "ten examples first: picked at random": {
+   "pieces found": 0.303,
+   "AUC inside the minutes": 0.837,
+   "found at its own line": 0.476,
+   "right among those shown there": 0.502,
+   "yes among the 50 answers": 1.9,
+   "of the 50 unasked pieces that hold the frog": 2.075,
+   "of the unasked pieces asked about later": 1.005
+  },
+  "ten examples, with the unasked pieces of the rules": {
+   "pieces found": 0.255,
+   "AUC inside the minutes": 0.821,
+   "found at its own line": 0.489,
+   "right among those shown there": 0.433,
+   "yes among the 50 answers": 0.0,
+   "of the 50 unasked pieces that hold the frog": 0.0,
+   "of the unasked pieces asked about later": 0.0
+  },
+  "ten examples, 50 sure ones (Test 29)": {
+   "pieces found": 0.307,
+   "AUC inside the minutes": 0.841,
+   "found at its own line": 0.546,
+   "right among those shown there": 0.431,
+   "yes among the 50 answers": 0.0,
+   "of the 50 unasked pieces that hold the frog": 0.0,
+   "of the unasked pieces asked about later": 0.0
+  },
+  "gain of the program over random pieces": {
+   "as in the rules": {
+    "mean": 0.176,
+    "95% over frogs": [
+     0.113,
+     0.241
+    ]
+   },
+   "wrong ones left out": {
+    "mean": 0.166,
+    "95% over frogs": [
+     0.105,
+     0.225
+    ]
+   },
+   "50 sure ones instead": {
+    "mean": 0.173,
+    "95% over frogs": [
+     0.112,
+     0.232
+    ]
+   },
+   "ten examples first": {
+    "mean": 0.088,
+    "95% over frogs": [
+     0.047,
+     0.135
+    ]
+   }
+  },
+  "gain of ten examples first over one example, picked by the program": {
+   "mean": 0.043,
+   "95% over frogs": [
+    0.019,
+    0.065
+   ]
+  },
+  "gain of the ten closest to the line over the mix": {
+   "mean": 0.007,
+   "95% over frogs": [
+    -0.008,
+    0.022
+   ]
+  }
+ },
+ "the other 19": {
+  "as in the rules: picked by the program": {
+   "pieces found": 0.587,
+   "AUC inside the minutes": 0.793,
+   "found at its own line": 0.343,
+   "right among those shown there": 0.9,
+   "yes among the 50 answers": 44.161,
+   "of the 50 unasked pieces that hold the frog": 14.039,
+   "of the unasked pieces asked about later": 0.045
+  },
+  "as in the rules: picked at random": {
+   "pieces found": 0.646,
+   "AUC inside the minutes": 0.799,
+   "found at its own line": 0.467,
+   "right among those shown there": 0.883,
+   "yes among the 50 answers": 14.311,
+   "of the 50 unasked pieces that hold the frog": 14.039,
+   "of the unasked pieces asked about later": 1.055
+  },
+  "as in the rules: the ten closest to the line": {
+   "pieces found": 0.661,
+   "AUC inside the minutes": 0.807,
+   "found at its own line": 0.453,
+   "right among those shown there": 0.902,
+   "yes among the 50 answers": 39.434,
+   "of the 50 unasked pieces that hold the frog": 14.039,
+   "of the unasked pieces asked about later": 0.158
+  },
+  "as in the rules: the best ten": {
+   "pieces found": 0.463,
+   "AUC inside the minutes": 0.775,
+   "found at its own line": 0.214,
+   "right among those shown there": 0.876,
+   "yes among the 50 answers": 45.611,
+   "of the 50 unasked pieces that hold the frog": 14.039,
+   "of the unasked pieces asked about later": 0.045
+  },
+  "wrong ones left out: picked by the program": {
+   "pieces found": 0.815,
+   "AUC inside the minutes": 0.857,
+   "found at its own line": 0.712,
+   "right among those shown there": 0.908,
+   "yes among the 50 answers": 43.558,
+   "of the 50 unasked pieces that hold the frog": 14.039,
+   "of the unasked pieces asked about later": 0.0
+  },
+  "wrong ones left out: picked at random": {
+   "pieces found": 0.798,
+   "AUC inside the minutes": 0.851,
+   "found at its own line": 0.709,
+   "right among those shown there": 0.892,
+   "yes among the 50 answers": 14.311,
+   "of the 50 unasked pieces that hold the frog": 14.039,
+   "of the unasked pieces asked about later": 0.774
+  },
+  "50 sure ones instead: picked by the program": {
+   "pieces found": 0.819,
+   "AUC inside the minutes": 0.856,
+   "found at its own line": 0.689,
+   "right among those shown there": 0.912,
+   "yes among the 50 answers": 44.508,
+   "of the 50 unasked pieces that hold the frog": 14.039,
+   "of the unasked pieces asked about later": 0.0
+  },
+  "50 sure ones instead: picked at random": {
+   "pieces found": 0.801,
+   "AUC inside the minutes": 0.852,
+   "found at its own line": 0.696,
+   "right among those shown there": 0.902,
+   "yes among the 50 answers": 14.311,
+   "of the 50 unasked pieces that hold the frog": 14.039,
+   "of the unasked pieces asked about later": 1.158
+  },
+  "ten examples first: picked by the program": {
+   "pieces found": 0.699,
+   "AUC inside the minutes": 0.803,
+   "found at its own line": 0.538,
+   "right among those shown there": 0.882,
+   "yes among the 50 answers": 41.937,
+   "of the 50 unasked pieces that hold the frog": 14.039,
+   "of the unasked pieces asked about later": 0.042
+  },
+  "ten examples first: picked at random": {
+   "pieces found": 0.701,
+   "AUC inside the minutes": 0.804,
+   "found at its own line": 0.619,
+   "right among those shown there": 0.844,
+   "yes among the 50 answers": 13.913,
+   "of the 50 unasked pieces that hold the frog": 14.039,
+   "of the unasked pieces asked about later": 1.092
+  },
+  "ten examples, with the unasked pieces of the rules": {
+   "pieces found": 0.502,
+   "AUC inside the minutes": 0.758,
+   "found at its own line": 0.398,
+   "right among those shown there": 0.804,
+   "yes among the 50 answers": 0.0,
+   "of the 50 unasked pieces that hold the frog": 0.0,
+   "of the unasked pieces asked about later": 0.0
+  },
+  "ten examples, 50 sure ones (Test 29)": {
+   "pieces found": 0.793,
+   "AUC inside the minutes": 0.848,
+   "found at its own line": 0.724,
+   "right among those shown there": 0.862,
+   "yes among the 50 answers": 0.0,
+   "of the 50 unasked pieces that hold the frog": 0.0,
+   "of the unasked pieces asked about later": 0.0
+  },
+  "gain of the program over random pieces": {
+   "as in the rules": {
+    "mean": -0.058,
+    "95% over frogs": [
+     -0.1,
+     -0.017
+    ]
+   },
+   "wrong ones left out": {
+    "mean": 0.017,
+    "95% over frogs": [
+     0.003,
+     0.034
+    ]
+   },
+   "50 sure ones instead": {
+    "mean": 0.018,
+    "95% over frogs": [
+     -0.002,
+     0.04
+    ]
+   },
+   "ten examples first": {
+    "mean": -0.002,
+    "95% over frogs": [
+     -0.032,
+     0.031
+    ]
+   }
+  },
+  "gain of ten examples first over one example, picked by the program": {
+   "mean": 0.111,
+   "95% over frogs": [
+    0.091,
+    0.133
+   ]
+  },
+  "gain of the ten closest to the line over the mix": {
+   "mean": 0.073,
+   "95% over frogs": [
+    0.056,
+    0.091
+   ]
+  }
+ },
+ "how common a frog is against the gain of the program over random pieces": {
+  "rank correlation": -0.91,
+  "frogs in up to 12% of the pieces": 16,
+  "of these better with the program": 14,
+  "more common frogs": 13,
+  "of the more common ones better with the program": 0
+ }
+}

@@ -61,3 +61,5 @@ results/*
 !results/frogs.json
 !results/frogs_checks.json
 !results/frogs_answers.json
+!results/frogs_reasons.json
+!results/animal_checks.json

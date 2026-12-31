@@ -1,6 +1,6 @@
 """Test 26: a handful of examples, and then another animal? (rules: PROTOCOL_ANIMALS.md)
 
-python tools/other_animals.py embed <folder with the four Zenodo zips> <folder of BirdNET 3.0> <folder of Perch 2.0>      -> data/windows/animals.npz
+python tools/other_animals.py embed <folder with the three Zenodo zips> <folder of BirdNET 3.0, with its Labels.csv next to it> <folder of Perch 2.0>      -> data/windows/animals.npz
 python tools/other_animals.py score      -> results/other_animals.json
 """
 import csv, io, json, os, sys, time, warnings, zipfile

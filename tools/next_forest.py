@@ -35,7 +35,7 @@ def embed():
                 if len(W) == 32: take()
             if len(info) % 300 == 0: print(len(info), round(time.time() - t), "s", flush=True)
     if W: take()
-    np.savez_compressed(OUT, info=json.dumps(info), perch_E=np.concatenate(E), perch_own=np.concatenate(L), bands_E=np.array(B), clip=np.array(clip)); print("saved", len(info), len(clip))
+    OUT.parent.mkdir(parents=True, exist_ok=True); np.savez_compressed(OUT, info=json.dumps(info), perch_E=np.concatenate(E), perch_own=np.concatenate(L), bands_E=np.array(B), clip=np.array(clip)); print("saved", len(info), len(clip))
 
 
 def auc(v, y):

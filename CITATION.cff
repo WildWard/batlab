@@ -1,7 +1,7 @@
 cff-version: 1.2.0
-message: "If you use these tests or numbers, please cite the repository with the date you read it, and the recordings: Görföl et al. (2022), PeerJ 10:e12445."
+message: "If you use these tests or numbers, please cite the repository with the date you read it, and the recordings behind them. For the bat library that is Görföl et al. (2022), PeerJ 10:e12445. For Tests 17 and 26 to 30 see 'Data and licences' in the README."
 type: software
-title: "batlab: open tests on recognising bat species from their echolocation calls"
+title: "batlab: open tests on recognising bats and other wildlife from their calls"
 authors:
   - family-names: Kiss
     given-names: Antal

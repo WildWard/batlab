@@ -1,0 +1,233 @@
+{
+ "Test 26": {
+  "ten examples": {
+   "gibbon": {
+    "average precision": 0.8582,
+    "worst draw": 0.8582,
+    "calls found": 20.0,
+    "of": 23,
+    "share of the pieces with the animal that is shown": 0.6623
+   },
+   "helmeted hornbill": {
+    "average precision": 0.8936,
+    "worst draw": 0.8936,
+    "calls found": 5.0,
+    "of": 5,
+    "share of the pieces with the animal that is shown": 0.7255
+   },
+   "rhinoceros hornbill": {
+    "average precision": 0.7876,
+    "worst draw": 0.7876,
+    "calls found": 5.0,
+    "of": 7,
+    "share of the pieces with the animal that is shown": 0.2182
+   },
+   "tarsier": {
+    "average precision": 0.8517,
+    "worst draw": 0.7908,
+    "calls found": 26.0,
+    "of": 31,
+    "share of the pieces with the animal that is shown": 0.7126
+   }
+  },
+  "one example": {
+   "gibbon": {
+    "average precision": 0.8179,
+    "worst draw": 0.6745,
+    "calls found": 17.7,
+    "of": 23,
+    "share of the pieces with the animal that is shown": 0.5935
+   },
+   "helmeted hornbill": {
+    "average precision": 0.5959,
+    "worst draw": 0.3633,
+    "calls found": 3.9,
+    "of": 5,
+    "share of the pieces with the animal that is shown": 0.2662
+   },
+   "rhinoceros hornbill": {
+    "average precision": 0.7834,
+    "worst draw": 0.6085,
+    "calls found": 3.15,
+    "of": 7,
+    "share of the pieces with the animal that is shown": 0.1809
+   },
+   "tarsier": {
+    "average precision": 0.7818,
+    "worst draw": 0.2052,
+    "calls found": 20.8,
+    "of": 31,
+    "share of the pieces with the animal that is shown": 0.5955
+   }
+  },
+  "noise clips from the two hours of the test recording": [
+   "noise_S14_20180214_080003_4926.12547965783_4934.76640315634_.wav",
+   "noise_S14_20180214_080003_5175.68808916284_5182.79284848384_.wav",
+   "noise_S14_20180214_080003_4895.08216190394_4905.35525984105_.wav"
+  ],
+  "without them": {
+   "gibbon": {
+    "average precision": 0.8558,
+    "worst draw": 0.8558,
+    "calls found": 20.0,
+    "of": 23,
+    "share of the pieces with the animal that is shown": 0.6623
+   },
+   "helmeted hornbill": {
+    "average precision": 0.8923,
+    "worst draw": 0.8923,
+    "calls found": 5.0,
+    "of": 5,
+    "share of the pieces with the animal that is shown": 0.7451
+   },
+   "rhinoceros hornbill": {
+    "average precision": 0.7831,
+    "worst draw": 0.7831,
+    "calls found": 5.0,
+    "of": 7,
+    "share of the pieces with the animal that is shown": 0.2182
+   }
+  },
+  "tarsier": {
+   "marks": 31,
+   "different duets": 19,
+   "one recorder for each morning (TPAM3, TPAM5)": {
+    "average precision": 0.87,
+    "worst draw": 0.7961,
+    "calls found": 16.05,
+    "of": 19,
+    "share of the pieces with the animal that is shown": 0.7236
+   },
+   "the mark without a name counted as a duet": {
+    "average precision": 0.8702,
+    "worst draw": 0.8039,
+    "calls found": 28.0,
+    "of": 32,
+    "share of the pieces with the animal that is shown": 0.7534
+   }
+  }
+ },
+ "Test 27": {
+  "clips that are in both folders": [
+   "noise_M10_20190824_060003_865.wav",
+   "noise_M11_20190825_060003_1441.wav",
+   "noise_M11_20190825_064003_1185.wav"
+  ],
+  "noise clips that share half their sound with a gibbon clip": [
+   "noise_M11_20190823_060003_2005.wav",
+   "noise_M11_20190825_064003_1125.wav"
+  ],
+  "all of them shown": true,
+  "Maliau, all clips": {
+   "AUC": 0.8899,
+   "fall from Danum": 0.1008,
+   "other clips shown": "32 of 99"
+  },
+  "without the double clips": {
+   "AUC": 0.9067,
+   "fall from Danum": 0.084,
+   "other clips shown": "29 of 96"
+  },
+  "without those and the half ones": {
+   "AUC": 0.9139,
+   "fall from Danum": 0.0768,
+   "other clips shown": "27 of 94"
+  },
+  "other clips shown, by kind": {
+   "noise": "32 of 95",
+   "rhinoceros hornbill": "0 of 4"
+  },
+  "Maliau, gibbon": {
+   "clips": 110,
+   "separate stretches": 48,
+   "stretches with a clip shown": 47
+  },
+  "Danum, gibbon": {
+   "clips": 506,
+   "clips that overlap one of another recorder or their own": 251,
+   "separate stretches": 350,
+   "AUC with all clips": 0.9907,
+   "AUC with one clip of each stretch": 0.9887
+  },
+  "Danum without the clips that have no recorder number": {
+   "clips": 49,
+   "AUC": 0.9907
+  },
+  "Danum without the clips from the days of the examples": {
+   "clips from the same days": 604,
+   "from the same two hours": 211,
+   "AUC": 0.9903
+  },
+  "lead of the ten examples in Maliau, 95% over the same recordings": {
+   "Hylobates muelleri": [
+    -0.0015,
+    0.0455
+   ],
+   "Hylobates funereus": [
+    0.0641,
+    0.1388
+   ],
+   "plain spectrum": [
+    -0.008,
+    0.2553
+   ]
+  },
+  "right among the first 50 in Maliau": {
+   "ten examples": 47,
+   "Hylobates muelleri": 44,
+   "Hylobates funereus": 40,
+   "plain spectrum": 38,
+   "a guess": 26.3,
+   "different stretches among those of the ten examples": 28,
+   "the wrong ones": [
+    "noise_M10_20190824_060003_865.wav",
+    "noise_M11_20190825_060003_1441.wav",
+    "noise_M11_20190825_064003_1125.wav"
+   ]
+  },
+  "AUC of the plain spectrum in Maliau": 0.7547
+ },
+ "Test 28": {
+  "all clips": {
+   "1 answers of each kind": {
+    "AUC before": 0.8945,
+    "AUC after": 0.8959,
+    "other clips shown before": 0.3181,
+    "other clips shown after": 0.3163
+   },
+   "3 answers of each kind": {
+    "AUC before": 0.8899,
+    "AUC after": 0.8929,
+    "other clips shown before": 0.3171,
+    "other clips shown after": 0.2702
+   },
+   "5 answers of each kind": {
+    "AUC before": 0.8897,
+    "AUC after": 0.8859,
+    "other clips shown before": 0.3177,
+    "other clips shown after": 0.2702
+   }
+  },
+  "without the double clips": {
+   "1 answers of each kind": {
+    "AUC before": 0.9114,
+    "AUC after": 0.9114,
+    "other clips shown before": 0.2969,
+    "other clips shown after": 0.3049
+   },
+   "3 answers of each kind": {
+    "AUC before": 0.9069,
+    "AUC after": 0.9147,
+    "other clips shown before": 0.2966,
+    "other clips shown after": 0.2581
+   },
+   "5 answers of each kind": {
+    "AUC before": 0.9069,
+    "AUC after": 0.9071,
+    "other clips shown before": 0.297,
+    "other clips shown after": 0.2603
+   }
+  },
+  "draws (of 150) in which a double clip was answered as no gibbon": 18
+ }
+}

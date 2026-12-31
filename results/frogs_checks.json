@@ -35,6 +35,27 @@
    "frogs": 29,
    "works by the rule for": 20
   },
+  "its own class": {
+   "average precision": 0.778,
+   "pieces found": 0.683,
+   "AUC inside the minutes": 0.839,
+   "frogs": 26,
+   "works by the rule for": 19
+  },
+  "the frog, half of the counter-examples from its own minutes": {
+   "average precision": 0.733,
+   "pieces found": 0.624,
+   "AUC inside the minutes": 0.848,
+   "frogs": 29,
+   "works by the rule for": 16
+  },
+  "the class of its present name, E. bicolor": {
+   "average precision": 0.514,
+   "pieces found": 0.374,
+   "AUC inside the minutes": 0.844,
+   "frogs": 1,
+   "works by the rule for": 0
+  },
   "pieces found, with the relative minus without": {
    "mean": 0.05,
    "95% over frogs": [
@@ -43,24 +64,48 @@
    ],
    "better": 21,
    "worse": 5
-  }
+  },
+  "how common a frog is against the pieces found, rank correlation": 0.73,
+  "if every frog were in 20% of the pieces, half of the pieces are found for": {
+   "of the 26 in Perch's list": 22,
+   "of the other 3": 1
+  },
+  "at the program's own line, found and right among those shown": [
+   0.662,
+   0.714
+  ]
  },
  "frogs": {
   "Boana albomarginata": {
    "the frog": {
     "average precision": 0.943,
     "pieces found": 0.961,
-    "AUC inside the minutes": 0.956
+    "AUC inside the minutes": 0.956,
+    "pieces found if it were in 20% of the pieces": 0.981,
+    "pieces found, lowest and highest draw": [
+     0.662,
+     0.997
+    ],
+    "draws that reach half": 20,
+    "at the program's own line: found, right among those shown": [
+     0.906,
+     0.924
+    ],
+    "pieces with it": 495,
+    "of these with a clear call": 381,
+    "pieces found, faint ones left out": 0.969
    },
    "the evening without the frog": {
     "average precision": 0.384,
     "pieces found": 0.038,
-    "AUC inside the minutes": 0.695
+    "AUC inside the minutes": 0.695,
+    "pieces found if it were in 20% of the pieces": 0.183
    },
    "its neighbour": {
     "average precision": 0.246,
     "pieces found": 0.0,
     "AUC inside the minutes": 0.548,
+    "pieces found if it were in 20% of the pieces": 0.021,
     "which": {
      "Phyllomedusa distincta": 20
     }
@@ -69,6 +114,7 @@
     "average precision": 0.811,
     "pieces found": 0.712,
     "AUC inside the minutes": 0.938,
+    "pieces found if it were in 20% of the pieces": 0.884,
     "which": {
      "Boana cinerascens": 17,
      "Boana lemai": 2,
@@ -78,24 +124,52 @@
    "the frog and the relative": {
     "average precision": 0.922,
     "pieces found": 0.929,
-    "AUC inside the minutes": 0.955
+    "AUC inside the minutes": 0.955,
+    "pieces found if it were in 20% of the pieces": 0.963
+   },
+   "its own class": {
+    "average precision": 0.953,
+    "pieces found": 0.952,
+    "AUC inside the minutes": 0.968,
+    "pieces found if it were in 20% of the pieces": 0.993
+   },
+   "the frog, half of the counter-examples from its own minutes": {
+    "average precision": 0.942,
+    "pieces found": 0.959,
+    "AUC inside the minutes": 0.956,
+    "pieces found if it were in 20% of the pieces": 0.983
    }
   },
   "Boana albopunctata": {
    "the frog": {
     "average precision": 0.959,
     "pieces found": 0.927,
-    "AUC inside the minutes": 0.96
+    "AUC inside the minutes": 0.96,
+    "pieces found if it were in 20% of the pieces": 0.897,
+    "pieces found, lowest and highest draw": [
+     0.819,
+     0.973
+    ],
+    "draws that reach half": 20,
+    "at the program's own line: found, right among those shown": [
+     0.788,
+     0.967
+    ],
+    "pieces with it": 1316,
+    "of these with a clear call": 484,
+    "pieces found, faint ones left out": 0.988
    },
    "the evening without the frog": {
     "average precision": 0.37,
     "pieces found": 0.01,
-    "AUC inside the minutes": 0.495
+    "AUC inside the minutes": 0.495,
+    "pieces found if it were in 20% of the pieces": 0.004
    },
    "its neighbour": {
     "average precision": 0.513,
     "pieces found": 0.083,
     "AUC inside the minutes": 0.55,
+    "pieces found if it were in 20% of the pieces": 0.011,
     "which": {
      "Physalaemus cuvieri": 20
     }
@@ -104,6 +178,7 @@
     "average precision": 0.945,
     "pieces found": 0.917,
     "AUC inside the minutes": 0.928,
+    "pieces found if it were in 20% of the pieces": 0.881,
     "which": {
      "Boana buriti": 5,
      "Boana multifasciata": 10,
@@ -115,24 +190,52 @@
    "the frog and the relative": {
     "average precision": 0.966,
     "pieces found": 0.944,
-    "AUC inside the minutes": 0.956
+    "AUC inside the minutes": 0.956,
+    "pieces found if it were in 20% of the pieces": 0.917
+   },
+   "its own class": {
+    "average precision": 0.972,
+    "pieces found": 0.954,
+    "AUC inside the minutes": 0.948,
+    "pieces found if it were in 20% of the pieces": 0.934
+   },
+   "the frog, half of the counter-examples from its own minutes": {
+    "average precision": 0.959,
+    "pieces found": 0.927,
+    "AUC inside the minutes": 0.96,
+    "pieces found if it were in 20% of the pieces": 0.896
    }
   },
   "Boana bischoffi": {
    "the frog": {
     "average precision": 0.939,
     "pieces found": 0.963,
-    "AUC inside the minutes": 0.779
+    "AUC inside the minutes": 0.779,
+    "pieces found if it were in 20% of the pieces": 0.348,
+    "pieces found, lowest and highest draw": [
+     0.928,
+     0.994
+    ],
+    "draws that reach half": 20,
+    "at the program's own line: found, right among those shown": [
+     0.724,
+     0.942
+    ],
+    "pieces with it": 3452,
+    "of these with a clear call": 2403,
+    "pieces found, faint ones left out": 0.97
    },
    "the evening without the frog": {
     "average precision": 0.744,
     "pieces found": 0.372,
-    "AUC inside the minutes": 0.566
+    "AUC inside the minutes": 0.566,
+    "pieces found if it were in 20% of the pieces": 0.025
    },
    "its neighbour": {
     "average precision": 0.663,
     "pieces found": 0.249,
     "AUC inside the minutes": 0.516,
+    "pieces found if it were in 20% of the pieces": 0.022,
     "which": {
      "Sphaenorhynchus surdus": 20
     }
@@ -141,6 +244,7 @@
     "average precision": 0.909,
     "pieces found": 0.947,
     "AUC inside the minutes": 0.686,
+    "pieces found if it were in 20% of the pieces": 0.111,
     "which": {
      "Boana joaquini": 9,
      "Boana riojana": 5,
@@ -153,24 +257,52 @@
    "the frog and the relative": {
     "average precision": 0.939,
     "pieces found": 0.977,
-    "AUC inside the minutes": 0.759
+    "AUC inside the minutes": 0.759,
+    "pieces found if it were in 20% of the pieces": 0.308
+   },
+   "its own class": {
+    "average precision": 0.93,
+    "pieces found": 0.988,
+    "AUC inside the minutes": 0.813,
+    "pieces found if it were in 20% of the pieces": 0.092
+   },
+   "the frog, half of the counter-examples from its own minutes": {
+    "average precision": 0.931,
+    "pieces found": 0.938,
+    "AUC inside the minutes": 0.779,
+    "pieces found if it were in 20% of the pieces": 0.342
    }
   },
   "Boana faber": {
    "the frog": {
     "average precision": 0.951,
     "pieces found": 0.948,
-    "AUC inside the minutes": 0.748
+    "AUC inside the minutes": 0.748,
+    "pieces found if it were in 20% of the pieces": 0.949,
+    "pieces found, lowest and highest draw": [
+     0.856,
+     0.996
+    ],
+    "draws that reach half": 20,
+    "at the program's own line: found, right among those shown": [
+     0.844,
+     0.958
+    ],
+    "pieces with it": 1177,
+    "of these with a clear call": 1006,
+    "pieces found, faint ones left out": 0.978
    },
    "the evening without the frog": {
     "average precision": 0.389,
     "pieces found": 0.124,
-    "AUC inside the minutes": 0.609
+    "AUC inside the minutes": 0.609,
+    "pieces found if it were in 20% of the pieces": 0.126
    },
    "its neighbour": {
     "average precision": 0.215,
     "pieces found": 0.001,
     "AUC inside the minutes": 0.489,
+    "pieces found if it were in 20% of the pieces": 0.001,
     "which": {
      "Sphaenorhynchus surdus": 20
     }
@@ -179,6 +311,7 @@
     "average precision": 0.892,
     "pieces found": 0.876,
     "AUC inside the minutes": 0.71,
+    "pieces found if it were in 20% of the pieces": 0.885,
     "which": {
      "Boana rosenbergi": 5,
      "Boana exastis": 9,
@@ -189,24 +322,52 @@
    "the frog and the relative": {
     "average precision": 0.953,
     "pieces found": 0.963,
-    "AUC inside the minutes": 0.742
+    "AUC inside the minutes": 0.742,
+    "pieces found if it were in 20% of the pieces": 0.964
+   },
+   "its own class": {
+    "average precision": 0.978,
+    "pieces found": 0.981,
+    "AUC inside the minutes": 0.782,
+    "pieces found if it were in 20% of the pieces": 0.981
+   },
+   "the frog, half of the counter-examples from its own minutes": {
+    "average precision": 0.929,
+    "pieces found": 0.895,
+    "AUC inside the minutes": 0.711,
+    "pieces found if it were in 20% of the pieces": 0.897
    }
   },
   "Boana leptolineata": {
    "the frog": {
     "average precision": 0.293,
     "pieces found": 0.062,
-    "AUC inside the minutes": 0.758
+    "AUC inside the minutes": 0.758,
+    "pieces found if it were in 20% of the pieces": 0.216,
+    "pieces found, lowest and highest draw": [
+     0.0,
+     0.48
+    ],
+    "draws that reach half": 0,
+    "at the program's own line: found, right among those shown": [
+     0.395,
+     0.275
+    ],
+    "pieces with it": 295,
+    "of these with a clear call": 225,
+    "pieces found, faint ones left out": 0.051
    },
    "the evening without the frog": {
     "average precision": 0.114,
     "pieces found": 0.001,
-    "AUC inside the minutes": 0.531
+    "AUC inside the minutes": 0.531,
+    "pieces found if it were in 20% of the pieces": 0.026
    },
    "its neighbour": {
     "average precision": 0.059,
     "pieces found": 0.0,
     "AUC inside the minutes": 0.477,
+    "pieces found if it were in 20% of the pieces": 0.0,
     "which": {
      "Boana bischoffi": 20
     }
@@ -215,6 +376,7 @@
     "average precision": 0.079,
     "pieces found": 0.0,
     "AUC inside the minutes": 0.513,
+    "pieces found if it were in 20% of the pieces": 0.003,
     "which": {
      "Boana riojana": 4,
      "Boana cordobae": 2,
@@ -233,24 +395,46 @@
    "the frog and the relative": {
     "average precision": 0.164,
     "pieces found": 0.008,
-    "AUC inside the minutes": 0.664
+    "AUC inside the minutes": 0.664,
+    "pieces found if it were in 20% of the pieces": 0.045
+   },
+   "the frog, half of the counter-examples from its own minutes": {
+    "average precision": 0.32,
+    "pieces found": 0.103,
+    "AUC inside the minutes": 0.772,
+    "pieces found if it were in 20% of the pieces": 0.267
    }
   },
   "Boana lundii": {
    "the frog": {
     "average precision": 0.863,
     "pieces found": 0.692,
-    "AUC inside the minutes": 0.825
+    "AUC inside the minutes": 0.825,
+    "pieces found if it were in 20% of the pieces": 0.793,
+    "pieces found, lowest and highest draw": [
+     0.16,
+     0.928
+    ],
+    "draws that reach half": 16,
+    "at the program's own line: found, right among those shown": [
+     0.775,
+     0.804
+    ],
+    "pieces with it": 683,
+    "of these with a clear call": 49,
+    "pieces found, faint ones left out": 0.776
    },
    "the evening without the frog": {
     "average precision": 0.388,
     "pieces found": 0.03,
-    "AUC inside the minutes": 0.531
+    "AUC inside the minutes": 0.531,
+    "pieces found if it were in 20% of the pieces": 0.04
    },
    "its neighbour": {
     "average precision": 0.275,
     "pieces found": 0.006,
     "AUC inside the minutes": 0.443,
+    "pieces found if it were in 20% of the pieces": 0.006,
     "which": {
      "Boana albopunctata": 20
     }
@@ -259,6 +443,7 @@
     "average precision": 0.808,
     "pieces found": 0.648,
     "AUC inside the minutes": 0.811,
+    "pieces found if it were in 20% of the pieces": 0.715,
     "which": {
      "Boana pugnax": 7,
      "Boana raniceps": 11,
@@ -269,24 +454,52 @@
    "the frog and the relative": {
     "average precision": 0.882,
     "pieces found": 0.761,
-    "AUC inside the minutes": 0.845
+    "AUC inside the minutes": 0.845,
+    "pieces found if it were in 20% of the pieces": 0.81
+   },
+   "its own class": {
+    "average precision": 0.931,
+    "pieces found": 0.898,
+    "AUC inside the minutes": 0.884,
+    "pieces found if it were in 20% of the pieces": 0.916
+   },
+   "the frog, half of the counter-examples from its own minutes": {
+    "average precision": 0.87,
+    "pieces found": 0.763,
+    "AUC inside the minutes": 0.82,
+    "pieces found if it were in 20% of the pieces": 0.808
    }
   },
   "Boana prasina": {
    "the frog": {
     "average precision": 0.489,
     "pieces found": 0.309,
-    "AUC inside the minutes": 0.919
+    "AUC inside the minutes": 0.919,
+    "pieces found if it were in 20% of the pieces": 0.564,
+    "pieces found, lowest and highest draw": [
+     0.055,
+     0.595
+    ],
+    "draws that reach half": 2,
+    "at the program's own line: found, right among those shown": [
+     0.53,
+     0.403
+    ],
+    "pieces with it": 160,
+    "of these with a clear call": 116,
+    "pieces found, faint ones left out": 0.287
    },
    "the evening without the frog": {
     "average precision": 0.054,
     "pieces found": 0.004,
-    "AUC inside the minutes": 0.532
+    "AUC inside the minutes": 0.532,
+    "pieces found if it were in 20% of the pieces": 0.015
    },
    "its neighbour": {
     "average precision": 0.037,
     "pieces found": 0.0,
     "AUC inside the minutes": 0.459,
+    "pieces found if it were in 20% of the pieces": 0.002,
     "which": {
      "Sphaenorhynchus surdus": 20
     }
@@ -295,6 +508,7 @@
     "average precision": 0.358,
     "pieces found": 0.12,
     "AUC inside the minutes": 0.857,
+    "pieces found if it were in 20% of the pieces": 0.418,
     "which": {
      "Boana platanera": 10,
      "Boana geographica": 4,
@@ -308,24 +522,52 @@
    "the frog and the relative": {
     "average precision": 0.533,
     "pieces found": 0.361,
-    "AUC inside the minutes": 0.911
+    "AUC inside the minutes": 0.911,
+    "pieces found if it were in 20% of the pieces": 0.608
+   },
+   "its own class": {
+    "average precision": 0.338,
+    "pieces found": 0.092,
+    "AUC inside the minutes": 0.85,
+    "pieces found if it were in 20% of the pieces": 0.465
+   },
+   "the frog, half of the counter-examples from its own minutes": {
+    "average precision": 0.495,
+    "pieces found": 0.34,
+    "AUC inside the minutes": 0.916,
+    "pieces found if it were in 20% of the pieces": 0.567
    }
   },
   "Boana raniceps": {
    "the frog": {
     "average precision": 0.766,
     "pieces found": 0.564,
-    "AUC inside the minutes": 0.793
+    "AUC inside the minutes": 0.793,
+    "pieces found if it were in 20% of the pieces": 0.782,
+    "pieces found, lowest and highest draw": [
+     0.122,
+     0.852
+    ],
+    "draws that reach half": 14,
+    "at the program's own line: found, right among those shown": [
+     0.71,
+     0.705
+    ],
+    "pieces with it": 411,
+    "of these with a clear call": 188,
+    "pieces found, faint ones left out": 0.773
    },
    "the evening without the frog": {
     "average precision": 0.179,
     "pieces found": 0.007,
-    "AUC inside the minutes": 0.609
+    "AUC inside the minutes": 0.609,
+    "pieces found if it were in 20% of the pieces": 0.015
    },
    "its neighbour": {
     "average precision": 0.104,
     "pieces found": 0.002,
     "AUC inside the minutes": 0.493,
+    "pieces found if it were in 20% of the pieces": 0.002,
     "which": {
      "Dendropsophus minutus": 20
     }
@@ -334,6 +576,7 @@
     "average precision": 0.438,
     "pieces found": 0.024,
     "AUC inside the minutes": 0.726,
+    "pieces found if it were in 20% of the pieces": 0.169,
     "which": {
      "Boana lundii": 8,
      "Boana pugnax": 10,
@@ -344,24 +587,52 @@
    "the frog and the relative": {
     "average precision": 0.682,
     "pieces found": 0.448,
-    "AUC inside the minutes": 0.782
+    "AUC inside the minutes": 0.782,
+    "pieces found if it were in 20% of the pieces": 0.646
+   },
+   "its own class": {
+    "average precision": 0.74,
+    "pieces found": 0.573,
+    "AUC inside the minutes": 0.77,
+    "pieces found if it were in 20% of the pieces": 0.816
+   },
+   "the frog, half of the counter-examples from its own minutes": {
+    "average precision": 0.755,
+    "pieces found": 0.559,
+    "AUC inside the minutes": 0.796,
+    "pieces found if it were in 20% of the pieces": 0.734
    }
   },
   "Dendropsophus cruzi": {
    "the frog": {
     "average precision": 0.204,
     "pieces found": 0.039,
-    "AUC inside the minutes": 0.757
+    "AUC inside the minutes": 0.757,
+    "pieces found if it were in 20% of the pieces": 0.129,
+    "pieces found, lowest and highest draw": [
+     0.0,
+     0.223
+    ],
+    "draws that reach half": 0,
+    "at the program's own line: found, right among those shown": [
+     0.355,
+     0.213
+    ],
+    "pieces with it": 186,
+    "of these with a clear call": 28,
+    "pieces found, faint ones left out": 0.018
    },
    "the evening without the frog": {
     "average precision": 0.089,
     "pieces found": 0.005,
-    "AUC inside the minutes": 0.485
+    "AUC inside the minutes": 0.485,
+    "pieces found if it were in 20% of the pieces": 0.01
    },
    "its neighbour": {
     "average precision": 0.054,
     "pieces found": 0.001,
     "AUC inside the minutes": 0.496,
+    "pieces found if it were in 20% of the pieces": 0.002,
     "which": {
      "Boana albopunctata": 20
     }
@@ -370,6 +641,7 @@
     "average precision": 0.091,
     "pieces found": 0.003,
     "AUC inside the minutes": 0.625,
+    "pieces found if it were in 20% of the pieces": 0.013,
     "which": {
      "Dendropsophus counani": 5,
      "Dendropsophus mathiassoni": 1,
@@ -385,24 +657,52 @@
    "the frog and the relative": {
     "average precision": 0.18,
     "pieces found": 0.013,
-    "AUC inside the minutes": 0.712
+    "AUC inside the minutes": 0.712,
+    "pieces found if it were in 20% of the pieces": 0.117
+   },
+   "its own class": {
+    "average precision": 0.136,
+    "pieces found": 0.059,
+    "AUC inside the minutes": 0.573,
+    "pieces found if it were in 20% of the pieces": 0.065
+   },
+   "the frog, half of the counter-examples from its own minutes": {
+    "average precision": 0.194,
+    "pieces found": 0.037,
+    "AUC inside the minutes": 0.817,
+    "pieces found if it were in 20% of the pieces": 0.134
    }
   },
   "Dendropsophus minutus": {
    "the frog": {
     "average precision": 0.979,
     "pieces found": 0.976,
-    "AUC inside the minutes": 0.962
+    "AUC inside the minutes": 0.962,
+    "pieces found if it were in 20% of the pieces": 0.931,
+    "pieces found, lowest and highest draw": [
+     0.942,
+     0.99
+    ],
+    "draws that reach half": 20,
+    "at the program's own line: found, right among those shown": [
+     0.845,
+     0.974
+    ],
+    "pieces with it": 1888,
+    "of these with a clear call": 1455,
+    "pieces found, faint ones left out": 0.991
    },
    "the evening without the frog": {
     "average precision": 0.529,
     "pieces found": 0.065,
-    "AUC inside the minutes": 0.534
+    "AUC inside the minutes": 0.534,
+    "pieces found if it were in 20% of the pieces": 0.026
    },
    "its neighbour": {
     "average precision": 0.465,
     "pieces found": 0.008,
     "AUC inside the minutes": 0.495,
+    "pieces found if it were in 20% of the pieces": 0.001,
     "which": {
      "Leptodactylus podicipinus": 20
     }
@@ -411,6 +711,7 @@
     "average precision": 0.954,
     "pieces found": 0.925,
     "AUC inside the minutes": 0.91,
+    "pieces found if it were in 20% of the pieces": 0.842,
     "which": {
      "Dendropsophus rhodopeplus": 4,
      "Dendropsophus microcephalus": 14,
@@ -421,24 +722,52 @@
    "the frog and the relative": {
     "average precision": 0.981,
     "pieces found": 0.977,
-    "AUC inside the minutes": 0.952
+    "AUC inside the minutes": 0.952,
+    "pieces found if it were in 20% of the pieces": 0.937
+   },
+   "its own class": {
+    "average precision": 0.988,
+    "pieces found": 0.985,
+    "AUC inside the minutes": 0.971,
+    "pieces found if it were in 20% of the pieces": 0.976
+   },
+   "the frog, half of the counter-examples from its own minutes": {
+    "average precision": 0.979,
+    "pieces found": 0.974,
+    "AUC inside the minutes": 0.962,
+    "pieces found if it were in 20% of the pieces": 0.936
    }
   },
   "Dendropsophus nahdereri": {
    "the frog": {
     "average precision": 0.434,
     "pieces found": 0.185,
-    "AUC inside the minutes": 0.825
+    "AUC inside the minutes": 0.825,
+    "pieces found if it were in 20% of the pieces": 0.53,
+    "pieces found, lowest and highest draw": [
+     0.0,
+     0.713
+    ],
+    "draws that reach half": 3,
+    "at the program's own line: found, right among those shown": [
+     0.548,
+     0.328
+    ],
+    "pieces with it": 163,
+    "of these with a clear call": 120,
+    "pieces found, faint ones left out": 0.209
    },
    "the evening without the frog": {
     "average precision": 0.154,
     "pieces found": 0.008,
-    "AUC inside the minutes": 0.494
+    "AUC inside the minutes": 0.494,
+    "pieces found if it were in 20% of the pieces": 0.062
    },
    "its neighbour": {
     "average precision": 0.138,
     "pieces found": 0.002,
     "AUC inside the minutes": 0.518,
+    "pieces found if it were in 20% of the pieces": 0.029,
     "which": {
      "Scinax perereca": 20
     }
@@ -447,6 +776,7 @@
     "average precision": 0.122,
     "pieces found": 0.003,
     "AUC inside the minutes": 0.507,
+    "pieces found if it were in 20% of the pieces": 0.014,
     "which": {
      "Dendropsophus microps": 9,
      "Dendropsophus elegans": 3,
@@ -458,24 +788,52 @@
    "the frog and the relative": {
     "average precision": 0.253,
     "pieces found": 0.019,
-    "AUC inside the minutes": 0.656
+    "AUC inside the minutes": 0.656,
+    "pieces found if it were in 20% of the pieces": 0.249
+   },
+   "its own class": {
+    "average precision": 0.699,
+    "pieces found": 0.566,
+    "AUC inside the minutes": 0.844,
+    "pieces found if it were in 20% of the pieces": 0.758
+   },
+   "the frog, half of the counter-examples from its own minutes": {
+    "average precision": 0.422,
+    "pieces found": 0.3,
+    "AUC inside the minutes": 0.827,
+    "pieces found if it were in 20% of the pieces": 0.459
    }
   },
   "Dendropsophus nanus": {
    "the frog": {
     "average precision": 0.846,
     "pieces found": 0.708,
-    "AUC inside the minutes": 0.87
+    "AUC inside the minutes": 0.87,
+    "pieces found if it were in 20% of the pieces": 0.572,
+    "pieces found, lowest and highest draw": [
+     0.181,
+     0.913
+    ],
+    "draws that reach half": 17,
+    "at the program's own line: found, right among those shown": [
+     0.69,
+     0.827
+    ],
+    "pieces with it": 1221,
+    "of these with a clear call": 850,
+    "pieces found, faint ones left out": 0.68
    },
    "the evening without the frog": {
     "average precision": 0.431,
     "pieces found": 0.005,
-    "AUC inside the minutes": 0.548
+    "AUC inside the minutes": 0.548,
+    "pieces found if it were in 20% of the pieces": 0.004
    },
    "its neighbour": {
     "average precision": 0.431,
     "pieces found": 0.019,
     "AUC inside the minutes": 0.543,
+    "pieces found if it were in 20% of the pieces": 0.013,
     "which": {
      "Dendropsophus minutus": 20
     }
@@ -484,6 +842,7 @@
     "average precision": 0.908,
     "pieces found": 0.888,
     "AUC inside the minutes": 0.909,
+    "pieces found if it were in 20% of the pieces": 0.829,
     "which": {
      "Dendropsophus sanborni": 8,
      "Dendropsophus mathiassoni": 1,
@@ -498,24 +857,52 @@
    "the frog and the relative": {
     "average precision": 0.917,
     "pieces found": 0.91,
-    "AUC inside the minutes": 0.915
+    "AUC inside the minutes": 0.915,
+    "pieces found if it were in 20% of the pieces": 0.824
+   },
+   "its own class": {
+    "average precision": 0.933,
+    "pieces found": 0.922,
+    "AUC inside the minutes": 0.92,
+    "pieces found if it were in 20% of the pieces": 0.876
+   },
+   "the frog, half of the counter-examples from its own minutes": {
+    "average precision": 0.853,
+    "pieces found": 0.737,
+    "AUC inside the minutes": 0.871,
+    "pieces found if it were in 20% of the pieces": 0.626
    }
   },
   "Elachistocleis bicolor": {
    "the frog": {
     "average precision": 0.272,
     "pieces found": 0.009,
-    "AUC inside the minutes": 0.661
+    "AUC inside the minutes": 0.661,
+    "pieces found if it were in 20% of the pieces": 0.095,
+    "pieces found, lowest and highest draw": [
+     0.0,
+     0.114
+    ],
+    "draws that reach half": 0,
+    "at the program's own line: found, right among those shown": [
+     0.43,
+     0.279
+    ],
+    "pieces with it": 376,
+    "of these with a clear call": 163,
+    "pieces found, faint ones left out": 0.002
    },
    "the evening without the frog": {
     "average precision": 0.151,
     "pieces found": 0.003,
-    "AUC inside the minutes": 0.546
+    "AUC inside the minutes": 0.546,
+    "pieces found if it were in 20% of the pieces": 0.006
    },
    "its neighbour": {
     "average precision": 0.084,
     "pieces found": 0.001,
     "AUC inside the minutes": 0.508,
+    "pieces found if it were in 20% of the pieces": 0.001,
     "which": {
      "Sphaenorhynchus surdus": 20
     }
@@ -524,6 +911,7 @@
     "average precision": 0.158,
     "pieces found": 0.0,
     "AUC inside the minutes": 0.682,
+    "pieces found if it were in 20% of the pieces": 0.001,
     "which": {
      "Elachistocleis cesarii": 15,
      "Elachistocleis surinamensis": 3,
@@ -533,24 +921,52 @@
    "the frog and the relative": {
     "average precision": 0.29,
     "pieces found": 0.008,
-    "AUC inside the minutes": 0.707
+    "AUC inside the minutes": 0.707,
+    "pieces found if it were in 20% of the pieces": 0.075
+   },
+   "its own class": {
+    "average precision": 0.204,
+    "pieces found": 0.035,
+    "AUC inside the minutes": 0.759,
+    "pieces found if it were in 20% of the pieces": 0.091
+   },
+   "the frog, half of the counter-examples from its own minutes": {
+    "average precision": 0.27,
+    "pieces found": 0.028,
+    "AUC inside the minutes": 0.674,
+    "pieces found if it were in 20% of the pieces": 0.1
    }
   },
   "Elachistocleis matogrosso": {
    "the frog": {
     "average precision": 0.324,
     "pieces found": 0.131,
-    "AUC inside the minutes": 0.797
+    "AUC inside the minutes": 0.797,
+    "pieces found if it were in 20% of the pieces": 0.272,
+    "pieces found, lowest and highest draw": [
+     0.0,
+     0.493
+    ],
+    "draws that reach half": 0,
+    "at the program's own line: found, right among those shown": [
+     0.384,
+     0.33
+    ],
+    "pieces with it": 163,
+    "of these with a clear call": 72,
+    "pieces found, faint ones left out": 0.159
    },
    "the evening without the frog": {
     "average precision": 0.06,
     "pieces found": 0.001,
-    "AUC inside the minutes": 0.454
+    "AUC inside the minutes": 0.454,
+    "pieces found if it were in 20% of the pieces": 0.004
    },
    "its neighbour": {
     "average precision": 0.065,
     "pieces found": 0.0,
     "AUC inside the minutes": 0.488,
+    "pieces found if it were in 20% of the pieces": 0.0,
     "which": {
      "Physalaemus albonotatus": 20
     }
@@ -559,6 +975,7 @@
     "average precision": 0.556,
     "pieces found": 0.409,
     "AUC inside the minutes": 0.838,
+    "pieces found if it were in 20% of the pieces": 0.577,
     "which": {
      "Elachistocleis cesarii": 7,
      "Elachistocleis surinamensis": 5,
@@ -569,24 +986,52 @@
    "the frog and the relative": {
     "average precision": 0.555,
     "pieces found": 0.364,
-    "AUC inside the minutes": 0.853
+    "AUC inside the minutes": 0.853,
+    "pieces found if it were in 20% of the pieces": 0.588
+   },
+   "the class of its present name, E. bicolor": {
+    "average precision": 0.514,
+    "pieces found": 0.374,
+    "AUC inside the minutes": 0.844,
+    "pieces found if it were in 20% of the pieces": 0.523
+   },
+   "the frog, half of the counter-examples from its own minutes": {
+    "average precision": 0.393,
+    "pieces found": 0.222,
+    "AUC inside the minutes": 0.834,
+    "pieces found if it were in 20% of the pieces": 0.37
    }
   },
   "Leptodactylus fuscus": {
    "the frog": {
     "average precision": 0.746,
     "pieces found": 0.637,
-    "AUC inside the minutes": 0.806
+    "AUC inside the minutes": 0.806,
+    "pieces found if it were in 20% of the pieces": 0.769,
+    "pieces found, lowest and highest draw": [
+     0.019,
+     0.883
+    ],
+    "draws that reach half": 17,
+    "at the program's own line: found, right among those shown": [
+     0.669,
+     0.678
+    ],
+    "pieces with it": 348,
+    "of these with a clear call": 171,
+    "pieces found, faint ones left out": 0.743
    },
    "the evening without the frog": {
     "average precision": 0.384,
     "pieces found": 0.107,
-    "AUC inside the minutes": 0.599
+    "AUC inside the minutes": 0.599,
+    "pieces found if it were in 20% of the pieces": 0.232
    },
    "its neighbour": {
     "average precision": 0.065,
     "pieces found": 0.0,
     "AUC inside the minutes": 0.452,
+    "pieces found if it were in 20% of the pieces": 0.0,
     "which": {
      "Pithecopus azureus": 20
     }
@@ -595,6 +1040,7 @@
     "average precision": 0.655,
     "pieces found": 0.401,
     "AUC inside the minutes": 0.731,
+    "pieces found if it were in 20% of the pieces": 0.695,
     "which": {
      "Leptodactylus insularum": 4,
      "Leptodactylus fragilis": 9,
@@ -605,24 +1051,52 @@
    "the frog and the relative": {
     "average precision": 0.781,
     "pieces found": 0.657,
-    "AUC inside the minutes": 0.79
+    "AUC inside the minutes": 0.79,
+    "pieces found if it were in 20% of the pieces": 0.822
+   },
+   "its own class": {
+    "average precision": 0.877,
+    "pieces found": 0.81,
+    "AUC inside the minutes": 0.857,
+    "pieces found if it were in 20% of the pieces": 0.96
+   },
+   "the frog, half of the counter-examples from its own minutes": {
+    "average precision": 0.706,
+    "pieces found": 0.568,
+    "AUC inside the minutes": 0.811,
+    "pieces found if it were in 20% of the pieces": 0.728
    }
   },
   "Leptodactylus labyrinthicus": {
    "the frog": {
     "average precision": 0.941,
     "pieces found": 0.894,
-    "AUC inside the minutes": 0.944
+    "AUC inside the minutes": 0.944,
+    "pieces found if it were in 20% of the pieces": 0.931,
+    "pieces found, lowest and highest draw": [
+     0.803,
+     0.97
+    ],
+    "draws that reach half": 20,
+    "at the program's own line: found, right among those shown": [
+     0.819,
+     0.923
+    ],
+    "pieces with it": 386,
+    "of these with a clear call": 262,
+    "pieces found, faint ones left out": 0.988
    },
    "the evening without the frog": {
     "average precision": 0.183,
     "pieces found": 0.003,
-    "AUC inside the minutes": 0.551
+    "AUC inside the minutes": 0.551,
+    "pieces found if it were in 20% of the pieces": 0.003
    },
    "its neighbour": {
     "average precision": 0.111,
     "pieces found": 0.0,
     "AUC inside the minutes": 0.412,
+    "pieces found if it were in 20% of the pieces": 0.0,
     "which": {
      "Physalaemus albonotatus": 20
     }
@@ -631,6 +1105,7 @@
     "average precision": 0.934,
     "pieces found": 0.911,
     "AUC inside the minutes": 0.96,
+    "pieces found if it were in 20% of the pieces": 0.941,
     "which": {
      "Leptodactylus latrans": 5,
      "Leptodactylus paraensis": 2,
@@ -643,24 +1118,52 @@
    "the frog and the relative": {
     "average precision": 0.965,
     "pieces found": 0.941,
-    "AUC inside the minutes": 0.968
+    "AUC inside the minutes": 0.968,
+    "pieces found if it were in 20% of the pieces": 0.966
+   },
+   "its own class": {
+    "average precision": 0.981,
+    "pieces found": 0.97,
+    "AUC inside the minutes": 0.978,
+    "pieces found if it were in 20% of the pieces": 0.984
+   },
+   "the frog, half of the counter-examples from its own minutes": {
+    "average precision": 0.946,
+    "pieces found": 0.905,
+    "AUC inside the minutes": 0.969,
+    "pieces found if it were in 20% of the pieces": 0.935
    }
   },
   "Leptodactylus latrans": {
    "the frog": {
     "average precision": 0.798,
     "pieces found": 0.603,
-    "AUC inside the minutes": 0.673
+    "AUC inside the minutes": 0.673,
+    "pieces found if it were in 20% of the pieces": 0.526,
+    "pieces found, lowest and highest draw": [
+     0.251,
+     0.767
+    ],
+    "draws that reach half": 15,
+    "at the program's own line: found, right among those shown": [
+     0.543,
+     0.845
+    ],
+    "pieces with it": 1600,
+    "of these with a clear call": 874,
+    "pieces found, faint ones left out": 0.606
    },
    "the evening without the frog": {
     "average precision": 0.402,
     "pieces found": 0.016,
-    "AUC inside the minutes": 0.506
+    "AUC inside the minutes": 0.506,
+    "pieces found if it were in 20% of the pieces": 0.01
    },
    "its neighbour": {
     "average precision": 0.338,
     "pieces found": 0.003,
     "AUC inside the minutes": 0.509,
+    "pieces found if it were in 20% of the pieces": 0.003,
     "which": {
      "Sphaenorhynchus surdus": 20
     }
@@ -669,6 +1172,7 @@
     "average precision": 0.876,
     "pieces found": 0.806,
     "AUC inside the minutes": 0.763,
+    "pieces found if it were in 20% of the pieces": 0.776,
     "which": {
      "Leptodactylus labyrinthicus": 6,
      "Leptodactylus vastus": 4,
@@ -679,24 +1183,52 @@
    "the frog and the relative": {
     "average precision": 0.886,
     "pieces found": 0.791,
-    "AUC inside the minutes": 0.754
+    "AUC inside the minutes": 0.754,
+    "pieces found if it were in 20% of the pieces": 0.748
+   },
+   "its own class": {
+    "average precision": 0.893,
+    "pieces found": 0.819,
+    "AUC inside the minutes": 0.786,
+    "pieces found if it were in 20% of the pieces": 0.793
+   },
+   "the frog, half of the counter-examples from its own minutes": {
+    "average precision": 0.768,
+    "pieces found": 0.559,
+    "AUC inside the minutes": 0.673,
+    "pieces found if it were in 20% of the pieces": 0.498
    }
   },
   "Leptodactylus notoaktites": {
    "the frog": {
     "average precision": 0.684,
     "pieces found": 0.489,
-    "AUC inside the minutes": 0.844
+    "AUC inside the minutes": 0.844,
+    "pieces found if it were in 20% of the pieces": 0.726,
+    "pieces found, lowest and highest draw": [
+     0.082,
+     0.728
+    ],
+    "draws that reach half": 12,
+    "at the program's own line: found, right among those shown": [
+     0.642,
+     0.629
+    ],
+    "pieces with it": 340,
+    "of these with a clear call": 12,
+    "pieces found, faint ones left out": 0.146
    },
    "the evening without the frog": {
     "average precision": 0.367,
     "pieces found": 0.115,
-    "AUC inside the minutes": 0.744
+    "AUC inside the minutes": 0.744,
+    "pieces found if it were in 20% of the pieces": 0.285
    },
    "its neighbour": {
     "average precision": 0.11,
     "pieces found": 0.002,
     "AUC inside the minutes": 0.52,
+    "pieces found if it were in 20% of the pieces": 0.009,
     "which": {
      "Boana albomarginata": 20
     }
@@ -705,6 +1237,7 @@
     "average precision": 0.714,
     "pieces found": 0.538,
     "AUC inside the minutes": 0.84,
+    "pieces found if it were in 20% of the pieces": 0.793,
     "which": {
      "Leptodactylus longirostris": 5,
      "Leptodactylus gracilis": 6,
@@ -718,24 +1251,52 @@
    "the frog and the relative": {
     "average precision": 0.747,
     "pieces found": 0.579,
-    "AUC inside the minutes": 0.85
+    "AUC inside the minutes": 0.85,
+    "pieces found if it were in 20% of the pieces": 0.818
+   },
+   "its own class": {
+    "average precision": 0.731,
+    "pieces found": 0.528,
+    "AUC inside the minutes": 0.835,
+    "pieces found if it were in 20% of the pieces": 0.871
+   },
+   "the frog, half of the counter-examples from its own minutes": {
+    "average precision": 0.532,
+    "pieces found": 0.312,
+    "AUC inside the minutes": 0.829,
+    "pieces found if it were in 20% of the pieces": 0.485
    }
   },
   "Leptodactylus podicipinus": {
    "the frog": {
     "average precision": 0.916,
     "pieces found": 0.825,
-    "AUC inside the minutes": 0.753
+    "AUC inside the minutes": 0.753,
+    "pieces found if it were in 20% of the pieces": 0.702,
+    "pieces found, lowest and highest draw": [
+     0.674,
+     0.907
+    ],
+    "draws that reach half": 20,
+    "at the program's own line: found, right among those shown": [
+     0.638,
+     0.958
+    ],
+    "pieces with it": 1856,
+    "of these with a clear call": 970,
+    "pieces found, faint ones left out": 0.941
    },
    "the evening without the frog": {
     "average precision": 0.591,
     "pieces found": 0.119,
-    "AUC inside the minutes": 0.588
+    "AUC inside the minutes": 0.588,
+    "pieces found if it were in 20% of the pieces": 0.046
    },
    "its neighbour": {
     "average precision": 0.48,
     "pieces found": 0.029,
     "AUC inside the minutes": 0.505,
+    "pieces found if it were in 20% of the pieces": 0.011,
     "which": {
      "Dendropsophus minutus": 20
     }
@@ -744,6 +1305,7 @@
     "average precision": 0.849,
     "pieces found": 0.696,
     "AUC inside the minutes": 0.696,
+    "pieces found if it were in 20% of the pieces": 0.494,
     "which": {
      "Leptodactylus intermedius": 5,
      "Leptodactylus troglodytes": 2,
@@ -757,24 +1319,52 @@
    "the frog and the relative": {
     "average precision": 0.915,
     "pieces found": 0.83,
-    "AUC inside the minutes": 0.748
+    "AUC inside the minutes": 0.748,
+    "pieces found if it were in 20% of the pieces": 0.712
+   },
+   "its own class": {
+    "average precision": 0.868,
+    "pieces found": 0.716,
+    "AUC inside the minutes": 0.725,
+    "pieces found if it were in 20% of the pieces": 0.521
+   },
+   "the frog, half of the counter-examples from its own minutes": {
+    "average precision": 0.899,
+    "pieces found": 0.783,
+    "AUC inside the minutes": 0.736,
+    "pieces found if it were in 20% of the pieces": 0.646
    }
   },
   "Phyllomedusa distincta": {
    "the frog": {
     "average precision": 0.795,
     "pieces found": 0.661,
-    "AUC inside the minutes": 0.924
+    "AUC inside the minutes": 0.924,
+    "pieces found if it were in 20% of the pieces": 0.867,
+    "pieces found, lowest and highest draw": [
+     0.233,
+     0.89
+    ],
+    "draws that reach half": 15,
+    "at the program's own line: found, right among those shown": [
+     0.797,
+     0.647
+    ],
+    "pieces with it": 243,
+    "of these with a clear call": 103,
+    "pieces found, faint ones left out": 0.59
    },
    "the evening without the frog": {
     "average precision": 0.18,
     "pieces found": 0.008,
-    "AUC inside the minutes": 0.548
+    "AUC inside the minutes": 0.548,
+    "pieces found if it were in 20% of the pieces": 0.051
    },
    "its neighbour": {
     "average precision": 0.256,
     "pieces found": 0.006,
     "AUC inside the minutes": 0.568,
+    "pieces found if it were in 20% of the pieces": 0.129,
     "which": {
      "Boana albomarginata": 20
     }
@@ -783,6 +1373,7 @@
     "average precision": 0.821,
     "pieces found": 0.699,
     "AUC inside the minutes": 0.937,
+    "pieces found if it were in 20% of the pieces": 0.944,
     "which": {
      "Phyllomedusa tetraploidea": 10,
      "Phyllomedusa burmeisteri": 9,
@@ -792,24 +1383,52 @@
    "the frog and the relative": {
     "average precision": 0.883,
     "pieces found": 0.819,
-    "AUC inside the minutes": 0.952
+    "AUC inside the minutes": 0.952,
+    "pieces found if it were in 20% of the pieces": 0.949
+   },
+   "its own class": {
+    "average precision": 0.489,
+    "pieces found": 0.083,
+    "AUC inside the minutes": 0.928,
+    "pieces found if it were in 20% of the pieces": 0.605
+   },
+   "the frog, half of the counter-examples from its own minutes": {
+    "average precision": 0.829,
+    "pieces found": 0.739,
+    "AUC inside the minutes": 0.945,
+    "pieces found if it were in 20% of the pieces": 0.873
    }
   },
   "Phyllomedusa sauvagii": {
    "the frog": {
     "average precision": 0.824,
     "pieces found": 0.719,
-    "AUC inside the minutes": 0.844
+    "AUC inside the minutes": 0.844,
+    "pieces found if it were in 20% of the pieces": 0.796,
+    "pieces found, lowest and highest draw": [
+     0.481,
+     0.889
+    ],
+    "draws that reach half": 19,
+    "at the program's own line: found, right among those shown": [
+     0.74,
+     0.752
+    ],
+    "pieces with it": 491,
+    "of these with a clear call": 295,
+    "pieces found, faint ones left out": 0.836
    },
    "the evening without the frog": {
     "average precision": 0.375,
     "pieces found": 0.033,
-    "AUC inside the minutes": 0.53
+    "AUC inside the minutes": 0.53,
+    "pieces found if it were in 20% of the pieces": 0.089
    },
    "its neighbour": {
     "average precision": 0.173,
     "pieces found": 0.003,
     "AUC inside the minutes": 0.469,
+    "pieces found if it were in 20% of the pieces": 0.004,
     "which": {
      "Pithecopus azureus": 20
     }
@@ -818,6 +1437,7 @@
     "average precision": 0.844,
     "pieces found": 0.773,
     "AUC inside the minutes": 0.855,
+    "pieces found if it were in 20% of the pieces": 0.83,
     "which": {
      "Phyllomedusa tetraploidea": 18,
      "Phyllomedusa burmeisteri": 2
@@ -826,24 +1446,52 @@
    "the frog and the relative": {
     "average precision": 0.871,
     "pieces found": 0.808,
-    "AUC inside the minutes": 0.868
+    "AUC inside the minutes": 0.868,
+    "pieces found if it were in 20% of the pieces": 0.854
+   },
+   "its own class": {
+    "average precision": 0.738,
+    "pieces found": 0.504,
+    "AUC inside the minutes": 0.789,
+    "pieces found if it were in 20% of the pieces": 0.651
+   },
+   "the frog, half of the counter-examples from its own minutes": {
+    "average precision": 0.788,
+    "pieces found": 0.662,
+    "AUC inside the minutes": 0.845,
+    "pieces found if it were in 20% of the pieces": 0.738
    }
   },
   "Physalaemus albonotatus": {
    "the frog": {
     "average precision": 0.937,
     "pieces found": 0.917,
-    "AUC inside the minutes": 0.894
+    "AUC inside the minutes": 0.894,
+    "pieces found if it were in 20% of the pieces": 0.775,
+    "pieces found, lowest and highest draw": [
+     0.76,
+     0.967
+    ],
+    "draws that reach half": 20,
+    "at the program's own line: found, right among those shown": [
+     0.728,
+     0.954
+    ],
+    "pieces with it": 1852,
+    "of these with a clear call": 708,
+    "pieces found, faint ones left out": 0.976
    },
    "the evening without the frog": {
     "average precision": 0.536,
     "pieces found": 0.053,
-    "AUC inside the minutes": 0.55
+    "AUC inside the minutes": 0.55,
+    "pieces found if it were in 20% of the pieces": 0.027
    },
    "its neighbour": {
     "average precision": 0.419,
     "pieces found": 0.003,
     "AUC inside the minutes": 0.448,
+    "pieces found if it were in 20% of the pieces": 0.001,
     "which": {
      "Dendropsophus minutus": 20
     }
@@ -852,6 +1500,7 @@
     "average precision": 0.955,
     "pieces found": 0.942,
     "AUC inside the minutes": 0.904,
+    "pieces found if it were in 20% of the pieces": 0.88,
     "which": {
      "Physalaemus carrizorum": 2,
      "Physalaemus fischeri": 2,
@@ -864,24 +1513,52 @@
    "the frog and the relative": {
     "average precision": 0.961,
     "pieces found": 0.958,
-    "AUC inside the minutes": 0.919
+    "AUC inside the minutes": 0.919,
+    "pieces found if it were in 20% of the pieces": 0.898
+   },
+   "its own class": {
+    "average precision": 0.964,
+    "pieces found": 0.964,
+    "AUC inside the minutes": 0.929,
+    "pieces found if it were in 20% of the pieces": 0.935
+   },
+   "the frog, half of the counter-examples from its own minutes": {
+    "average precision": 0.934,
+    "pieces found": 0.908,
+    "AUC inside the minutes": 0.895,
+    "pieces found if it were in 20% of the pieces": 0.77
    }
   },
   "Physalaemus cuvieri": {
    "the frog": {
     "average precision": 0.665,
     "pieces found": 0.37,
-    "AUC inside the minutes": 0.869
+    "AUC inside the minutes": 0.869,
+    "pieces found if it were in 20% of the pieces": 0.578,
+    "pieces found, lowest and highest draw": [
+     0.0,
+     0.647
+    ],
+    "draws that reach half": 5,
+    "at the program's own line: found, right among those shown": [
+     0.658,
+     0.594
+    ],
+    "pieces with it": 528,
+    "of these with a clear call": 143,
+    "pieces found, faint ones left out": 0.309
    },
    "the evening without the frog": {
     "average precision": 0.265,
     "pieces found": 0.017,
-    "AUC inside the minutes": 0.568
+    "AUC inside the minutes": 0.568,
+    "pieces found if it were in 20% of the pieces": 0.029
    },
    "its neighbour": {
     "average precision": 0.146,
     "pieces found": 0.0,
     "AUC inside the minutes": 0.491,
+    "pieces found if it were in 20% of the pieces": 0.001,
     "which": {
      "Sphaenorhynchus surdus": 20
     }
@@ -890,6 +1567,7 @@
     "average precision": 0.667,
     "pieces found": 0.531,
     "AUC inside the minutes": 0.88,
+    "pieces found if it were in 20% of the pieces": 0.617,
     "which": {
      "Physalaemus ephippifer": 8,
      "Physalaemus biligonigerus": 8,
@@ -901,24 +1579,52 @@
    "the frog and the relative": {
     "average precision": 0.754,
     "pieces found": 0.59,
-    "AUC inside the minutes": 0.904
+    "AUC inside the minutes": 0.904,
+    "pieces found if it were in 20% of the pieces": 0.743
+   },
+   "its own class": {
+    "average precision": 0.801,
+    "pieces found": 0.75,
+    "AUC inside the minutes": 0.932,
+    "pieces found if it were in 20% of the pieces": 0.793
+   },
+   "the frog, half of the counter-examples from its own minutes": {
+    "average precision": 0.634,
+    "pieces found": 0.383,
+    "AUC inside the minutes": 0.869,
+    "pieces found if it were in 20% of the pieces": 0.543
    }
   },
   "Physalaemus marmoratus": {
    "the frog": {
     "average precision": 0.512,
     "pieces found": 0.404,
-    "AUC inside the minutes": 0.966
+    "AUC inside the minutes": 0.966,
+    "pieces found if it were in 20% of the pieces": 0.629,
+    "pieces found, lowest and highest draw": [
+     0.0,
+     0.853
+    ],
+    "draws that reach half": 7,
+    "at the program's own line: found, right among those shown": [
+     0.543,
+     0.46
+    ],
+    "pieces with it": 85,
+    "of these with a clear call": 16,
+    "pieces found, faint ones left out": 0.658
    },
    "the evening without the frog": {
     "average precision": 0.024,
     "pieces found": 0.0,
-    "AUC inside the minutes": 0.579
+    "AUC inside the minutes": 0.579,
+    "pieces found if it were in 20% of the pieces": 0.0
    },
    "its neighbour": {
     "average precision": 0.021,
     "pieces found": 0.0,
     "AUC inside the minutes": 0.556,
+    "pieces found if it were in 20% of the pieces": 0.0,
     "which": {
      "Boana albopunctata": 20
     }
@@ -927,6 +1633,7 @@
     "average precision": 0.48,
     "pieces found": 0.33,
     "AUC inside the minutes": 0.937,
+    "pieces found if it were in 20% of the pieces": 0.646,
     "which": {
      "Physalaemus gracilis": 6,
      "Physalaemus atim": 5,
@@ -940,24 +1647,46 @@
    "the frog and the relative": {
     "average precision": 0.634,
     "pieces found": 0.518,
-    "AUC inside the minutes": 0.97
+    "AUC inside the minutes": 0.97,
+    "pieces found if it were in 20% of the pieces": 0.775
+   },
+   "the frog, half of the counter-examples from its own minutes": {
+    "average precision": 0.582,
+    "pieces found": 0.479,
+    "AUC inside the minutes": 0.973,
+    "pieces found if it were in 20% of the pieces": 0.698
    }
   },
   "Pithecopus azureus": {
    "the frog": {
     "average precision": 0.884,
     "pieces found": 0.797,
-    "AUC inside the minutes": 0.893
+    "AUC inside the minutes": 0.893,
+    "pieces found if it were in 20% of the pieces": 0.662,
+    "pieces found, lowest and highest draw": [
+     0.668,
+     0.915
+    ],
+    "draws that reach half": 20,
+    "at the program's own line: found, right among those shown": [
+     0.646,
+     0.908
+    ],
+    "pieces with it": 1480,
+    "of these with a clear call": 628,
+    "pieces found, faint ones left out": 0.824
    },
    "the evening without the frog": {
     "average precision": 0.516,
     "pieces found": 0.098,
-    "AUC inside the minutes": 0.574
+    "AUC inside the minutes": 0.574,
+    "pieces found if it were in 20% of the pieces": 0.022
    },
    "its neighbour": {
     "average precision": 0.448,
     "pieces found": 0.034,
     "AUC inside the minutes": 0.522,
+    "pieces found if it were in 20% of the pieces": 0.016,
     "which": {
      "Dendropsophus minutus": 20
     }
@@ -966,6 +1695,7 @@
     "average precision": 0.884,
     "pieces found": 0.817,
     "AUC inside the minutes": 0.881,
+    "pieces found if it were in 20% of the pieces": 0.627,
     "which": {
      "Pithecopus hypochondrialis": 12,
      "Pithecopus gonzagai": 5,
@@ -976,24 +1706,52 @@
    "the frog and the relative": {
     "average precision": 0.908,
     "pieces found": 0.853,
-    "AUC inside the minutes": 0.905
+    "AUC inside the minutes": 0.905,
+    "pieces found if it were in 20% of the pieces": 0.718
+   },
+   "its own class": {
+    "average precision": 0.486,
+    "pieces found": 0.002,
+    "AUC inside the minutes": 0.557,
+    "pieces found if it were in 20% of the pieces": 0.001
+   },
+   "the frog, half of the counter-examples from its own minutes": {
+    "average precision": 0.868,
+    "pieces found": 0.749,
+    "AUC inside the minutes": 0.889,
+    "pieces found if it were in 20% of the pieces": 0.617
    }
   },
   "Rhinella icterica": {
    "the frog": {
     "average precision": 0.861,
     "pieces found": 0.779,
-    "AUC inside the minutes": 0.956
+    "AUC inside the minutes": 0.956,
+    "pieces found if it were in 20% of the pieces": 0.929,
+    "pieces found, lowest and highest draw": [
+     0.121,
+     0.963
+    ],
+    "draws that reach half": 19,
+    "at the program's own line: found, right among those shown": [
+     0.832,
+     0.743
+    ],
+    "pieces with it": 120,
+    "of these with a clear call": 98,
+    "pieces found, faint ones left out": 0.868
    },
    "the evening without the frog": {
     "average precision": 0.061,
     "pieces found": 0.004,
-    "AUC inside the minutes": 0.555
+    "AUC inside the minutes": 0.555,
+    "pieces found if it were in 20% of the pieces": 0.035
    },
    "its neighbour": {
     "average precision": 0.029,
     "pieces found": 0.001,
     "AUC inside the minutes": 0.457,
+    "pieces found if it were in 20% of the pieces": 0.001,
     "which": {
      "Sphaenorhynchus surdus": 20
     }
@@ -1002,6 +1760,7 @@
     "average precision": 0.914,
     "pieces found": 0.906,
     "AUC inside the minutes": 0.957,
+    "pieces found if it were in 20% of the pieces": 0.944,
     "which": {
      "Rhinella diptycha": 9,
      "Rhinella bella": 10,
@@ -1011,24 +1770,52 @@
    "the frog and the relative": {
     "average precision": 0.909,
     "pieces found": 0.88,
-    "AUC inside the minutes": 0.959
+    "AUC inside the minutes": 0.959,
+    "pieces found if it were in 20% of the pieces": 0.954
+   },
+   "its own class": {
+    "average precision": 0.917,
+    "pieces found": 0.903,
+    "AUC inside the minutes": 0.963,
+    "pieces found if it were in 20% of the pieces": 0.955
+   },
+   "the frog, half of the counter-examples from its own minutes": {
+    "average precision": 0.878,
+    "pieces found": 0.83,
+    "AUC inside the minutes": 0.953,
+    "pieces found if it were in 20% of the pieces": 0.932
    }
   },
   "Scinax fuscovarius": {
    "the frog": {
     "average precision": 0.877,
     "pieces found": 0.817,
-    "AUC inside the minutes": 0.939
+    "AUC inside the minutes": 0.939,
+    "pieces found if it were in 20% of the pieces": 0.809,
+    "pieces found, lowest and highest draw": [
+     0.372,
+     0.93
+    ],
+    "draws that reach half": 19,
+    "at the program's own line: found, right among those shown": [
+     0.766,
+     0.848
+    ],
+    "pieces with it": 862,
+    "of these with a clear call": 491,
+    "pieces found, faint ones left out": 0.802
    },
    "the evening without the frog": {
     "average precision": 0.416,
     "pieces found": 0.068,
-    "AUC inside the minutes": 0.534
+    "AUC inside the minutes": 0.534,
+    "pieces found if it were in 20% of the pieces": 0.067
    },
    "its neighbour": {
     "average precision": 0.328,
     "pieces found": 0.026,
     "AUC inside the minutes": 0.501,
+    "pieces found if it were in 20% of the pieces": 0.025,
     "which": {
      "Dendropsophus minutus": 20
     }
@@ -1037,6 +1824,7 @@
     "average precision": 0.873,
     "pieces found": 0.824,
     "AUC inside the minutes": 0.899,
+    "pieces found if it were in 20% of the pieces": 0.817,
     "which": {
      "Scinax granulatus": 14,
      "Scinax ruber": 4,
@@ -1047,24 +1835,52 @@
    "the frog and the relative": {
     "average precision": 0.909,
     "pieces found": 0.897,
-    "AUC inside the minutes": 0.934
+    "AUC inside the minutes": 0.934,
+    "pieces found if it were in 20% of the pieces": 0.892
+   },
+   "its own class": {
+    "average precision": 0.914,
+    "pieces found": 0.918,
+    "AUC inside the minutes": 0.95,
+    "pieces found if it were in 20% of the pieces": 0.916
+   },
+   "the frog, half of the counter-examples from its own minutes": {
+    "average precision": 0.871,
+    "pieces found": 0.806,
+    "AUC inside the minutes": 0.938,
+    "pieces found if it were in 20% of the pieces": 0.764
    }
   },
   "Scinax perereca": {
    "the frog": {
     "average precision": 0.848,
     "pieces found": 0.75,
-    "AUC inside the minutes": 0.847
+    "AUC inside the minutes": 0.847,
+    "pieces found if it were in 20% of the pieces": 0.739,
+    "pieces found, lowest and highest draw": [
+     0.499,
+     0.896
+    ],
+    "draws that reach half": 19,
+    "at the program's own line: found, right among those shown": [
+     0.642,
+     0.881
+    ],
+    "pieces with it": 1228,
+    "of these with a clear call": 612,
+    "pieces found, faint ones left out": 0.804
    },
    "the evening without the frog": {
     "average precision": 0.555,
     "pieces found": 0.183,
-    "AUC inside the minutes": 0.695
+    "AUC inside the minutes": 0.695,
+    "pieces found if it were in 20% of the pieces": 0.166
    },
    "its neighbour": {
     "average precision": 0.24,
     "pieces found": 0.007,
     "AUC inside the minutes": 0.449,
+    "pieces found if it were in 20% of the pieces": 0.007,
     "which": {
      "Sphaenorhynchus surdus": 20
     }
@@ -1073,6 +1889,7 @@
     "average precision": 0.787,
     "pieces found": 0.617,
     "AUC inside the minutes": 0.808,
+    "pieces found if it were in 20% of the pieces": 0.607,
     "which": {
      "Scinax garbei": 2,
      "Scinax crospedospilus": 2,
@@ -1090,24 +1907,52 @@
    "the frog and the relative": {
     "average precision": 0.86,
     "pieces found": 0.769,
-    "AUC inside the minutes": 0.851
+    "AUC inside the minutes": 0.851,
+    "pieces found if it were in 20% of the pieces": 0.758
+   },
+   "its own class": {
+    "average precision": 0.863,
+    "pieces found": 0.796,
+    "AUC inside the minutes": 0.864,
+    "pieces found if it were in 20% of the pieces": 0.788
+   },
+   "the frog, half of the counter-examples from its own minutes": {
+    "average precision": 0.783,
+    "pieces found": 0.646,
+    "AUC inside the minutes": 0.829,
+    "pieces found if it were in 20% of the pieces": 0.636
    }
   },
   "Sphaenorhynchus surdus": {
    "the frog": {
     "average precision": 0.937,
     "pieces found": 0.996,
-    "AUC inside the minutes": 0.747
+    "AUC inside the minutes": 0.747,
+    "pieces found if it were in 20% of the pieces": 0.089,
+    "pieces found, lowest and highest draw": [
+     0.986,
+     1.0
+    ],
+    "draws that reach half": 20,
+    "at the program's own line: found, right among those shown": [
+     0.62,
+     0.945
+    ],
+    "pieces with it": 4158,
+    "of these with a clear call": 3497,
+    "pieces found, faint ones left out": 0.996
    },
    "the evening without the frog": {
     "average precision": 0.802,
     "pieces found": 0.585,
-    "AUC inside the minutes": 0.535
+    "AUC inside the minutes": 0.535,
+    "pieces found if it were in 20% of the pieces": 0.012
    },
    "its neighbour": {
     "average precision": 0.784,
     "pieces found": 0.562,
     "AUC inside the minutes": 0.552,
+    "pieces found if it were in 20% of the pieces": 0.003,
     "which": {
      "Boana bischoffi": 20
     }
@@ -1116,6 +1961,7 @@
     "average precision": 0.96,
     "pieces found": 1.0,
     "AUC inside the minutes": 0.787,
+    "pieces found if it were in 20% of the pieces": 0.182,
     "which": {
      "Sphaenorhynchus caramaschii": 20
     }
@@ -1123,7 +1969,20 @@
    "the frog and the relative": {
     "average precision": 0.954,
     "pieces found": 0.999,
-    "AUC inside the minutes": 0.786
+    "AUC inside the minutes": 0.786,
+    "pieces found if it were in 20% of the pieces": 0.154
+   },
+   "its own class": {
+    "average precision": 0.898,
+    "pieces found": 0.997,
+    "AUC inside the minutes": 0.649,
+    "pieces found if it were in 20% of the pieces": 0.005
+   },
+   "the frog, half of the counter-examples from its own minutes": {
+    "average precision": 0.941,
+    "pieces found": 0.992,
+    "AUC inside the minutes": 0.745,
+    "pieces found if it were in 20% of the pieces": 0.143
    }
   }
  }
