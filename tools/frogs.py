@@ -3,6 +3,7 @@
 python tools/frogs.py embed <folder with raw_data.zip, strong_labels.zip and species.csv of AnuraSet> <folder of Perch 2.0>      -> data/windows/frogs.npz
 python tools/frogs.py score [processes]      -> results/frogs.json
 python tools/frogs.py checks [processes]     looked at afterwards: the frog or the evening? Do the ready-made classes of its relatives help? -> results/frogs_checks.json
+python tools/frogs.py answers [processes]    Test 30: a user who answers yes or no -> results/frogs_answers.json
 """
 import csv, json, sys, time, warnings, zipfile
 from collections import defaultdict
@@ -132,4 +133,42 @@ def checks():
     for f in UNKNOWN: print(f, json.dumps(out[f]))
 
 
-if __name__ == "__main__": {"embed": embed, "score": score, "checks": checks}[sys.argv[1]]()
+ROUNDS, SHOWN = 10, 10
+
+
+def answering(a):
+    """one draw of Test 30: a user who starts with one example and answers ten pieces per round, picked by the program or at random"""
+    from sklearn.linear_model import LogisticRegression
+    from sklearn.pipeline import make_pipeline
+    from sklearn.preprocessing import StandardScaler
+    warnings.filterwarnings("ignore"); z = answering.z if hasattr(answering, "z") else setattr(answering, "z", load()) or answering.z; frog, place, d = a; y, A, T, pos, neg, _ = split(z, frog, place, d); yt, X, out = y[T], z["perch_E"], []
+    if not yt.any(): return out
+    def add(tag, k, v, yes): ap, found = curve(v, yt); out.append((frog, tag, k, ap, found, inside(v, yt, z["minute"][T])[0], yes))
+    add("ten examples, Test 29", 0, teach(X, pos[:10], neg, T), 10); mine = np.flatnonzero(A); XT = X[T].astype(float); XM = X[mine].astype(float)
+    for way in ("picked by the program", "picked at random"):
+        r = np.random.default_rng([30, list(z["kinds"]).index(frog), d]); start = np.flatnonzero(mine == pos[0])[0]; quiet = r.permutation(np.setdiff1d(np.arange(len(mine)), start))[:OTHER]; said = [start]      # quiet: 50 random pieces that count as "no" without being asked about
+        for k in range(ROUNDS + 1):
+            i = np.r_[said, np.setdiff1d(quiet, said)]; t = np.r_[y[mine[said]], np.zeros(len(i) - len(said), bool)]; w = np.r_[np.full(len(said), 3.0), np.ones(len(i) - len(said))]
+            m = make_pipeline(StandardScaler(), LogisticRegression(C=.05, max_iter=3000, class_weight="balanced")).fit(XM[i], t, logisticregression__sample_weight=w / w.mean())
+            if k * SHOWN in (0, 10, 20, 50, 100): add(way, k * SHOWN, m.decision_function(XT), int(y[mine[said]].sum()))
+            if k == ROUNDS: break
+            left = np.setdiff1d(np.arange(len(mine)), said)
+            if way == "picked at random": new = r.permutation(left)[:SHOWN]
+            else: v = m.decision_function(XM[left]); top = (-v).argsort(kind="stable")[: SHOWN // 2]; rest = np.setdiff1d(np.arange(len(left)), top); new = left[np.r_[top, rest[np.abs(v[rest]).argsort(kind="stable")[: SHOWN - SHOWN // 2]]]]
+            said = [*said, *[int(n) for n in new]]
+    return out
+
+
+def answers():
+    from multiprocessing import Pool
+    res = json.load(open(ROOT / "results/frogs.json", encoding="utf8")); jobs = [(f, e["place"], d) for f, e in res.items() for d in range(DRAWS)]
+    with Pool(int(sys.argv[2]) if len(sys.argv) > 2 else 4) as p: rows = sum(p.imap(answering, jobs, chunksize=1), [])
+    by, out = defaultdict(list), {f: {"in Perch's list": e["in Perch's list"]} for f, e in res.items()}; [by[r[:3]].append(r[3:]) for r in rows]
+    for (f, t, k), v in by.items():
+        m = np.nanmean(np.array(v, float), 0); w = res[f]["Perch, taught, 10 examples"]["pieces with and without it there"]; out[f][t + (f", {k} answers" if t.startswith("picked") else "")] = {"average precision": round(float(m[0]), 3), "pieces found": round(float(m[1]), 3), "AUC inside the minutes": round(float(m[2]), 3), "pieces with the frog among them": round(float(m[3]), 1), "passes": bool(m[1] >= .5 and (min(w) < 30 or m[2] >= .75))}
+    tags = [t for t in next(iter(out.values())) if t != "in Perch's list"]; total = {t: {"pieces found": round(float(np.mean([v[t]["pieces found"] for v in out.values()])), 3), "average precision": round(float(np.mean([v[t]["average precision"] for v in out.values()])), 3), "pass, of the 26 known": sum(v[t]["passes"] for f, v in out.items() if f not in UNKNOWN), "pass, of the 3 unknown": sum(out[f][t]["passes"] for f in UNKNOWN)} for t in tags}; r = np.random.default_rng(30)
+    for k in (10, 20, 50, 100): d = np.array([v[f"picked by the program, {k} answers"]["pieces found"] - v[f"picked at random, {k} answers"]["pieces found"] for v in out.values()]); b = [d[r.integers(0, len(d), len(d))].mean() for _ in range(4000)]; total[f"gain in pieces found over random, {k} answers"] = {"mean": round(float(d.mean()), 3), "95% over frogs": [round(float(np.percentile(b, p)), 3) for p in (2.5, 97.5)]}
+    (ROOT / "results/frogs_answers.json").write_text(json.dumps({"all 29 frogs": total, "frogs": out}, indent=1), encoding="utf8"); print(json.dumps(total, indent=1)); [print(f, json.dumps(out[f])) for f in UNKNOWN]
+
+
+if __name__ == "__main__": {"embed": embed, "score": score, "checks": checks, "answers": answers}[sys.argv[1]]()

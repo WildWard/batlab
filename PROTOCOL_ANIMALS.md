@@ -75,3 +75,23 @@
 **It works for a frog** if with ten examples, averaged over the draws, at least half of its pieces are found at that cut-off and the AUC inside the minutes is at least 0.75 (where there are at least 30 pieces of both kinds). **It works for unknown frogs** if it works for at least two of the three, and their average precision is above both rivals. **It works for frogs in general** if it works for at least 15 of the 29.
 
 **Known weaknesses, said now:** Brazil and not Asia, examples and test from the same microphone, few nights for *Physalaemus marmoratus*, and more than half of the marks are faint calls (8,870 of 16,068 are marked as low quality by the makers).
+
+# Test 30: a user who answers yes or no. Rules, written before the run
+
+31 December 2026, 03:13, after the result of Test 29 was known: ten examples are not enough for a rare frog that no big model knows. But nobody would stop at ten examples. A program can show the pieces it is unsure about, and the user says yes or no. How many answers does it take? The idea is not ours, it is called active learning, and others have used it with Perch ([Dumoulin and others 2025](https://arxiv.org/abs/2505.03071)).
+
+**Data** as in Test 29: the same 29 frogs, places, pieces, 20 draws, and the same nights for teaching and for the test. The user only sees the teaching nights. Every score is measured on the other nights.
+
+**The user** starts with one example, a random piece with the frog. Then the program shows ten pieces per round, for ten rounds, so 100 answers. The answers come from the experts' marks (yes if at least 0.3 seconds of the piece are covered; pieces that are touched less are never shown). So our user makes no mistakes, a real one does.
+
+**The program** learns anew after every round, with the recipe of Test 29 (Perch 2.0, logistic regression, C = 0.05). It learns from the example, all answers so far, and 50 random pieces of the teaching nights that count as "no" without being asked about. Some of these do hold the frog; a real program could not know that either. Answers and the example count three times as much as these 50, as in Listen. The ten pieces of the next round are the five with the highest score and the five closest to the line between yes and no, all not answered yet.
+
+**The rival:** the same program and the same number of answers, but the pieces are picked at random. **For comparison:** the ten examples and 50 sure counter-examples of Test 29, on the same test pieces.
+
+**Score** as in Test 29, after 10, 20, 50 and 100 answers: the share of the pieces with the frog that are found where eight of ten shown are right (read from the test), average precision, and the AUC inside the minutes. A frog passes with at least half of its pieces and an AUC inside the minutes of at least 0.75 (where there are at least 30 pieces of both kinds).
+
+**What counts**
+1. *It works for unknown frogs* if with 50 answers at least two of the three pass. With 100 answers the same is counted, as a second result.
+2. *Asking about the right pieces helps* if with 50 answers the program finds on average at least 10 points more of the pieces than with 50 random ones (mean over the 29 frogs), and the 95% interval over the frogs lies above zero.
+
+**Known weaknesses, said now:** the same recordings as in Test 29, so this is no independent proof of anything said there. Brazil and not Asia, the same microphones for teaching and test, three unknown frogs, and a user who is always right.
