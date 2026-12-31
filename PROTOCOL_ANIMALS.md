@@ -57,3 +57,21 @@
 **It counts as a cure** if with three answers of each kind the cut-off finds at least 70% of the calls and wrongly shows at most 10% of the other clips. **It counts as a help** if the AUC rises by at least 0.03 and the wrongly shown clips fall by at least half. Anything else is "no help seen".
 
 **Known weaknesses:** seven recordings from two recorders in four days, so the "other" recordings are close to the answered one. It shows what answers from the same place do, not what they do for a third forest.
+
+# Test 29: frogs that no big model knows. Rules, written before the run
+
+31 December 2026, 02:23. Perch 2.0 and BirdNET 3.0 together know only about one in five frogs of Southeast Asia. So for frogs one question matters: can a few examples teach a frog that is in neither list? We found no marked recordings with such frogs from the region. The nearest thing is AnuraSet from Brazil ([Cañas and others 2023](https://zenodo.org/records/8342596), CC BY 4.0): 1,612 recordings of one minute from four places, with the start and end of the calls marked by experts. Before these rules only the marks were counted (which frog, how many minutes, how many nights) and the names looked up in both lists. No recording was run through anything.
+
+**The frogs:** every frog that calls in at least 15 minutes on at least four nights at one place, there where it calls most. That makes 29. Three of them are in neither list, also not under an older name we know of: *Boana leptolineata* (47 minutes, 19 nights), *Elachistocleis matogrosso* (31, 8) and *Physalaemus marmoratus* (19, 4). The other 26 are in Perch's list and are the comparison. A fourth unknown one, *Rhinella scitula*, calls in one minute only.
+
+**Pieces:** every minute is cut into twelve pieces of 5 seconds. A piece has the frog if marks cover at least 0.3 seconds of it, because many calls are shorter than a second. Pieces that are touched less are left out.
+
+**The recipe** is that of Test 26: Perch 2.0 and logistic regression with C = 0.05. The nights of the place are split into two halves at random, those with the frog and those without it separately. From the first half come ten pieces with the frog, from ten different minutes where there are as many, and 50 pieces without it. The test is every piece of the other nights at that place. 20 draws. The same with 1, 3 and 5 examples, always with 50 pieces without the frog.
+
+**Rivals:** 1. Perch's own class for the frog. For the three unknown ones, the best of all its classes of the same genus, chosen with the test pieces, which is generous. 2. The plain spectrum of Test 26, taught with the same pieces.
+
+**Score:** average precision. And at the cut-off where eight of ten pieces shown are right (read from the test itself): the share of the pieces with the frog that are found. **A trap:** frogs call when season and weather are right, so a program could learn the evening and not the frog. Therefore a second score looks only inside the minutes in which the frog calls: the AUC of the pieces with it against the pieces without it, both ranked within their own minute.
+
+**It works for a frog** if with ten examples, averaged over the draws, at least half of its pieces are found at that cut-off and the AUC inside the minutes is at least 0.75 (where there are at least 30 pieces of both kinds). **It works for unknown frogs** if it works for at least two of the three, and their average precision is above both rivals. **It works for frogs in general** if it works for at least 15 of the 29.
+
+**Known weaknesses, said now:** Brazil and not Asia, examples and test from the same microphone, few nights for *Physalaemus marmoratus*, and more than half of the marks are faint calls (8,870 of 16,068 are marked as low quality by the makers).
