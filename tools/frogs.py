@@ -2,6 +2,7 @@
 
 python tools/frogs.py embed <folder with raw_data.zip, strong_labels.zip and species.csv of AnuraSet> <folder of Perch 2.0>      -> data/windows/frogs.npz
 python tools/frogs.py score [processes]      -> results/frogs.json
+python tools/frogs.py checks [processes]     looked at afterwards: the frog or the evening? Do the ready-made classes of its relatives help? -> results/frogs_checks.json
 """
 import csv, json, sys, time, warnings, zipfile
 from collections import defaultdict
@@ -39,6 +40,12 @@ def embed():
     np.savez_compressed(OUT, perch_E=np.concatenate(E), perch_label=np.concatenate(L), classes=np.array([names[i] for i in col]), bands_E=np.array(B, np.float32), covered=np.array(C), kinds=np.array(kinds), place=np.array([i[0] for i in info]), night=np.array([i[1] for i in info]), minute=np.array([i[2] for i in info]), second=np.array([i[3] for i in info])); print("saved", len(info), "pieces", len(wavs), "minutes")
 
 
+def load():
+    """The numbers; a night runs from noon to noon. (The first run took the date in the file name, which cuts every night in two at midnight.)"""
+    from datetime import datetime, timedelta
+    z = {k: v for k, v in np.load(OUT).items()}; real = {m: (datetime.strptime("_".join(m.split("_")[1:3]), "%Y%m%d_%H%M%S") - timedelta(hours=12)).strftime("%Y%m%d") for m in set(z["minute"].tolist())}; z["night"] = np.array([real[m] for m in z["minute"].tolist()]); return z
+
+
 def curve(v, y):
     o = (-v).argsort(kind="stable"); hit = y[o]; prec = hit.cumsum() / np.arange(1, len(o) + 1); ok = np.flatnonzero(prec >= .8); n = ok[-1] + 1 if len(ok) else 0
     return float((prec * hit).sum() / hit.sum()), float(hit[:n].sum() / hit.sum())
@@ -53,28 +60,36 @@ def inside(v, y, minute):
     return (good / pairs if pairs else np.nan), a, b
 
 
-def job(a):
-    warnings.filterwarnings("ignore")
+def split(z, frog, place, d):
+    """one draw: the pieces to teach with (with the frog first, one from every minute, then the others) and the pieces of the other nights to test on"""
+    j = list(z["kinds"]).index(frog); c = z["covered"][:, j]; at = z["place"] == place; r = np.random.default_rng([29, j, d])
+    here = np.unique(z["night"][at & (c > 0)]); empty = np.setdiff1d(np.unique(z["night"][at]), here); half = np.concatenate([r.permutation(n)[: len(n) // 2 + len(n) % 2] for n in (here, empty)]); first = np.isin(z["night"], half)
+    y, ok = c >= .3, (c >= .3) | (c <= 0); A, T = at & first & ok, np.flatnonzero(at & ~first & ok)
+    pos = r.permutation(np.flatnonzero(A & y)); _, one = np.unique(z["minute"][pos], return_index=True); pos = np.concatenate([pos[np.sort(one)], np.delete(pos, one)]); return y, A, T, pos, r.permutation(np.flatnonzero(A & ~y))[:OTHER], r
+
+
+def teach(X, pos, neg, T):
     from sklearn.linear_model import LogisticRegression
     from sklearn.pipeline import make_pipeline
     from sklearn.preprocessing import StandardScaler
-    z = job.z if hasattr(job, "z") else setattr(job, "z", {k: v for k, v in np.load(OUT).items()}) or job.z; frog, place, d = a; c = z["covered"][:, list(z["kinds"]).index(frog)]; at = z["place"] == place; r = np.random.default_rng([29, list(z["kinds"]).index(frog), d])
-    here = np.unique(z["night"][at & (c > 0)]); empty = np.setdiff1d(np.unique(z["night"][at]), here); half = np.concatenate([r.permutation(n)[: len(n) // 2 + len(n) % 2] for n in (here, empty)]); first = np.isin(z["night"], half)
-    y, ok = c >= .3, (c >= .3) | (c <= 0); A, T = at & first & ok, np.flatnonzero(at & ~first & ok); yt, out = y[T], []
+    i = np.r_[pos, neg]; return make_pipeline(StandardScaler(), LogisticRegression(C=.05, max_iter=3000, class_weight="balanced")).fit(X[i].astype(float), np.arange(len(i)) < len(pos)).decision_function(X[T].astype(float))
+
+
+def job(a):
+    warnings.filterwarnings("ignore"); z = job.z if hasattr(job, "z") else setattr(job, "z", load()) or job.z; frog, place, d = a; y, A, T, pos, neg, _ = split(z, frog, place, d); yt, out = y[T], []
     if not yt.any(): return out
-    pos = r.permutation(np.flatnonzero(A & y)); _, one = np.unique(z["minute"][pos], return_index=True); pos = np.concatenate([pos[np.sort(one)], np.delete(pos, one)]); neg = r.permutation(np.flatnonzero(A & ~y))[:OTHER]      # first one piece from every minute, then the others
     def add(tag, k, v): ap, found = curve(v, yt); w, a_, b_ = inside(v, yt, z["minute"][T]); out.append((frog, tag, k, ap, found, w, a_, b_, yt.mean()))
     names = list(z["classes"]); own = [names.index(frog)] if frog in names else [i for i, n in enumerate(names) if n.split()[0] == frog.split()[0]]
     b = max(own, key=lambda i: curve(z["perch_label"][T, i], yt)[0]); add("Perch, its own class" if frog in names else "Perch, the best class of a relative", 0, z["perch_label"][T, b])
     for tag, X in (("Perch, taught", z["perch_E"]), ("plain spectrum, taught", z["bands_E"])):
         for k in (1, 3, 5, 10):
-            if len(pos) >= k: i = np.r_[pos[:k], neg]; add(tag, k, make_pipeline(StandardScaler(), LogisticRegression(C=.05, max_iter=3000, class_weight="balanced")).fit(X[i].astype(float), y[i]).decision_function(X[T].astype(float)))
+            if len(pos) >= k: add(tag, k, teach(X, pos[:k], neg, T))
     return out
 
 
 def score():
     from multiprocessing import Pool
-    z = np.load(OUT); C, place, night, minute, kinds = z["covered"], z["place"], z["night"], z["minute"], [str(k) for k in z["kinds"]]; frogs = []
+    z = load(); C, place, night, minute, kinds = z["covered"], z["place"], z["night"], z["minute"], [str(k) for k in z["kinds"]]; frogs = []
     for j, k in enumerate(kinds):
         s = max(np.unique(place), key=lambda p: len(np.unique(minute[(place == p) & (C[:, j] > 0)]))); w = (place == s) & (C[:, j] > 0)
         if len(np.unique(minute[w])) >= 15 and len(np.unique(night[w])) >= 4: frogs.append((k, str(s), len(np.unique(minute[w])), len(np.unique(night[w])), int((C[w, j] >= .3).sum())))
@@ -91,4 +106,30 @@ def score():
     print(sum(e["works"] for e in out.values()), "of", len(out))
 
 
-if __name__ == "__main__": {"embed": embed, "score": score}[sys.argv[1]]()
+def check(a):
+    """The same draws and test pieces, other teachers: pieces WITHOUT the frog from the minutes in which it calls (the evening); pieces with the frog that shares most minutes with it, but without the frog itself (its neighbour).
+    And the ready-made class of a relative (same genus, never the frog's own name) that fits the ten examples best, alone and together with them (mean of the two ranks)."""
+    warnings.filterwarnings("ignore"); z = check.z if hasattr(check, "z") else setattr(check, "z", load()) or check.z; frog, place, d = a; y, A, T, pos, neg, r = split(z, frog, place, d); yt, X, L, C, minute, kinds, out = y[T], z["perch_E"], z["perch_label"], z["covered"], z["minute"], list(z["kinds"]), []
+    if not yt.any(): return out
+    def add(tag, v, note=""): ap, found = curve(v, yt); out.append((frog, tag, note, ap, found, inside(v, yt, minute[T])[0]))
+    pos = pos[:10]; v = teach(X, pos, neg, T); add("the frog", v); j = kinds.index(frog); c = C[:, j]; at = z["place"] == place
+    e = r.permutation(np.flatnonzero(A & ~y & np.isin(minute, np.unique(minute[A & y]))))[:10]; mine = set(minute[at & (c > 0)]); near = max((k for k in range(len(kinds)) if k != j), key=lambda k: len(set(minute[at & (C[:, k] > 0)]) & mine)); b = r.permutation(np.flatnonzero(A & ~y & (C[:, near] >= .3)))[:10]
+    for tag, p, note in (("the evening without the frog", e, ""), ("its neighbour", b, kinds[near])):
+        if len(p) == 10: add(tag, teach(X, p, np.setdiff1d(neg, p), T), str(note))
+    names = [str(n) for n in z["classes"]]; i = np.r_[pos, neg]; t = np.arange(len(i)) < len(pos); q = lambda x: x.argsort().argsort() / len(x); auc = lambda x: (x[t][:, None] > x[~t][None]).mean() + (x[t][:, None] == x[~t][None]).mean() / 2
+    k = max((k for k, n in enumerate(names) if n.split()[0] == frog.split()[0] and n != frog), key=lambda k: auc(L[i, k])); add("a relative's class", L[T, k], names[k]); add("the frog and the relative", q(v) + q(L[T, k])); return out
+
+
+def checks():
+    from multiprocessing import Pool
+    res = json.load(open(ROOT / "results/frogs.json", encoding="utf8")); jobs = [(f, e["place"], d) for f, e in res.items() for d in range(DRAWS)]
+    with Pool(int(sys.argv[2]) if len(sys.argv) > 2 else 4) as p: rows = sum(p.imap(check, jobs, chunksize=2), [])
+    by, note = defaultdict(list), defaultdict(lambda: defaultdict(int)); [(by[r[0], r[1]].append(r[3:]), note[r[0], r[1]].__setitem__(r[2], note[r[0], r[1]][r[2]] + 1)) for r in rows]; out = defaultdict(dict)
+    for (f, t), v in by.items(): m = np.nanmean(np.array(v, float), 0); out[f][t] = {"average precision": round(float(m[0]), 3), "pieces found": round(float(m[1]), 3), "AUC inside the minutes": round(float(m[2]), 3), **({"which": dict(note[f, t])} if list(note[f, t]) != [""] else {})}
+    tags = list(dict.fromkeys(t for v in out.values() for t in v)); mean = {t: {q: round(float(np.mean([v[t][q] for v in out.values() if t in v])), 3) for q in ("average precision", "pieces found", "AUC inside the minutes")} | {"frogs": sum(t in v for v in out.values()), "works by the rule for": sum(v[t]["pieces found"] >= .5 and (min(res[f]["Perch, taught, 10 examples"]["pieces with and without it there"]) < 30 or v[t]["AUC inside the minutes"] >= .75) for f, v in out.items() if t in v)} for t in tags}
+    d = np.array([v["the frog and the relative"]["pieces found"] - v["the frog"]["pieces found"] for v in out.values()]); r = np.random.default_rng(29); b = [d[r.integers(0, len(d), len(d))].mean() for _ in range(4000)]; mean["pieces found, with the relative minus without"] = {"mean": round(float(d.mean()), 3), "95% over frogs": [round(float(np.percentile(b, p)), 3) for p in (2.5, 97.5)], "better": int((d > .005).sum()), "worse": int((d < -.005).sum())}
+    (ROOT / "results/frogs_checks.json").write_text(json.dumps({"means over the frogs": mean, "frogs": out}, indent=1, ensure_ascii=False), encoding="utf8"); print(json.dumps(mean, indent=1))
+    for f in UNKNOWN: print(f, json.dumps(out[f]))
+
+
+if __name__ == "__main__": {"embed": embed, "score": score, "checks": checks}[sys.argv[1]]()

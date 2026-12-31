@@ -58,3 +58,5 @@ results/*
 !results/next_forest.json
 !results/next_forest_answers.json
 !results/next_forest_wrong.json
+!results/frogs.json
+!results/frogs_checks.json

@@ -1,0 +1,2844 @@
+{
+ "Boana albomarginata": {
+  "place": "INCT4",
+  "minutes": 66,
+  "nights": 25,
+  "pieces with it": 495,
+  "in Perch's list": true,
+  "Perch, its own class": {
+   "average precision": 0.953,
+   "pieces found": 0.952,
+   "AUC inside the minutes": 0.968,
+   "pieces with and without it there": [
+    90,
+    120
+   ],
+   "chance": 0.099
+  },
+  "Perch, taught, 1 examples": {
+   "average precision": 0.881,
+   "pieces found": 0.813,
+   "AUC inside the minutes": 0.948,
+   "pieces with and without it there": [
+    90,
+    120
+   ],
+   "chance": 0.099
+  },
+  "Perch, taught, 3 examples": {
+   "average precision": 0.937,
+   "pieces found": 0.957,
+   "AUC inside the minutes": 0.958,
+   "pieces with and without it there": [
+    90,
+    120
+   ],
+   "chance": 0.099
+  },
+  "Perch, taught, 5 examples": {
+   "average precision": 0.949,
+   "pieces found": 0.956,
+   "AUC inside the minutes": 0.96,
+   "pieces with and without it there": [
+    90,
+    120
+   ],
+   "chance": 0.099
+  },
+  "Perch, taught, 10 examples": {
+   "average precision": 0.943,
+   "pieces found": 0.961,
+   "AUC inside the minutes": 0.956,
+   "pieces with and without it there": [
+    90,
+    120
+   ],
+   "chance": 0.099
+  },
+  "plain spectrum, taught, 1 examples": {
+   "average precision": 0.498,
+   "pieces found": 0.311,
+   "AUC inside the minutes": 0.826,
+   "pieces with and without it there": [
+    90,
+    120
+   ],
+   "chance": 0.099
+  },
+  "plain spectrum, taught, 3 examples": {
+   "average precision": 0.628,
+   "pieces found": 0.352,
+   "AUC inside the minutes": 0.891,
+   "pieces with and without it there": [
+    90,
+    120
+   ],
+   "chance": 0.099
+  },
+  "plain spectrum, taught, 5 examples": {
+   "average precision": 0.703,
+   "pieces found": 0.516,
+   "AUC inside the minutes": 0.901,
+   "pieces with and without it there": [
+    90,
+    120
+   ],
+   "chance": 0.099
+  },
+  "plain spectrum, taught, 10 examples": {
+   "average precision": 0.743,
+   "pieces found": 0.578,
+   "AUC inside the minutes": 0.901,
+   "pieces with and without it there": [
+    90,
+    120
+   ],
+   "chance": 0.099
+  },
+  "works": true
+ },
+ "Boana albopunctata": {
+  "place": "INCT41",
+  "minutes": 197,
+  "nights": 43,
+  "pieces with it": 1316,
+  "in Perch's list": true,
+  "Perch, its own class": {
+   "average precision": 0.972,
+   "pieces found": 0.954,
+   "AUC inside the minutes": 0.948,
+   "pieces with and without it there": [
+    354,
+    478
+   ],
+   "chance": 0.313
+  },
+  "Perch, taught, 1 examples": {
+   "average precision": 0.845,
+   "pieces found": 0.698,
+   "AUC inside the minutes": 0.908,
+   "pieces with and without it there": [
+    354,
+    478
+   ],
+   "chance": 0.313
+  },
+  "Perch, taught, 3 examples": {
+   "average precision": 0.94,
+   "pieces found": 0.889,
+   "AUC inside the minutes": 0.953,
+   "pieces with and without it there": [
+    354,
+    478
+   ],
+   "chance": 0.313
+  },
+  "Perch, taught, 5 examples": {
+   "average precision": 0.952,
+   "pieces found": 0.91,
+   "AUC inside the minutes": 0.959,
+   "pieces with and without it there": [
+    354,
+    478
+   ],
+   "chance": 0.313
+  },
+  "Perch, taught, 10 examples": {
+   "average precision": 0.959,
+   "pieces found": 0.927,
+   "AUC inside the minutes": 0.96,
+   "pieces with and without it there": [
+    354,
+    478
+   ],
+   "chance": 0.313
+  },
+  "plain spectrum, taught, 1 examples": {
+   "average precision": 0.602,
+   "pieces found": 0.305,
+   "AUC inside the minutes": 0.716,
+   "pieces with and without it there": [
+    354,
+    478
+   ],
+   "chance": 0.313
+  },
+  "plain spectrum, taught, 3 examples": {
+   "average precision": 0.728,
+   "pieces found": 0.47,
+   "AUC inside the minutes": 0.791,
+   "pieces with and without it there": [
+    354,
+    478
+   ],
+   "chance": 0.313
+  },
+  "plain spectrum, taught, 5 examples": {
+   "average precision": 0.736,
+   "pieces found": 0.477,
+   "AUC inside the minutes": 0.793,
+   "pieces with and without it there": [
+    354,
+    478
+   ],
+   "chance": 0.313
+  },
+  "plain spectrum, taught, 10 examples": {
+   "average precision": 0.798,
+   "pieces found": 0.597,
+   "AUC inside the minutes": 0.814,
+   "pieces with and without it there": [
+    354,
+    478
+   ],
+   "chance": 0.313
+  },
+  "works": true
+ },
+ "Boana bischoffi": {
+  "place": "INCT20955",
+  "minutes": 361,
+  "nights": 96,
+  "pieces with it": 3452,
+  "in Perch's list": true,
+  "Perch, its own class": {
+   "average precision": 0.93,
+   "pieces found": 0.988,
+   "AUC inside the minutes": 0.813,
+   "pieces with and without it there": [
+    368,
+    325
+   ],
+   "chance": 0.632
+  },
+  "Perch, taught, 1 examples": {
+   "average precision": 0.907,
+   "pieces found": 0.874,
+   "AUC inside the minutes": 0.698,
+   "pieces with and without it there": [
+    368,
+    325
+   ],
+   "chance": 0.632
+  },
+  "Perch, taught, 3 examples": {
+   "average precision": 0.928,
+   "pieces found": 0.939,
+   "AUC inside the minutes": 0.753,
+   "pieces with and without it there": [
+    368,
+    325
+   ],
+   "chance": 0.632
+  },
+  "Perch, taught, 5 examples": {
+   "average precision": 0.935,
+   "pieces found": 0.955,
+   "AUC inside the minutes": 0.765,
+   "pieces with and without it there": [
+    368,
+    325
+   ],
+   "chance": 0.632
+  },
+  "Perch, taught, 10 examples": {
+   "average precision": 0.939,
+   "pieces found": 0.963,
+   "AUC inside the minutes": 0.779,
+   "pieces with and without it there": [
+    368,
+    325
+   ],
+   "chance": 0.632
+  },
+  "plain spectrum, taught, 1 examples": {
+   "average precision": 0.865,
+   "pieces found": 0.76,
+   "AUC inside the minutes": 0.718,
+   "pieces with and without it there": [
+    368,
+    325
+   ],
+   "chance": 0.632
+  },
+  "plain spectrum, taught, 3 examples": {
+   "average precision": 0.9,
+   "pieces found": 0.849,
+   "AUC inside the minutes": 0.754,
+   "pieces with and without it there": [
+    368,
+    325
+   ],
+   "chance": 0.632
+  },
+  "plain spectrum, taught, 5 examples": {
+   "average precision": 0.918,
+   "pieces found": 0.915,
+   "AUC inside the minutes": 0.775,
+   "pieces with and without it there": [
+    368,
+    325
+   ],
+   "chance": 0.632
+  },
+  "plain spectrum, taught, 10 examples": {
+   "average precision": 0.925,
+   "pieces found": 0.937,
+   "AUC inside the minutes": 0.785,
+   "pieces with and without it there": [
+    368,
+    325
+   ],
+   "chance": 0.632
+  },
+  "works": true
+ },
+ "Boana faber": {
+  "place": "INCT20955",
+  "minutes": 106,
+  "nights": 40,
+  "pieces with it": 1177,
+  "in Perch's list": true,
+  "Perch, its own class": {
+   "average precision": 0.978,
+   "pieces found": 0.981,
+   "AUC inside the minutes": 0.782,
+   "pieces with and without it there": [
+    44,
+    33
+   ],
+   "chance": 0.192
+  },
+  "Perch, taught, 1 examples": {
+   "average precision": 0.833,
+   "pieces found": 0.7,
+   "AUC inside the minutes": 0.72,
+   "pieces with and without it there": [
+    44,
+    33
+   ],
+   "chance": 0.192
+  },
+  "Perch, taught, 3 examples": {
+   "average precision": 0.929,
+   "pieces found": 0.9,
+   "AUC inside the minutes": 0.743,
+   "pieces with and without it there": [
+    44,
+    33
+   ],
+   "chance": 0.192
+  },
+  "Perch, taught, 5 examples": {
+   "average precision": 0.943,
+   "pieces found": 0.934,
+   "AUC inside the minutes": 0.746,
+   "pieces with and without it there": [
+    44,
+    33
+   ],
+   "chance": 0.192
+  },
+  "Perch, taught, 10 examples": {
+   "average precision": 0.951,
+   "pieces found": 0.948,
+   "AUC inside the minutes": 0.748,
+   "pieces with and without it there": [
+    44,
+    33
+   ],
+   "chance": 0.192
+  },
+  "plain spectrum, taught, 1 examples": {
+   "average precision": 0.795,
+   "pieces found": 0.642,
+   "AUC inside the minutes": 0.736,
+   "pieces with and without it there": [
+    44,
+    33
+   ],
+   "chance": 0.192
+  },
+  "plain spectrum, taught, 3 examples": {
+   "average precision": 0.867,
+   "pieces found": 0.75,
+   "AUC inside the minutes": 0.743,
+   "pieces with and without it there": [
+    44,
+    33
+   ],
+   "chance": 0.192
+  },
+  "plain spectrum, taught, 5 examples": {
+   "average precision": 0.875,
+   "pieces found": 0.77,
+   "AUC inside the minutes": 0.761,
+   "pieces with and without it there": [
+    44,
+    33
+   ],
+   "chance": 0.192
+  },
+  "plain spectrum, taught, 10 examples": {
+   "average precision": 0.88,
+   "pieces found": 0.777,
+   "AUC inside the minutes": 0.771,
+   "pieces with and without it there": [
+    44,
+    33
+   ],
+   "chance": 0.192
+  },
+  "works": false
+ },
+ "Boana leptolineata": {
+  "place": "INCT20955",
+  "minutes": 47,
+  "nights": 21,
+  "pieces with it": 295,
+  "in Perch's list": false,
+  "Perch, the best class of a relative": {
+   "average precision": 0.175,
+   "pieces found": 0.005,
+   "AUC inside the minutes": 0.493,
+   "pieces with and without it there": [
+    100,
+    119
+   ],
+   "chance": 0.049
+  },
+  "Perch, taught, 1 examples": {
+   "average precision": 0.119,
+   "pieces found": 0.019,
+   "AUC inside the minutes": 0.618,
+   "pieces with and without it there": [
+    100,
+    119
+   ],
+   "chance": 0.049
+  },
+  "Perch, taught, 3 examples": {
+   "average precision": 0.19,
+   "pieces found": 0.039,
+   "AUC inside the minutes": 0.683,
+   "pieces with and without it there": [
+    100,
+    119
+   ],
+   "chance": 0.049
+  },
+  "Perch, taught, 5 examples": {
+   "average precision": 0.257,
+   "pieces found": 0.051,
+   "AUC inside the minutes": 0.715,
+   "pieces with and without it there": [
+    100,
+    119
+   ],
+   "chance": 0.049
+  },
+  "Perch, taught, 10 examples": {
+   "average precision": 0.293,
+   "pieces found": 0.062,
+   "AUC inside the minutes": 0.758,
+   "pieces with and without it there": [
+    100,
+    119
+   ],
+   "chance": 0.049
+  },
+  "plain spectrum, taught, 1 examples": {
+   "average precision": 0.091,
+   "pieces found": 0.0,
+   "AUC inside the minutes": 0.536,
+   "pieces with and without it there": [
+    100,
+    119
+   ],
+   "chance": 0.049
+  },
+  "plain spectrum, taught, 3 examples": {
+   "average precision": 0.125,
+   "pieces found": 0.002,
+   "AUC inside the minutes": 0.553,
+   "pieces with and without it there": [
+    100,
+    119
+   ],
+   "chance": 0.049
+  },
+  "plain spectrum, taught, 5 examples": {
+   "average precision": 0.145,
+   "pieces found": 0.009,
+   "AUC inside the minutes": 0.585,
+   "pieces with and without it there": [
+    100,
+    119
+   ],
+   "chance": 0.049
+  },
+  "plain spectrum, taught, 10 examples": {
+   "average precision": 0.184,
+   "pieces found": 0.016,
+   "AUC inside the minutes": 0.601,
+   "pieces with and without it there": [
+    100,
+    119
+   ],
+   "chance": 0.049
+  },
+  "works": false
+ },
+ "Boana lundii": {
+  "place": "INCT41",
+  "minutes": 72,
+  "nights": 24,
+  "pieces with it": 683,
+  "in Perch's list": true,
+  "Perch, its own class": {
+   "average precision": 0.931,
+   "pieces found": 0.898,
+   "AUC inside the minutes": 0.884,
+   "pieces with and without it there": [
+    105,
+    85
+   ],
+   "chance": 0.155
+  },
+  "Perch, taught, 1 examples": {
+   "average precision": 0.61,
+   "pieces found": 0.311,
+   "AUC inside the minutes": 0.708,
+   "pieces with and without it there": [
+    105,
+    85
+   ],
+   "chance": 0.155
+  },
+  "Perch, taught, 3 examples": {
+   "average precision": 0.774,
+   "pieces found": 0.539,
+   "AUC inside the minutes": 0.768,
+   "pieces with and without it there": [
+    105,
+    85
+   ],
+   "chance": 0.155
+  },
+  "Perch, taught, 5 examples": {
+   "average precision": 0.833,
+   "pieces found": 0.634,
+   "AUC inside the minutes": 0.809,
+   "pieces with and without it there": [
+    105,
+    85
+   ],
+   "chance": 0.155
+  },
+  "Perch, taught, 10 examples": {
+   "average precision": 0.863,
+   "pieces found": 0.692,
+   "AUC inside the minutes": 0.825,
+   "pieces with and without it there": [
+    105,
+    85
+   ],
+   "chance": 0.155
+  },
+  "plain spectrum, taught, 1 examples": {
+   "average precision": 0.32,
+   "pieces found": 0.028,
+   "AUC inside the minutes": 0.548,
+   "pieces with and without it there": [
+    105,
+    85
+   ],
+   "chance": 0.155
+  },
+  "plain spectrum, taught, 3 examples": {
+   "average precision": 0.501,
+   "pieces found": 0.105,
+   "AUC inside the minutes": 0.594,
+   "pieces with and without it there": [
+    105,
+    85
+   ],
+   "chance": 0.155
+  },
+  "plain spectrum, taught, 5 examples": {
+   "average precision": 0.538,
+   "pieces found": 0.123,
+   "AUC inside the minutes": 0.611,
+   "pieces with and without it there": [
+    105,
+    85
+   ],
+   "chance": 0.155
+  },
+  "plain spectrum, taught, 10 examples": {
+   "average precision": 0.55,
+   "pieces found": 0.147,
+   "AUC inside the minutes": 0.598,
+   "pieces with and without it there": [
+    105,
+    85
+   ],
+   "chance": 0.155
+  },
+  "works": true
+ },
+ "Boana prasina": {
+  "place": "INCT20955",
+  "minutes": 37,
+  "nights": 20,
+  "pieces with it": 160,
+  "in Perch's list": true,
+  "Perch, its own class": {
+   "average precision": 0.338,
+   "pieces found": 0.092,
+   "AUC inside the minutes": 0.85,
+   "pieces with and without it there": [
+    82,
+    137
+   ],
+   "chance": 0.03
+  },
+  "Perch, taught, 1 examples": {
+   "average precision": 0.143,
+   "pieces found": 0.049,
+   "AUC inside the minutes": 0.741,
+   "pieces with and without it there": [
+    82,
+    137
+   ],
+   "chance": 0.03
+  },
+  "Perch, taught, 3 examples": {
+   "average precision": 0.275,
+   "pieces found": 0.128,
+   "AUC inside the minutes": 0.856,
+   "pieces with and without it there": [
+    82,
+    137
+   ],
+   "chance": 0.03
+  },
+  "Perch, taught, 5 examples": {
+   "average precision": 0.369,
+   "pieces found": 0.176,
+   "AUC inside the minutes": 0.898,
+   "pieces with and without it there": [
+    82,
+    137
+   ],
+   "chance": 0.03
+  },
+  "Perch, taught, 10 examples": {
+   "average precision": 0.489,
+   "pieces found": 0.309,
+   "AUC inside the minutes": 0.919,
+   "pieces with and without it there": [
+    82,
+    137
+   ],
+   "chance": 0.03
+  },
+  "plain spectrum, taught, 1 examples": {
+   "average precision": 0.083,
+   "pieces found": 0.006,
+   "AUC inside the minutes": 0.669,
+   "pieces with and without it there": [
+    82,
+    137
+   ],
+   "chance": 0.03
+  },
+  "plain spectrum, taught, 3 examples": {
+   "average precision": 0.088,
+   "pieces found": 0.005,
+   "AUC inside the minutes": 0.745,
+   "pieces with and without it there": [
+    82,
+    137
+   ],
+   "chance": 0.03
+  },
+  "plain spectrum, taught, 5 examples": {
+   "average precision": 0.105,
+   "pieces found": 0.009,
+   "AUC inside the minutes": 0.778,
+   "pieces with and without it there": [
+    82,
+    137
+   ],
+   "chance": 0.03
+  },
+  "plain spectrum, taught, 10 examples": {
+   "average precision": 0.114,
+   "pieces found": 0.001,
+   "AUC inside the minutes": 0.798,
+   "pieces with and without it there": [
+    82,
+    137
+   ],
+   "chance": 0.03
+  },
+  "works": false
+ },
+ "Boana raniceps": {
+  "place": "INCT17",
+  "minutes": 53,
+  "nights": 18,
+  "pieces with it": 411,
+  "in Perch's list": true,
+  "Perch, its own class": {
+   "average precision": 0.74,
+   "pieces found": 0.573,
+   "AUC inside the minutes": 0.77,
+   "pieces with and without it there": [
+    57,
+    98
+   ],
+   "chance": 0.1
+  },
+  "Perch, taught, 1 examples": {
+   "average precision": 0.511,
+   "pieces found": 0.233,
+   "AUC inside the minutes": 0.736,
+   "pieces with and without it there": [
+    57,
+    98
+   ],
+   "chance": 0.1
+  },
+  "Perch, taught, 3 examples": {
+   "average precision": 0.676,
+   "pieces found": 0.437,
+   "AUC inside the minutes": 0.773,
+   "pieces with and without it there": [
+    57,
+    98
+   ],
+   "chance": 0.1
+  },
+  "Perch, taught, 5 examples": {
+   "average precision": 0.741,
+   "pieces found": 0.569,
+   "AUC inside the minutes": 0.791,
+   "pieces with and without it there": [
+    57,
+    98
+   ],
+   "chance": 0.1
+  },
+  "Perch, taught, 10 examples": {
+   "average precision": 0.766,
+   "pieces found": 0.564,
+   "AUC inside the minutes": 0.793,
+   "pieces with and without it there": [
+    57,
+    98
+   ],
+   "chance": 0.1
+  },
+  "plain spectrum, taught, 1 examples": {
+   "average precision": 0.321,
+   "pieces found": 0.069,
+   "AUC inside the minutes": 0.672,
+   "pieces with and without it there": [
+    57,
+    98
+   ],
+   "chance": 0.1
+  },
+  "plain spectrum, taught, 3 examples": {
+   "average precision": 0.374,
+   "pieces found": 0.069,
+   "AUC inside the minutes": 0.7,
+   "pieces with and without it there": [
+    57,
+    98
+   ],
+   "chance": 0.1
+  },
+  "plain spectrum, taught, 5 examples": {
+   "average precision": 0.389,
+   "pieces found": 0.095,
+   "AUC inside the minutes": 0.712,
+   "pieces with and without it there": [
+    57,
+    98
+   ],
+   "chance": 0.1
+  },
+  "plain spectrum, taught, 10 examples": {
+   "average precision": 0.44,
+   "pieces found": 0.113,
+   "AUC inside the minutes": 0.744,
+   "pieces with and without it there": [
+    57,
+    98
+   ],
+   "chance": 0.1
+  },
+  "works": true
+ },
+ "Dendropsophus cruzi": {
+  "place": "INCT41",
+  "minutes": 33,
+  "nights": 14,
+  "pieces with it": 186,
+  "in Perch's list": true,
+  "Perch, its own class": {
+   "average precision": 0.136,
+   "pieces found": 0.059,
+   "AUC inside the minutes": 0.573,
+   "pieces with and without it there": [
+    79,
+    98
+   ],
+   "chance": 0.041
+  },
+  "Perch, taught, 1 examples": {
+   "average precision": 0.098,
+   "pieces found": 0.003,
+   "AUC inside the minutes": 0.626,
+   "pieces with and without it there": [
+    79,
+    98
+   ],
+   "chance": 0.041
+  },
+  "Perch, taught, 3 examples": {
+   "average precision": 0.123,
+   "pieces found": 0.013,
+   "AUC inside the minutes": 0.67,
+   "pieces with and without it there": [
+    79,
+    98
+   ],
+   "chance": 0.041
+  },
+  "Perch, taught, 5 examples": {
+   "average precision": 0.157,
+   "pieces found": 0.009,
+   "AUC inside the minutes": 0.723,
+   "pieces with and without it there": [
+    79,
+    98
+   ],
+   "chance": 0.041
+  },
+  "Perch, taught, 10 examples": {
+   "average precision": 0.204,
+   "pieces found": 0.039,
+   "AUC inside the minutes": 0.757,
+   "pieces with and without it there": [
+    79,
+    98
+   ],
+   "chance": 0.041
+  },
+  "plain spectrum, taught, 1 examples": {
+   "average precision": 0.053,
+   "pieces found": 0.001,
+   "AUC inside the minutes": 0.462,
+   "pieces with and without it there": [
+    79,
+    98
+   ],
+   "chance": 0.041
+  },
+  "plain spectrum, taught, 3 examples": {
+   "average precision": 0.059,
+   "pieces found": 0.0,
+   "AUC inside the minutes": 0.48,
+   "pieces with and without it there": [
+    79,
+    98
+   ],
+   "chance": 0.041
+  },
+  "plain spectrum, taught, 5 examples": {
+   "average precision": 0.069,
+   "pieces found": 0.0,
+   "AUC inside the minutes": 0.481,
+   "pieces with and without it there": [
+    79,
+    98
+   ],
+   "chance": 0.041
+  },
+  "plain spectrum, taught, 10 examples": {
+   "average precision": 0.072,
+   "pieces found": 0.0,
+   "AUC inside the minutes": 0.487,
+   "pieces with and without it there": [
+    79,
+    98
+   ],
+   "chance": 0.041
+  },
+  "works": false
+ },
+ "Dendropsophus minutus": {
+  "place": "INCT17",
+  "minutes": 228,
+  "nights": 59,
+  "pieces with it": 1888,
+  "in Perch's list": true,
+  "Perch, its own class": {
+   "average precision": 0.988,
+   "pieces found": 0.985,
+   "AUC inside the minutes": 0.971,
+   "pieces with and without it there": [
+    324,
+    370
+   ],
+   "chance": 0.45
+  },
+  "Perch, taught, 1 examples": {
+   "average precision": 0.901,
+   "pieces found": 0.808,
+   "AUC inside the minutes": 0.922,
+   "pieces with and without it there": [
+    324,
+    370
+   ],
+   "chance": 0.45
+  },
+  "Perch, taught, 3 examples": {
+   "average precision": 0.966,
+   "pieces found": 0.957,
+   "AUC inside the minutes": 0.955,
+   "pieces with and without it there": [
+    324,
+    370
+   ],
+   "chance": 0.45
+  },
+  "Perch, taught, 5 examples": {
+   "average precision": 0.972,
+   "pieces found": 0.966,
+   "AUC inside the minutes": 0.958,
+   "pieces with and without it there": [
+    324,
+    370
+   ],
+   "chance": 0.45
+  },
+  "Perch, taught, 10 examples": {
+   "average precision": 0.979,
+   "pieces found": 0.976,
+   "AUC inside the minutes": 0.962,
+   "pieces with and without it there": [
+    324,
+    370
+   ],
+   "chance": 0.45
+  },
+  "plain spectrum, taught, 1 examples": {
+   "average precision": 0.737,
+   "pieces found": 0.447,
+   "AUC inside the minutes": 0.833,
+   "pieces with and without it there": [
+    324,
+    370
+   ],
+   "chance": 0.45
+  },
+  "plain spectrum, taught, 3 examples": {
+   "average precision": 0.848,
+   "pieces found": 0.731,
+   "AUC inside the minutes": 0.91,
+   "pieces with and without it there": [
+    324,
+    370
+   ],
+   "chance": 0.45
+  },
+  "plain spectrum, taught, 5 examples": {
+   "average precision": 0.855,
+   "pieces found": 0.79,
+   "AUC inside the minutes": 0.918,
+   "pieces with and without it there": [
+    324,
+    370
+   ],
+   "chance": 0.45
+  },
+  "plain spectrum, taught, 10 examples": {
+   "average precision": 0.875,
+   "pieces found": 0.86,
+   "AUC inside the minutes": 0.921,
+   "pieces with and without it there": [
+    324,
+    370
+   ],
+   "chance": 0.45
+  },
+  "works": true
+ },
+ "Dendropsophus nahdereri": {
+  "place": "INCT20955",
+  "minutes": 27,
+  "nights": 8,
+  "pieces with it": 163,
+  "in Perch's list": true,
+  "Perch, its own class": {
+   "average precision": 0.699,
+   "pieces found": 0.566,
+   "AUC inside the minutes": 0.844,
+   "pieces with and without it there": [
+    54,
+    72
+   ],
+   "chance": 0.028
+  },
+  "Perch, taught, 1 examples": {
+   "average precision": 0.216,
+   "pieces found": 0.076,
+   "AUC inside the minutes": 0.672,
+   "pieces with and without it there": [
+    54,
+    72
+   ],
+   "chance": 0.028
+  },
+  "Perch, taught, 3 examples": {
+   "average precision": 0.366,
+   "pieces found": 0.16,
+   "AUC inside the minutes": 0.807,
+   "pieces with and without it there": [
+    54,
+    72
+   ],
+   "chance": 0.028
+  },
+  "Perch, taught, 5 examples": {
+   "average precision": 0.421,
+   "pieces found": 0.219,
+   "AUC inside the minutes": 0.82,
+   "pieces with and without it there": [
+    54,
+    72
+   ],
+   "chance": 0.028
+  },
+  "Perch, taught, 10 examples": {
+   "average precision": 0.434,
+   "pieces found": 0.185,
+   "AUC inside the minutes": 0.825,
+   "pieces with and without it there": [
+    54,
+    72
+   ],
+   "chance": 0.028
+  },
+  "plain spectrum, taught, 1 examples": {
+   "average precision": 0.258,
+   "pieces found": 0.018,
+   "AUC inside the minutes": 0.783,
+   "pieces with and without it there": [
+    54,
+    72
+   ],
+   "chance": 0.028
+  },
+  "plain spectrum, taught, 3 examples": {
+   "average precision": 0.305,
+   "pieces found": 0.085,
+   "AUC inside the minutes": 0.838,
+   "pieces with and without it there": [
+    54,
+    72
+   ],
+   "chance": 0.028
+  },
+  "plain spectrum, taught, 5 examples": {
+   "average precision": 0.356,
+   "pieces found": 0.083,
+   "AUC inside the minutes": 0.83,
+   "pieces with and without it there": [
+    54,
+    72
+   ],
+   "chance": 0.028
+  },
+  "plain spectrum, taught, 10 examples": {
+   "average precision": 0.391,
+   "pieces found": 0.145,
+   "AUC inside the minutes": 0.839,
+   "pieces with and without it there": [
+    54,
+    72
+   ],
+   "chance": 0.028
+  },
+  "works": false
+ },
+ "Dendropsophus nanus": {
+  "place": "INCT17",
+  "minutes": 147,
+  "nights": 41,
+  "pieces with it": 1221,
+  "in Perch's list": true,
+  "Perch, its own class": {
+   "average precision": 0.933,
+   "pieces found": 0.922,
+   "AUC inside the minutes": 0.92,
+   "pieces with and without it there": [
+    227,
+    228
+   ],
+   "chance": 0.288
+  },
+  "Perch, taught, 1 examples": {
+   "average precision": 0.607,
+   "pieces found": 0.264,
+   "AUC inside the minutes": 0.767,
+   "pieces with and without it there": [
+    227,
+    228
+   ],
+   "chance": 0.288
+  },
+  "Perch, taught, 3 examples": {
+   "average precision": 0.772,
+   "pieces found": 0.532,
+   "AUC inside the minutes": 0.839,
+   "pieces with and without it there": [
+    227,
+    228
+   ],
+   "chance": 0.288
+  },
+  "Perch, taught, 5 examples": {
+   "average precision": 0.814,
+   "pieces found": 0.609,
+   "AUC inside the minutes": 0.854,
+   "pieces with and without it there": [
+    227,
+    228
+   ],
+   "chance": 0.288
+  },
+  "Perch, taught, 10 examples": {
+   "average precision": 0.846,
+   "pieces found": 0.708,
+   "AUC inside the minutes": 0.87,
+   "pieces with and without it there": [
+    227,
+    228
+   ],
+   "chance": 0.288
+  },
+  "plain spectrum, taught, 1 examples": {
+   "average precision": 0.542,
+   "pieces found": 0.081,
+   "AUC inside the minutes": 0.654,
+   "pieces with and without it there": [
+    227,
+    228
+   ],
+   "chance": 0.288
+  },
+  "plain spectrum, taught, 3 examples": {
+   "average precision": 0.633,
+   "pieces found": 0.149,
+   "AUC inside the minutes": 0.716,
+   "pieces with and without it there": [
+    227,
+    228
+   ],
+   "chance": 0.288
+  },
+  "plain spectrum, taught, 5 examples": {
+   "average precision": 0.667,
+   "pieces found": 0.173,
+   "AUC inside the minutes": 0.72,
+   "pieces with and without it there": [
+    227,
+    228
+   ],
+   "chance": 0.288
+  },
+  "plain spectrum, taught, 10 examples": {
+   "average precision": 0.697,
+   "pieces found": 0.263,
+   "AUC inside the minutes": 0.749,
+   "pieces with and without it there": [
+    227,
+    228
+   ],
+   "chance": 0.288
+  },
+  "works": true
+ },
+ "Elachistocleis bicolor": {
+  "place": "INCT20955",
+  "minutes": 42,
+  "nights": 13,
+  "pieces with it": 376,
+  "in Perch's list": true,
+  "Perch, its own class": {
+   "average precision": 0.204,
+   "pieces found": 0.035,
+   "AUC inside the minutes": 0.759,
+   "pieces with and without it there": [
+    78,
+    54
+   ],
+   "chance": 0.063
+  },
+  "Perch, taught, 1 examples": {
+   "average precision": 0.167,
+   "pieces found": 0.008,
+   "AUC inside the minutes": 0.538,
+   "pieces with and without it there": [
+    78,
+    54
+   ],
+   "chance": 0.063
+  },
+  "Perch, taught, 3 examples": {
+   "average precision": 0.238,
+   "pieces found": 0.003,
+   "AUC inside the minutes": 0.608,
+   "pieces with and without it there": [
+    78,
+    54
+   ],
+   "chance": 0.063
+  },
+  "Perch, taught, 5 examples": {
+   "average precision": 0.265,
+   "pieces found": 0.014,
+   "AUC inside the minutes": 0.621,
+   "pieces with and without it there": [
+    78,
+    54
+   ],
+   "chance": 0.063
+  },
+  "Perch, taught, 10 examples": {
+   "average precision": 0.272,
+   "pieces found": 0.009,
+   "AUC inside the minutes": 0.661,
+   "pieces with and without it there": [
+    78,
+    54
+   ],
+   "chance": 0.063
+  },
+  "plain spectrum, taught, 1 examples": {
+   "average precision": 0.171,
+   "pieces found": 0.0,
+   "AUC inside the minutes": 0.578,
+   "pieces with and without it there": [
+    78,
+    54
+   ],
+   "chance": 0.063
+  },
+  "plain spectrum, taught, 3 examples": {
+   "average precision": 0.199,
+   "pieces found": 0.0,
+   "AUC inside the minutes": 0.572,
+   "pieces with and without it there": [
+    78,
+    54
+   ],
+   "chance": 0.063
+  },
+  "plain spectrum, taught, 5 examples": {
+   "average precision": 0.202,
+   "pieces found": 0.001,
+   "AUC inside the minutes": 0.589,
+   "pieces with and without it there": [
+    78,
+    54
+   ],
+   "chance": 0.063
+  },
+  "plain spectrum, taught, 10 examples": {
+   "average precision": 0.202,
+   "pieces found": 0.0,
+   "AUC inside the minutes": 0.602,
+   "pieces with and without it there": [
+    78,
+    54
+   ],
+   "chance": 0.063
+  },
+  "works": false
+ },
+ "Elachistocleis matogrosso": {
+  "place": "INCT17",
+  "minutes": 31,
+  "nights": 10,
+  "pieces with it": 163,
+  "in Perch's list": false,
+  "Perch, the best class of a relative": {
+   "average precision": 0.648,
+   "pieces found": 0.494,
+   "AUC inside the minutes": 0.878,
+   "pieces with and without it there": [
+    61,
+    96
+   ],
+   "chance": 0.042
+  },
+  "Perch, taught, 1 examples": {
+   "average precision": 0.155,
+   "pieces found": 0.051,
+   "AUC inside the minutes": 0.726,
+   "pieces with and without it there": [
+    61,
+    96
+   ],
+   "chance": 0.042
+  },
+  "Perch, taught, 3 examples": {
+   "average precision": 0.199,
+   "pieces found": 0.068,
+   "AUC inside the minutes": 0.735,
+   "pieces with and without it there": [
+    61,
+    96
+   ],
+   "chance": 0.042
+  },
+  "Perch, taught, 5 examples": {
+   "average precision": 0.277,
+   "pieces found": 0.106,
+   "AUC inside the minutes": 0.769,
+   "pieces with and without it there": [
+    61,
+    96
+   ],
+   "chance": 0.042
+  },
+  "Perch, taught, 10 examples": {
+   "average precision": 0.324,
+   "pieces found": 0.131,
+   "AUC inside the minutes": 0.797,
+   "pieces with and without it there": [
+    61,
+    96
+   ],
+   "chance": 0.042
+  },
+  "plain spectrum, taught, 1 examples": {
+   "average precision": 0.109,
+   "pieces found": 0.009,
+   "AUC inside the minutes": 0.547,
+   "pieces with and without it there": [
+    61,
+    96
+   ],
+   "chance": 0.042
+  },
+  "plain spectrum, taught, 3 examples": {
+   "average precision": 0.138,
+   "pieces found": 0.009,
+   "AUC inside the minutes": 0.574,
+   "pieces with and without it there": [
+    61,
+    96
+   ],
+   "chance": 0.042
+  },
+  "plain spectrum, taught, 5 examples": {
+   "average precision": 0.155,
+   "pieces found": 0.019,
+   "AUC inside the minutes": 0.592,
+   "pieces with and without it there": [
+    61,
+    96
+   ],
+   "chance": 0.042
+  },
+  "plain spectrum, taught, 10 examples": {
+   "average precision": 0.146,
+   "pieces found": 0.007,
+   "AUC inside the minutes": 0.601,
+   "pieces with and without it there": [
+    61,
+    96
+   ],
+   "chance": 0.042
+  },
+  "works": false
+ },
+ "Leptodactylus fuscus": {
+  "place": "INCT17",
+  "minutes": 42,
+  "nights": 17,
+  "pieces with it": 348,
+  "in Perch's list": true,
+  "Perch, its own class": {
+   "average precision": 0.877,
+   "pieces found": 0.81,
+   "AUC inside the minutes": 0.857,
+   "pieces with and without it there": [
+    62,
+    61
+   ],
+   "chance": 0.076
+  },
+  "Perch, taught, 1 examples": {
+   "average precision": 0.492,
+   "pieces found": 0.223,
+   "AUC inside the minutes": 0.724,
+   "pieces with and without it there": [
+    62,
+    61
+   ],
+   "chance": 0.076
+  },
+  "Perch, taught, 3 examples": {
+   "average precision": 0.687,
+   "pieces found": 0.524,
+   "AUC inside the minutes": 0.782,
+   "pieces with and without it there": [
+    62,
+    61
+   ],
+   "chance": 0.076
+  },
+  "Perch, taught, 5 examples": {
+   "average precision": 0.717,
+   "pieces found": 0.574,
+   "AUC inside the minutes": 0.805,
+   "pieces with and without it there": [
+    62,
+    61
+   ],
+   "chance": 0.076
+  },
+  "Perch, taught, 10 examples": {
+   "average precision": 0.746,
+   "pieces found": 0.637,
+   "AUC inside the minutes": 0.806,
+   "pieces with and without it there": [
+    62,
+    61
+   ],
+   "chance": 0.076
+  },
+  "plain spectrum, taught, 1 examples": {
+   "average precision": 0.147,
+   "pieces found": 0.022,
+   "AUC inside the minutes": 0.528,
+   "pieces with and without it there": [
+    62,
+    61
+   ],
+   "chance": 0.076
+  },
+  "plain spectrum, taught, 3 examples": {
+   "average precision": 0.172,
+   "pieces found": 0.023,
+   "AUC inside the minutes": 0.518,
+   "pieces with and without it there": [
+    62,
+    61
+   ],
+   "chance": 0.076
+  },
+  "plain spectrum, taught, 5 examples": {
+   "average precision": 0.178,
+   "pieces found": 0.025,
+   "AUC inside the minutes": 0.529,
+   "pieces with and without it there": [
+    62,
+    61
+   ],
+   "chance": 0.076
+  },
+  "plain spectrum, taught, 10 examples": {
+   "average precision": 0.216,
+   "pieces found": 0.031,
+   "AUC inside the minutes": 0.528,
+   "pieces with and without it there": [
+    62,
+    61
+   ],
+   "chance": 0.076
+  },
+  "works": true
+ },
+ "Leptodactylus labyrinthicus": {
+  "place": "INCT17",
+  "minutes": 35,
+  "nights": 16,
+  "pieces with it": 386,
+  "in Perch's list": true,
+  "Perch, its own class": {
+   "average precision": 0.981,
+   "pieces found": 0.97,
+   "AUC inside the minutes": 0.978,
+   "pieces with and without it there": [
+    36,
+    17
+   ],
+   "chance": 0.086
+  },
+  "Perch, taught, 1 examples": {
+   "average precision": 0.665,
+   "pieces found": 0.431,
+   "AUC inside the minutes": 0.878,
+   "pieces with and without it there": [
+    36,
+    17
+   ],
+   "chance": 0.086
+  },
+  "Perch, taught, 3 examples": {
+   "average precision": 0.895,
+   "pieces found": 0.813,
+   "AUC inside the minutes": 0.919,
+   "pieces with and without it there": [
+    36,
+    17
+   ],
+   "chance": 0.086
+  },
+  "Perch, taught, 5 examples": {
+   "average precision": 0.932,
+   "pieces found": 0.886,
+   "AUC inside the minutes": 0.927,
+   "pieces with and without it there": [
+    36,
+    17
+   ],
+   "chance": 0.086
+  },
+  "Perch, taught, 10 examples": {
+   "average precision": 0.941,
+   "pieces found": 0.894,
+   "AUC inside the minutes": 0.944,
+   "pieces with and without it there": [
+    36,
+    17
+   ],
+   "chance": 0.086
+  },
+  "plain spectrum, taught, 1 examples": {
+   "average precision": 0.569,
+   "pieces found": 0.349,
+   "AUC inside the minutes": 0.871,
+   "pieces with and without it there": [
+    36,
+    17
+   ],
+   "chance": 0.086
+  },
+  "plain spectrum, taught, 3 examples": {
+   "average precision": 0.669,
+   "pieces found": 0.473,
+   "AUC inside the minutes": 0.881,
+   "pieces with and without it there": [
+    36,
+    17
+   ],
+   "chance": 0.086
+  },
+  "plain spectrum, taught, 5 examples": {
+   "average precision": 0.655,
+   "pieces found": 0.451,
+   "AUC inside the minutes": 0.878,
+   "pieces with and without it there": [
+    36,
+    17
+   ],
+   "chance": 0.086
+  },
+  "plain spectrum, taught, 10 examples": {
+   "average precision": 0.675,
+   "pieces found": 0.453,
+   "AUC inside the minutes": 0.892,
+   "pieces with and without it there": [
+    36,
+    17
+   ],
+   "chance": 0.086
+  },
+  "works": true
+ },
+ "Leptodactylus latrans": {
+  "place": "INCT20955",
+  "minutes": 176,
+  "nights": 55,
+  "pieces with it": 1600,
+  "in Perch's list": true,
+  "Perch, its own class": {
+   "average precision": 0.893,
+   "pieces found": 0.819,
+   "AUC inside the minutes": 0.786,
+   "pieces with and without it there": [
+    212,
+    181
+   ],
+   "chance": 0.287
+  },
+  "Perch, taught, 1 examples": {
+   "average precision": 0.541,
+   "pieces found": 0.205,
+   "AUC inside the minutes": 0.577,
+   "pieces with and without it there": [
+    212,
+    181
+   ],
+   "chance": 0.287
+  },
+  "Perch, taught, 3 examples": {
+   "average precision": 0.715,
+   "pieces found": 0.409,
+   "AUC inside the minutes": 0.652,
+   "pieces with and without it there": [
+    212,
+    181
+   ],
+   "chance": 0.287
+  },
+  "Perch, taught, 5 examples": {
+   "average precision": 0.76,
+   "pieces found": 0.519,
+   "AUC inside the minutes": 0.658,
+   "pieces with and without it there": [
+    212,
+    181
+   ],
+   "chance": 0.287
+  },
+  "Perch, taught, 10 examples": {
+   "average precision": 0.798,
+   "pieces found": 0.603,
+   "AUC inside the minutes": 0.673,
+   "pieces with and without it there": [
+    212,
+    181
+   ],
+   "chance": 0.287
+  },
+  "plain spectrum, taught, 1 examples": {
+   "average precision": 0.467,
+   "pieces found": 0.113,
+   "AUC inside the minutes": 0.52,
+   "pieces with and without it there": [
+    212,
+    181
+   ],
+   "chance": 0.287
+  },
+  "plain spectrum, taught, 3 examples": {
+   "average precision": 0.583,
+   "pieces found": 0.273,
+   "AUC inside the minutes": 0.524,
+   "pieces with and without it there": [
+    212,
+    181
+   ],
+   "chance": 0.287
+  },
+  "plain spectrum, taught, 5 examples": {
+   "average precision": 0.615,
+   "pieces found": 0.282,
+   "AUC inside the minutes": 0.535,
+   "pieces with and without it there": [
+    212,
+    181
+   ],
+   "chance": 0.287
+  },
+  "plain spectrum, taught, 10 examples": {
+   "average precision": 0.707,
+   "pieces found": 0.41,
+   "AUC inside the minutes": 0.544,
+   "pieces with and without it there": [
+    212,
+    181
+   ],
+   "chance": 0.287
+  },
+  "works": false
+ },
+ "Leptodactylus notoaktites": {
+  "place": "INCT4",
+  "minutes": 37,
+  "nights": 18,
+  "pieces with it": 340,
+  "in Perch's list": true,
+  "Perch, its own class": {
+   "average precision": 0.731,
+   "pieces found": 0.528,
+   "AUC inside the minutes": 0.835,
+   "pieces with and without it there": [
+    64,
+    54
+   ],
+   "chance": 0.06
+  },
+  "Perch, taught, 1 examples": {
+   "average precision": 0.412,
+   "pieces found": 0.166,
+   "AUC inside the minutes": 0.791,
+   "pieces with and without it there": [
+    64,
+    54
+   ],
+   "chance": 0.06
+  },
+  "Perch, taught, 3 examples": {
+   "average precision": 0.588,
+   "pieces found": 0.317,
+   "AUC inside the minutes": 0.826,
+   "pieces with and without it there": [
+    64,
+    54
+   ],
+   "chance": 0.06
+  },
+  "Perch, taught, 5 examples": {
+   "average precision": 0.643,
+   "pieces found": 0.427,
+   "AUC inside the minutes": 0.83,
+   "pieces with and without it there": [
+    64,
+    54
+   ],
+   "chance": 0.06
+  },
+  "Perch, taught, 10 examples": {
+   "average precision": 0.684,
+   "pieces found": 0.489,
+   "AUC inside the minutes": 0.844,
+   "pieces with and without it there": [
+    64,
+    54
+   ],
+   "chance": 0.06
+  },
+  "plain spectrum, taught, 1 examples": {
+   "average precision": 0.09,
+   "pieces found": 0.012,
+   "AUC inside the minutes": 0.521,
+   "pieces with and without it there": [
+    64,
+    54
+   ],
+   "chance": 0.06
+  },
+  "plain spectrum, taught, 3 examples": {
+   "average precision": 0.099,
+   "pieces found": 0.027,
+   "AUC inside the minutes": 0.519,
+   "pieces with and without it there": [
+    64,
+    54
+   ],
+   "chance": 0.06
+  },
+  "plain spectrum, taught, 5 examples": {
+   "average precision": 0.104,
+   "pieces found": 0.02,
+   "AUC inside the minutes": 0.531,
+   "pieces with and without it there": [
+    64,
+    54
+   ],
+   "chance": 0.06
+  },
+  "plain spectrum, taught, 10 examples": {
+   "average precision": 0.084,
+   "pieces found": 0.004,
+   "AUC inside the minutes": 0.546,
+   "pieces with and without it there": [
+    64,
+    54
+   ],
+   "chance": 0.06
+  },
+  "works": false
+ },
+ "Leptodactylus podicipinus": {
+  "place": "INCT17",
+  "minutes": 189,
+  "nights": 63,
+  "pieces with it": 1856,
+  "in Perch's list": true,
+  "Perch, its own class": {
+   "average precision": 0.868,
+   "pieces found": 0.716,
+   "AUC inside the minutes": 0.725,
+   "pieces with and without it there": [
+    121,
+    120
+   ],
+   "chance": 0.449
+  },
+  "Perch, taught, 1 examples": {
+   "average precision": 0.801,
+   "pieces found": 0.573,
+   "AUC inside the minutes": 0.669,
+   "pieces with and without it there": [
+    121,
+    120
+   ],
+   "chance": 0.449
+  },
+  "Perch, taught, 3 examples": {
+   "average precision": 0.857,
+   "pieces found": 0.724,
+   "AUC inside the minutes": 0.714,
+   "pieces with and without it there": [
+    121,
+    120
+   ],
+   "chance": 0.449
+  },
+  "Perch, taught, 5 examples": {
+   "average precision": 0.882,
+   "pieces found": 0.749,
+   "AUC inside the minutes": 0.733,
+   "pieces with and without it there": [
+    121,
+    120
+   ],
+   "chance": 0.449
+  },
+  "Perch, taught, 10 examples": {
+   "average precision": 0.916,
+   "pieces found": 0.825,
+   "AUC inside the minutes": 0.753,
+   "pieces with and without it there": [
+    121,
+    120
+   ],
+   "chance": 0.449
+  },
+  "plain spectrum, taught, 1 examples": {
+   "average precision": 0.49,
+   "pieces found": 0.007,
+   "AUC inside the minutes": 0.514,
+   "pieces with and without it there": [
+    121,
+    120
+   ],
+   "chance": 0.449
+  },
+  "plain spectrum, taught, 3 examples": {
+   "average precision": 0.528,
+   "pieces found": 0.02,
+   "AUC inside the minutes": 0.506,
+   "pieces with and without it there": [
+    121,
+    120
+   ],
+   "chance": 0.449
+  },
+  "plain spectrum, taught, 5 examples": {
+   "average precision": 0.559,
+   "pieces found": 0.042,
+   "AUC inside the minutes": 0.524,
+   "pieces with and without it there": [
+    121,
+    120
+   ],
+   "chance": 0.449
+  },
+  "plain spectrum, taught, 10 examples": {
+   "average precision": 0.592,
+   "pieces found": 0.089,
+   "AUC inside the minutes": 0.527,
+   "pieces with and without it there": [
+    121,
+    120
+   ],
+   "chance": 0.449
+  },
+  "works": true
+ },
+ "Phyllomedusa distincta": {
+  "place": "INCT4",
+  "minutes": 69,
+  "nights": 24,
+  "pieces with it": 243,
+  "in Perch's list": true,
+  "Perch, its own class": {
+   "average precision": 0.489,
+   "pieces found": 0.083,
+   "AUC inside the minutes": 0.928,
+   "pieces with and without it there": [
+    104,
+    154
+   ],
+   "chance": 0.051
+  },
+  "Perch, taught, 1 examples": {
+   "average precision": 0.451,
+   "pieces found": 0.214,
+   "AUC inside the minutes": 0.804,
+   "pieces with and without it there": [
+    104,
+    154
+   ],
+   "chance": 0.051
+  },
+  "Perch, taught, 3 examples": {
+   "average precision": 0.656,
+   "pieces found": 0.371,
+   "AUC inside the minutes": 0.875,
+   "pieces with and without it there": [
+    104,
+    154
+   ],
+   "chance": 0.051
+  },
+  "Perch, taught, 5 examples": {
+   "average precision": 0.718,
+   "pieces found": 0.521,
+   "AUC inside the minutes": 0.9,
+   "pieces with and without it there": [
+    104,
+    154
+   ],
+   "chance": 0.051
+  },
+  "Perch, taught, 10 examples": {
+   "average precision": 0.795,
+   "pieces found": 0.661,
+   "AUC inside the minutes": 0.924,
+   "pieces with and without it there": [
+    104,
+    154
+   ],
+   "chance": 0.051
+  },
+  "plain spectrum, taught, 1 examples": {
+   "average precision": 0.178,
+   "pieces found": 0.012,
+   "AUC inside the minutes": 0.542,
+   "pieces with and without it there": [
+    104,
+    154
+   ],
+   "chance": 0.051
+  },
+  "plain spectrum, taught, 3 examples": {
+   "average precision": 0.285,
+   "pieces found": 0.039,
+   "AUC inside the minutes": 0.549,
+   "pieces with and without it there": [
+    104,
+    154
+   ],
+   "chance": 0.051
+  },
+  "plain spectrum, taught, 5 examples": {
+   "average precision": 0.294,
+   "pieces found": 0.071,
+   "AUC inside the minutes": 0.551,
+   "pieces with and without it there": [
+    104,
+    154
+   ],
+   "chance": 0.051
+  },
+  "plain spectrum, taught, 10 examples": {
+   "average precision": 0.279,
+   "pieces found": 0.052,
+   "AUC inside the minutes": 0.57,
+   "pieces with and without it there": [
+    104,
+    154
+   ],
+   "chance": 0.051
+  },
+  "works": true
+ },
+ "Phyllomedusa sauvagii": {
+  "place": "INCT17",
+  "minutes": 59,
+  "nights": 22,
+  "pieces with it": 491,
+  "in Perch's list": true,
+  "Perch, its own class": {
+   "average precision": 0.738,
+   "pieces found": 0.504,
+   "AUC inside the minutes": 0.789,
+   "pieces with and without it there": [
+    118,
+    89
+   ],
+   "chance": 0.118
+  },
+  "Perch, taught, 1 examples": {
+   "average precision": 0.608,
+   "pieces found": 0.341,
+   "AUC inside the minutes": 0.804,
+   "pieces with and without it there": [
+    118,
+    89
+   ],
+   "chance": 0.118
+  },
+  "Perch, taught, 3 examples": {
+   "average precision": 0.689,
+   "pieces found": 0.475,
+   "AUC inside the minutes": 0.822,
+   "pieces with and without it there": [
+    118,
+    89
+   ],
+   "chance": 0.118
+  },
+  "Perch, taught, 5 examples": {
+   "average precision": 0.753,
+   "pieces found": 0.574,
+   "AUC inside the minutes": 0.84,
+   "pieces with and without it there": [
+    118,
+    89
+   ],
+   "chance": 0.118
+  },
+  "Perch, taught, 10 examples": {
+   "average precision": 0.824,
+   "pieces found": 0.719,
+   "AUC inside the minutes": 0.844,
+   "pieces with and without it there": [
+    118,
+    89
+   ],
+   "chance": 0.118
+  },
+  "plain spectrum, taught, 1 examples": {
+   "average precision": 0.414,
+   "pieces found": 0.13,
+   "AUC inside the minutes": 0.712,
+   "pieces with and without it there": [
+    118,
+    89
+   ],
+   "chance": 0.118
+  },
+  "plain spectrum, taught, 3 examples": {
+   "average precision": 0.44,
+   "pieces found": 0.068,
+   "AUC inside the minutes": 0.717,
+   "pieces with and without it there": [
+    118,
+    89
+   ],
+   "chance": 0.118
+  },
+  "plain spectrum, taught, 5 examples": {
+   "average precision": 0.466,
+   "pieces found": 0.107,
+   "AUC inside the minutes": 0.723,
+   "pieces with and without it there": [
+    118,
+    89
+   ],
+   "chance": 0.118
+  },
+  "plain spectrum, taught, 10 examples": {
+   "average precision": 0.493,
+   "pieces found": 0.048,
+   "AUC inside the minutes": 0.727,
+   "pieces with and without it there": [
+    118,
+    89
+   ],
+   "chance": 0.118
+  },
+  "works": true
+ },
+ "Physalaemus albonotatus": {
+  "place": "INCT17",
+  "minutes": 199,
+  "nights": 65,
+  "pieces with it": 1852,
+  "in Perch's list": true,
+  "Perch, its own class": {
+   "average precision": 0.964,
+   "pieces found": 0.964,
+   "AUC inside the minutes": 0.929,
+   "pieces with and without it there": [
+    354,
+    243
+   ],
+   "chance": 0.452
+  },
+  "Perch, taught, 1 examples": {
+   "average precision": 0.821,
+   "pieces found": 0.646,
+   "AUC inside the minutes": 0.827,
+   "pieces with and without it there": [
+    354,
+    243
+   ],
+   "chance": 0.452
+  },
+  "Perch, taught, 3 examples": {
+   "average precision": 0.899,
+   "pieces found": 0.812,
+   "AUC inside the minutes": 0.866,
+   "pieces with and without it there": [
+    354,
+    243
+   ],
+   "chance": 0.452
+  },
+  "Perch, taught, 5 examples": {
+   "average precision": 0.926,
+   "pieces found": 0.886,
+   "AUC inside the minutes": 0.887,
+   "pieces with and without it there": [
+    354,
+    243
+   ],
+   "chance": 0.452
+  },
+  "Perch, taught, 10 examples": {
+   "average precision": 0.937,
+   "pieces found": 0.917,
+   "AUC inside the minutes": 0.894,
+   "pieces with and without it there": [
+    354,
+    243
+   ],
+   "chance": 0.452
+  },
+  "plain spectrum, taught, 1 examples": {
+   "average precision": 0.711,
+   "pieces found": 0.273,
+   "AUC inside the minutes": 0.672,
+   "pieces with and without it there": [
+    354,
+    243
+   ],
+   "chance": 0.452
+  },
+  "plain spectrum, taught, 3 examples": {
+   "average precision": 0.754,
+   "pieces found": 0.349,
+   "AUC inside the minutes": 0.714,
+   "pieces with and without it there": [
+    354,
+    243
+   ],
+   "chance": 0.452
+  },
+  "plain spectrum, taught, 5 examples": {
+   "average precision": 0.791,
+   "pieces found": 0.505,
+   "AUC inside the minutes": 0.741,
+   "pieces with and without it there": [
+    354,
+    243
+   ],
+   "chance": 0.452
+  },
+  "plain spectrum, taught, 10 examples": {
+   "average precision": 0.799,
+   "pieces found": 0.543,
+   "AUC inside the minutes": 0.751,
+   "pieces with and without it there": [
+    354,
+    243
+   ],
+   "chance": 0.452
+  },
+  "works": true
+ },
+ "Physalaemus cuvieri": {
+  "place": "INCT20955",
+  "minutes": 77,
+  "nights": 28,
+  "pieces with it": 528,
+  "in Perch's list": true,
+  "Perch, its own class": {
+   "average precision": 0.801,
+   "pieces found": 0.75,
+   "AUC inside the minutes": 0.932,
+   "pieces with and without it there": [
+    155,
+    195
+   ],
+   "chance": 0.101
+  },
+  "Perch, taught, 1 examples": {
+   "average precision": 0.369,
+   "pieces found": 0.085,
+   "AUC inside the minutes": 0.751,
+   "pieces with and without it there": [
+    155,
+    195
+   ],
+   "chance": 0.101
+  },
+  "Perch, taught, 3 examples": {
+   "average precision": 0.585,
+   "pieces found": 0.265,
+   "AUC inside the minutes": 0.853,
+   "pieces with and without it there": [
+    155,
+    195
+   ],
+   "chance": 0.101
+  },
+  "Perch, taught, 5 examples": {
+   "average precision": 0.611,
+   "pieces found": 0.304,
+   "AUC inside the minutes": 0.855,
+   "pieces with and without it there": [
+    155,
+    195
+   ],
+   "chance": 0.101
+  },
+  "Perch, taught, 10 examples": {
+   "average precision": 0.665,
+   "pieces found": 0.37,
+   "AUC inside the minutes": 0.869,
+   "pieces with and without it there": [
+    155,
+    195
+   ],
+   "chance": 0.101
+  },
+  "plain spectrum, taught, 1 examples": {
+   "average precision": 0.174,
+   "pieces found": 0.0,
+   "AUC inside the minutes": 0.531,
+   "pieces with and without it there": [
+    155,
+    195
+   ],
+   "chance": 0.101
+  },
+  "plain spectrum, taught, 3 examples": {
+   "average precision": 0.223,
+   "pieces found": 0.0,
+   "AUC inside the minutes": 0.552,
+   "pieces with and without it there": [
+    155,
+    195
+   ],
+   "chance": 0.101
+  },
+  "plain spectrum, taught, 5 examples": {
+   "average precision": 0.247,
+   "pieces found": 0.001,
+   "AUC inside the minutes": 0.568,
+   "pieces with and without it there": [
+    155,
+    195
+   ],
+   "chance": 0.101
+  },
+  "plain spectrum, taught, 10 examples": {
+   "average precision": 0.266,
+   "pieces found": 0.001,
+   "AUC inside the minutes": 0.578,
+   "pieces with and without it there": [
+    155,
+    195
+   ],
+   "chance": 0.101
+  },
+  "works": false
+ },
+ "Physalaemus marmoratus": {
+  "place": "INCT41",
+  "minutes": 19,
+  "nights": 5,
+  "pieces with it": 85,
+  "in Perch's list": false,
+  "Perch, the best class of a relative": {
+   "average precision": 0.737,
+   "pieces found": 0.686,
+   "AUC inside the minutes": 0.946,
+   "pieces with and without it there": [
+    35,
+    56
+   ],
+   "chance": 0.017
+  },
+  "Perch, taught, 1 examples": {
+   "average precision": 0.188,
+   "pieces found": 0.139,
+   "AUC inside the minutes": 0.828,
+   "pieces with and without it there": [
+    35,
+    56
+   ],
+   "chance": 0.017
+  },
+  "Perch, taught, 3 examples": {
+   "average precision": 0.341,
+   "pieces found": 0.241,
+   "AUC inside the minutes": 0.957,
+   "pieces with and without it there": [
+    35,
+    56
+   ],
+   "chance": 0.017
+  },
+  "Perch, taught, 5 examples": {
+   "average precision": 0.416,
+   "pieces found": 0.293,
+   "AUC inside the minutes": 0.961,
+   "pieces with and without it there": [
+    35,
+    56
+   ],
+   "chance": 0.017
+  },
+  "Perch, taught, 10 examples": {
+   "average precision": 0.512,
+   "pieces found": 0.404,
+   "AUC inside the minutes": 0.966,
+   "pieces with and without it there": [
+    35,
+    56
+   ],
+   "chance": 0.017
+  },
+  "plain spectrum, taught, 1 examples": {
+   "average precision": 0.023,
+   "pieces found": 0.0,
+   "AUC inside the minutes": 0.511,
+   "pieces with and without it there": [
+    35,
+    56
+   ],
+   "chance": 0.017
+  },
+  "plain spectrum, taught, 3 examples": {
+   "average precision": 0.025,
+   "pieces found": 0.0,
+   "AUC inside the minutes": 0.593,
+   "pieces with and without it there": [
+    35,
+    56
+   ],
+   "chance": 0.017
+  },
+  "plain spectrum, taught, 5 examples": {
+   "average precision": 0.03,
+   "pieces found": 0.0,
+   "AUC inside the minutes": 0.602,
+   "pieces with and without it there": [
+    35,
+    56
+   ],
+   "chance": 0.017
+  },
+  "plain spectrum, taught, 10 examples": {
+   "average precision": 0.032,
+   "pieces found": 0.0,
+   "AUC inside the minutes": 0.646,
+   "pieces with and without it there": [
+    35,
+    56
+   ],
+   "chance": 0.017
+  },
+  "works": false
+ },
+ "Pithecopus azureus": {
+  "place": "INCT17",
+  "minutes": 178,
+  "nights": 56,
+  "pieces with it": 1480,
+  "in Perch's list": true,
+  "Perch, its own class": {
+   "average precision": 0.486,
+   "pieces found": 0.002,
+   "AUC inside the minutes": 0.557,
+   "pieces with and without it there": [
+    224,
+    225
+   ],
+   "chance": 0.365
+  },
+  "Perch, taught, 1 examples": {
+   "average precision": 0.724,
+   "pieces found": 0.41,
+   "AUC inside the minutes": 0.838,
+   "pieces with and without it there": [
+    224,
+    225
+   ],
+   "chance": 0.365
+  },
+  "Perch, taught, 3 examples": {
+   "average precision": 0.823,
+   "pieces found": 0.644,
+   "AUC inside the minutes": 0.869,
+   "pieces with and without it there": [
+    224,
+    225
+   ],
+   "chance": 0.365
+  },
+  "Perch, taught, 5 examples": {
+   "average precision": 0.859,
+   "pieces found": 0.738,
+   "AUC inside the minutes": 0.885,
+   "pieces with and without it there": [
+    224,
+    225
+   ],
+   "chance": 0.365
+  },
+  "Perch, taught, 10 examples": {
+   "average precision": 0.884,
+   "pieces found": 0.797,
+   "AUC inside the minutes": 0.893,
+   "pieces with and without it there": [
+    224,
+    225
+   ],
+   "chance": 0.365
+  },
+  "plain spectrum, taught, 1 examples": {
+   "average precision": 0.478,
+   "pieces found": 0.048,
+   "AUC inside the minutes": 0.67,
+   "pieces with and without it there": [
+    224,
+    225
+   ],
+   "chance": 0.365
+  },
+  "plain spectrum, taught, 3 examples": {
+   "average precision": 0.546,
+   "pieces found": 0.125,
+   "AUC inside the minutes": 0.701,
+   "pieces with and without it there": [
+    224,
+    225
+   ],
+   "chance": 0.365
+  },
+  "plain spectrum, taught, 5 examples": {
+   "average precision": 0.59,
+   "pieces found": 0.147,
+   "AUC inside the minutes": 0.733,
+   "pieces with and without it there": [
+    224,
+    225
+   ],
+   "chance": 0.365
+  },
+  "plain spectrum, taught, 10 examples": {
+   "average precision": 0.623,
+   "pieces found": 0.154,
+   "AUC inside the minutes": 0.749,
+   "pieces with and without it there": [
+    224,
+    225
+   ],
+   "chance": 0.365
+  },
+  "works": true
+ },
+ "Rhinella icterica": {
+  "place": "INCT20955",
+  "minutes": 20,
+  "nights": 12,
+  "pieces with it": 120,
+  "in Perch's list": true,
+  "Perch, its own class": {
+   "average precision": 0.917,
+   "pieces found": 0.903,
+   "AUC inside the minutes": 0.963,
+   "pieces with and without it there": [
+    46,
+    58
+   ],
+   "chance": 0.021
+  },
+  "Perch, taught, 1 examples": {
+   "average precision": 0.662,
+   "pieces found": 0.571,
+   "AUC inside the minutes": 0.923,
+   "pieces with and without it there": [
+    46,
+    58
+   ],
+   "chance": 0.021
+  },
+  "Perch, taught, 3 examples": {
+   "average precision": 0.843,
+   "pieces found": 0.775,
+   "AUC inside the minutes": 0.951,
+   "pieces with and without it there": [
+    46,
+    58
+   ],
+   "chance": 0.021
+  },
+  "Perch, taught, 5 examples": {
+   "average precision": 0.851,
+   "pieces found": 0.798,
+   "AUC inside the minutes": 0.953,
+   "pieces with and without it there": [
+    46,
+    58
+   ],
+   "chance": 0.021
+  },
+  "Perch, taught, 10 examples": {
+   "average precision": 0.861,
+   "pieces found": 0.779,
+   "AUC inside the minutes": 0.956,
+   "pieces with and without it there": [
+    46,
+    58
+   ],
+   "chance": 0.021
+  },
+  "plain spectrum, taught, 1 examples": {
+   "average precision": 0.394,
+   "pieces found": 0.293,
+   "AUC inside the minutes": 0.807,
+   "pieces with and without it there": [
+    46,
+    58
+   ],
+   "chance": 0.021
+  },
+  "plain spectrum, taught, 3 examples": {
+   "average precision": 0.455,
+   "pieces found": 0.249,
+   "AUC inside the minutes": 0.854,
+   "pieces with and without it there": [
+    46,
+    58
+   ],
+   "chance": 0.021
+  },
+  "plain spectrum, taught, 5 examples": {
+   "average precision": 0.48,
+   "pieces found": 0.275,
+   "AUC inside the minutes": 0.836,
+   "pieces with and without it there": [
+    46,
+    58
+   ],
+   "chance": 0.021
+  },
+  "plain spectrum, taught, 10 examples": {
+   "average precision": 0.486,
+   "pieces found": 0.239,
+   "AUC inside the minutes": 0.866,
+   "pieces with and without it there": [
+    46,
+    58
+   ],
+   "chance": 0.021
+  },
+  "works": true
+ },
+ "Scinax fuscovarius": {
+  "place": "INCT17",
+  "minutes": 101,
+  "nights": 34,
+  "pieces with it": 862,
+  "in Perch's list": true,
+  "Perch, its own class": {
+   "average precision": 0.914,
+   "pieces found": 0.918,
+   "AUC inside the minutes": 0.95,
+   "pieces with and without it there": [
+    158,
+    140
+   ],
+   "chance": 0.205
+  },
+  "Perch, taught, 1 examples": {
+   "average precision": 0.707,
+   "pieces found": 0.461,
+   "AUC inside the minutes": 0.876,
+   "pieces with and without it there": [
+    158,
+    140
+   ],
+   "chance": 0.205
+  },
+  "Perch, taught, 3 examples": {
+   "average precision": 0.831,
+   "pieces found": 0.688,
+   "AUC inside the minutes": 0.924,
+   "pieces with and without it there": [
+    158,
+    140
+   ],
+   "chance": 0.205
+  },
+  "Perch, taught, 5 examples": {
+   "average precision": 0.863,
+   "pieces found": 0.793,
+   "AUC inside the minutes": 0.93,
+   "pieces with and without it there": [
+    158,
+    140
+   ],
+   "chance": 0.205
+  },
+  "Perch, taught, 10 examples": {
+   "average precision": 0.877,
+   "pieces found": 0.817,
+   "AUC inside the minutes": 0.939,
+   "pieces with and without it there": [
+    158,
+    140
+   ],
+   "chance": 0.205
+  },
+  "plain spectrum, taught, 1 examples": {
+   "average precision": 0.527,
+   "pieces found": 0.142,
+   "AUC inside the minutes": 0.725,
+   "pieces with and without it there": [
+    158,
+    140
+   ],
+   "chance": 0.205
+  },
+  "plain spectrum, taught, 3 examples": {
+   "average precision": 0.635,
+   "pieces found": 0.189,
+   "AUC inside the minutes": 0.804,
+   "pieces with and without it there": [
+    158,
+    140
+   ],
+   "chance": 0.205
+  },
+  "plain spectrum, taught, 5 examples": {
+   "average precision": 0.65,
+   "pieces found": 0.22,
+   "AUC inside the minutes": 0.819,
+   "pieces with and without it there": [
+    158,
+    140
+   ],
+   "chance": 0.205
+  },
+  "plain spectrum, taught, 10 examples": {
+   "average precision": 0.688,
+   "pieces found": 0.298,
+   "AUC inside the minutes": 0.838,
+   "pieces with and without it there": [
+    158,
+    140
+   ],
+   "chance": 0.205
+  },
+  "works": true
+ },
+ "Scinax perereca": {
+  "place": "INCT20955",
+  "minutes": 136,
+  "nights": 38,
+  "pieces with it": 1228,
+  "in Perch's list": true,
+  "Perch, its own class": {
+   "average precision": 0.863,
+   "pieces found": 0.796,
+   "AUC inside the minutes": 0.864,
+   "pieces with and without it there": [
+    198,
+    193
+   ],
+   "chance": 0.211
+  },
+  "Perch, taught, 1 examples": {
+   "average precision": 0.637,
+   "pieces found": 0.426,
+   "AUC inside the minutes": 0.775,
+   "pieces with and without it there": [
+    198,
+    193
+   ],
+   "chance": 0.211
+  },
+  "Perch, taught, 3 examples": {
+   "average precision": 0.789,
+   "pieces found": 0.62,
+   "AUC inside the minutes": 0.833,
+   "pieces with and without it there": [
+    198,
+    193
+   ],
+   "chance": 0.211
+  },
+  "Perch, taught, 5 examples": {
+   "average precision": 0.821,
+   "pieces found": 0.698,
+   "AUC inside the minutes": 0.842,
+   "pieces with and without it there": [
+    198,
+    193
+   ],
+   "chance": 0.211
+  },
+  "Perch, taught, 10 examples": {
+   "average precision": 0.848,
+   "pieces found": 0.75,
+   "AUC inside the minutes": 0.847,
+   "pieces with and without it there": [
+    198,
+    193
+   ],
+   "chance": 0.211
+  },
+  "plain spectrum, taught, 1 examples": {
+   "average precision": 0.353,
+   "pieces found": 0.086,
+   "AUC inside the minutes": 0.602,
+   "pieces with and without it there": [
+    198,
+    193
+   ],
+   "chance": 0.211
+  },
+  "plain spectrum, taught, 3 examples": {
+   "average precision": 0.422,
+   "pieces found": 0.071,
+   "AUC inside the minutes": 0.664,
+   "pieces with and without it there": [
+    198,
+    193
+   ],
+   "chance": 0.211
+  },
+  "plain spectrum, taught, 5 examples": {
+   "average precision": 0.464,
+   "pieces found": 0.15,
+   "AUC inside the minutes": 0.687,
+   "pieces with and without it there": [
+    198,
+    193
+   ],
+   "chance": 0.211
+  },
+  "plain spectrum, taught, 10 examples": {
+   "average precision": 0.511,
+   "pieces found": 0.191,
+   "AUC inside the minutes": 0.697,
+   "pieces with and without it there": [
+    198,
+    193
+   ],
+   "chance": 0.211
+  },
+  "works": true
+ },
+ "Sphaenorhynchus surdus": {
+  "place": "INCT20955",
+  "minutes": 386,
+  "nights": 102,
+  "pieces with it": 4158,
+  "in Perch's list": true,
+  "Perch, its own class": {
+   "average precision": 0.898,
+   "pieces found": 0.997,
+   "AUC inside the minutes": 0.649,
+   "pieces with and without it there": [
+    291,
+    166
+   ],
+   "chance": 0.748
+  },
+  "Perch, taught, 1 examples": {
+   "average precision": 0.896,
+   "pieces found": 0.926,
+   "AUC inside the minutes": 0.654,
+   "pieces with and without it there": [
+    291,
+    166
+   ],
+   "chance": 0.748
+  },
+  "Perch, taught, 3 examples": {
+   "average precision": 0.928,
+   "pieces found": 0.984,
+   "AUC inside the minutes": 0.714,
+   "pieces with and without it there": [
+    291,
+    166
+   ],
+   "chance": 0.748
+  },
+  "Perch, taught, 5 examples": {
+   "average precision": 0.933,
+   "pieces found": 0.992,
+   "AUC inside the minutes": 0.721,
+   "pieces with and without it there": [
+    291,
+    166
+   ],
+   "chance": 0.748
+  },
+  "Perch, taught, 10 examples": {
+   "average precision": 0.937,
+   "pieces found": 0.996,
+   "AUC inside the minutes": 0.747,
+   "pieces with and without it there": [
+    291,
+    166
+   ],
+   "chance": 0.748
+  },
+  "plain spectrum, taught, 1 examples": {
+   "average precision": 0.871,
+   "pieces found": 0.942,
+   "AUC inside the minutes": 0.594,
+   "pieces with and without it there": [
+    291,
+    166
+   ],
+   "chance": 0.748
+  },
+  "plain spectrum, taught, 3 examples": {
+   "average precision": 0.883,
+   "pieces found": 0.909,
+   "AUC inside the minutes": 0.62,
+   "pieces with and without it there": [
+    291,
+    166
+   ],
+   "chance": 0.748
+  },
+  "plain spectrum, taught, 5 examples": {
+   "average precision": 0.893,
+   "pieces found": 0.938,
+   "AUC inside the minutes": 0.638,
+   "pieces with and without it there": [
+    291,
+    166
+   ],
+   "chance": 0.748
+  },
+  "plain spectrum, taught, 10 examples": {
+   "average precision": 0.905,
+   "pieces found": 0.968,
+   "AUC inside the minutes": 0.659,
+   "pieces with and without it there": [
+    291,
+    166
+   ],
+   "chance": 0.748
+  },
+  "works": false
+ }
+}

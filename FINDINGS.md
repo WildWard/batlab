@@ -740,6 +740,29 @@ With bats, three named recordings of each species from the new place were the cu
 
 **Corrected in the night to 31 December 2026,** after a second look at the data. The first version of Tests 26 to 28, online for less than two hours, called the overlapping clips from Maliau "calls", counted the tarsier duets once for every recorder, said that all example clips come from other days and the same kind of recorder, and did not know about the three double files. No yes or no changed.
 
+## Test 29: frogs that no big model knows (31 December 2026, rules in [PROTOCOL_ANIMALS.md](PROTOCOL_ANIMALS.md); `tools/frogs.py`) No for the unknown frogs, yes for frogs in general
+
+Perch 2.0 and BirdNET 3.0 together know only about one in five frogs of Southeast Asia. Can a few examples teach a frog that is in neither list? We found no marked recordings of such frogs from the region, so this test is from Brazil: AnuraSet ([Cañas and others 2023](https://zenodo.org/records/8342596), CC BY 4.0), 1,612 recordings of one minute from four places, with the start and end of the calls marked by experts. 29 frogs call often enough for a test. 26 of them are in Perch's list, three are in neither. Ten pieces of 5 seconds with the frog and 50 without it teach the small classifier. The test is the other nights at the same place. 20 draws.
+
+| Frog in neither list | Minutes and nights with it | Pieces with it (chance) | Average precision, 10 examples | Pieces found where 8 of 10 shown are right | AUC inside its minutes | Average precision, plain spectrum | Average precision, Perch's best class of a relative |
+|---|---|---|---|---|---|---|---|
+| *Boana leptolineata* | 47, 21 | 5% | 0.29 | **6%** | 0.76 | 0.18 | 0.17 |
+| *Elachistocleis matogrosso* | 31, 10 | 4% | 0.32 | **13%** | 0.80 | 0.15 | 0.65 |
+| *Physalaemus marmoratus* | 19, 5 | 2% | 0.51 | **40%** | 0.97 | 0.03 | 0.74 |
+
+1. **It works for unknown frogs: no.** We had asked for half of the pieces, and none of the three gets there. For two of them Perch's ready-made class of a relative is better than the ten examples. (That class was picked with the test itself, which is generous.)
+2. **It works for frogs in general: yes,** for 17 of 29, and 15 were needed. But all 17 are frogs that Perch knows anyway, and there its ready-made classes do about as well without any example: 19 of the 26 pass the same bar.
+
+**It learns the frog and not the evening.** Frogs call when season and weather are right, so a program could cheat. We taught it with pieces from the same minutes in which the frog does not call. Then it finds 7% of the pieces instead of 63% (means over the 29 frogs), and inside the minutes it is close to guessing (AUC 0.56 instead of 0.85).
+
+**Seen afterwards: rare frogs fail, known or not.** The three unknown ones are among the ten rarest here, those in 2 to 6% of the pieces. Of these ten two pass, of the other 19 it is 15. So this test cannot say whether the three fail because no model knows them or because they are rare.
+
+**Seen afterwards: a relative can help.** We let the ten examples pick the class of Perch that fits them best among the frog's relatives (same genus, never the frog's own name) and put its ranking together with the taught one. Over the 29 frogs this finds 67% of the pieces instead of 63% (a gain of 5 points, 95% over frogs: 2 to 8), and 20 frogs pass instead of 17. For *Elachistocleis matogrosso* it is 36% instead of 13% and for *Physalaemus marmoratus* 52% instead of 40%. For *Boana leptolineata*, where no relative fits, it is worse (1% instead of 6%). This was not in the rules, so it needs its own test on other recordings.
+
+**Corrected on the way.** The script first took the date in the file name as the night, which cuts every night in two at midnight. With real nights, from noon to noon, three verdicts changed by a hair and 18 frogs became 17. Both answers stayed the same.
+
+**What follows.** Where a big model knows the frog, use its ready-made class, and try the names of its relatives too. Where none knows it, ten examples are not enough for a rare frog. **Limits:** Brazil and not Asia, examples and test from the same microphone, only three unknown frogs, more than half of the marks are faint calls, and 3 of the 29 verdicts stand right at the line (AUC between 0.747 and 0.753 where 0.75 was asked).
+
 ## The finished program: WildWard Listen 0.6.0 (30 December 2026, `tools/measure_library.py`, `tools/final_listen.py`)
 
 Nothing is chosen here. These are the recipes of Tests 18, 21 and 23 once more, with the measurements and the rule for named bats that go out with version 0.6.0. The sound is cut by our test scripts here, the five loudest windows of a recording and one answer per recording. With the app's own pass finder (up to two clear passes from each of 566 of these recordings) it comes out the same: 81% at places it knows, 47% at a new place with nothing named, 84% after three named recordings. Library recordings, 95% intervals over places.

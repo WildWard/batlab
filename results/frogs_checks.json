@@ -1,0 +1,1130 @@
+{
+ "means over the frogs": {
+  "the frog": {
+   "average precision": 0.741,
+   "pieces found": 0.625,
+   "AUC inside the minutes": 0.845,
+   "frogs": 29,
+   "works by the rule for": 17
+  },
+  "the evening without the frog": {
+   "average precision": 0.334,
+   "pieces found": 0.072,
+   "AUC inside the minutes": 0.562,
+   "frogs": 29,
+   "works by the rule for": 0
+  },
+  "its neighbour": {
+   "average precision": 0.252,
+   "pieces found": 0.036,
+   "AUC inside the minutes": 0.498,
+   "frogs": 29,
+   "works by the rule for": 0
+  },
+  "a relative's class": {
+   "average precision": 0.698,
+   "pieces found": 0.595,
+   "AUC inside the minutes": 0.809,
+   "frogs": 29,
+   "works by the rule for": 17
+  },
+  "the frog and the relative": {
+   "average precision": 0.764,
+   "pieces found": 0.675,
+   "AUC inside the minutes": 0.847,
+   "frogs": 29,
+   "works by the rule for": 20
+  },
+  "pieces found, with the relative minus without": {
+   "mean": 0.05,
+   "95% over frogs": [
+    0.017,
+    0.082
+   ],
+   "better": 21,
+   "worse": 5
+  }
+ },
+ "frogs": {
+  "Boana albomarginata": {
+   "the frog": {
+    "average precision": 0.943,
+    "pieces found": 0.961,
+    "AUC inside the minutes": 0.956
+   },
+   "the evening without the frog": {
+    "average precision": 0.384,
+    "pieces found": 0.038,
+    "AUC inside the minutes": 0.695
+   },
+   "its neighbour": {
+    "average precision": 0.246,
+    "pieces found": 0.0,
+    "AUC inside the minutes": 0.548,
+    "which": {
+     "Phyllomedusa distincta": 20
+    }
+   },
+   "a relative's class": {
+    "average precision": 0.811,
+    "pieces found": 0.712,
+    "AUC inside the minutes": 0.938,
+    "which": {
+     "Boana cinerascens": 17,
+     "Boana lemai": 2,
+     "Boana albopunctata": 1
+    }
+   },
+   "the frog and the relative": {
+    "average precision": 0.922,
+    "pieces found": 0.929,
+    "AUC inside the minutes": 0.955
+   }
+  },
+  "Boana albopunctata": {
+   "the frog": {
+    "average precision": 0.959,
+    "pieces found": 0.927,
+    "AUC inside the minutes": 0.96
+   },
+   "the evening without the frog": {
+    "average precision": 0.37,
+    "pieces found": 0.01,
+    "AUC inside the minutes": 0.495
+   },
+   "its neighbour": {
+    "average precision": 0.513,
+    "pieces found": 0.083,
+    "AUC inside the minutes": 0.55,
+    "which": {
+     "Physalaemus cuvieri": 20
+    }
+   },
+   "a relative's class": {
+    "average precision": 0.945,
+    "pieces found": 0.917,
+    "AUC inside the minutes": 0.928,
+    "which": {
+     "Boana buriti": 5,
+     "Boana multifasciata": 10,
+     "Boana prasina": 2,
+     "Boana crepitans": 2,
+     "Boana punctata": 1
+    }
+   },
+   "the frog and the relative": {
+    "average precision": 0.966,
+    "pieces found": 0.944,
+    "AUC inside the minutes": 0.956
+   }
+  },
+  "Boana bischoffi": {
+   "the frog": {
+    "average precision": 0.939,
+    "pieces found": 0.963,
+    "AUC inside the minutes": 0.779
+   },
+   "the evening without the frog": {
+    "average precision": 0.744,
+    "pieces found": 0.372,
+    "AUC inside the minutes": 0.566
+   },
+   "its neighbour": {
+    "average precision": 0.663,
+    "pieces found": 0.249,
+    "AUC inside the minutes": 0.516,
+    "which": {
+     "Sphaenorhynchus surdus": 20
+    }
+   },
+   "a relative's class": {
+    "average precision": 0.909,
+    "pieces found": 0.947,
+    "AUC inside the minutes": 0.686,
+    "which": {
+     "Boana joaquini": 9,
+     "Boana riojana": 5,
+     "Boana buriti": 2,
+     "Boana prasina": 2,
+     "Boana cordobae": 1,
+     "Boana rufitela": 1
+    }
+   },
+   "the frog and the relative": {
+    "average precision": 0.939,
+    "pieces found": 0.977,
+    "AUC inside the minutes": 0.759
+   }
+  },
+  "Boana faber": {
+   "the frog": {
+    "average precision": 0.951,
+    "pieces found": 0.948,
+    "AUC inside the minutes": 0.748
+   },
+   "the evening without the frog": {
+    "average precision": 0.389,
+    "pieces found": 0.124,
+    "AUC inside the minutes": 0.609
+   },
+   "its neighbour": {
+    "average precision": 0.215,
+    "pieces found": 0.001,
+    "AUC inside the minutes": 0.489,
+    "which": {
+     "Sphaenorhynchus surdus": 20
+    }
+   },
+   "a relative's class": {
+    "average precision": 0.892,
+    "pieces found": 0.876,
+    "AUC inside the minutes": 0.71,
+    "which": {
+     "Boana rosenbergi": 5,
+     "Boana exastis": 9,
+     "Boana lundii": 5,
+     "Boana boans": 1
+    }
+   },
+   "the frog and the relative": {
+    "average precision": 0.953,
+    "pieces found": 0.963,
+    "AUC inside the minutes": 0.742
+   }
+  },
+  "Boana leptolineata": {
+   "the frog": {
+    "average precision": 0.293,
+    "pieces found": 0.062,
+    "AUC inside the minutes": 0.758
+   },
+   "the evening without the frog": {
+    "average precision": 0.114,
+    "pieces found": 0.001,
+    "AUC inside the minutes": 0.531
+   },
+   "its neighbour": {
+    "average precision": 0.059,
+    "pieces found": 0.0,
+    "AUC inside the minutes": 0.477,
+    "which": {
+     "Boana bischoffi": 20
+    }
+   },
+   "a relative's class": {
+    "average precision": 0.079,
+    "pieces found": 0.0,
+    "AUC inside the minutes": 0.513,
+    "which": {
+     "Boana riojana": 4,
+     "Boana cordobae": 2,
+     "Boana semilineata": 1,
+     "Boana prasina": 2,
+     "Boana joaquini": 2,
+     "Boana guentheri": 3,
+     "Boana buriti": 1,
+     "Boana ornatissima": 1,
+     "Boana lanciformis": 1,
+     "Boana pulchella": 1,
+     "Boana rufitela": 1,
+     "Boana pugnax": 1
+    }
+   },
+   "the frog and the relative": {
+    "average precision": 0.164,
+    "pieces found": 0.008,
+    "AUC inside the minutes": 0.664
+   }
+  },
+  "Boana lundii": {
+   "the frog": {
+    "average precision": 0.863,
+    "pieces found": 0.692,
+    "AUC inside the minutes": 0.825
+   },
+   "the evening without the frog": {
+    "average precision": 0.388,
+    "pieces found": 0.03,
+    "AUC inside the minutes": 0.531
+   },
+   "its neighbour": {
+    "average precision": 0.275,
+    "pieces found": 0.006,
+    "AUC inside the minutes": 0.443,
+    "which": {
+     "Boana albopunctata": 20
+    }
+   },
+   "a relative's class": {
+    "average precision": 0.808,
+    "pieces found": 0.648,
+    "AUC inside the minutes": 0.811,
+    "which": {
+     "Boana pugnax": 7,
+     "Boana raniceps": 11,
+     "Boana faber": 1,
+     "Boana geographica": 1
+    }
+   },
+   "the frog and the relative": {
+    "average precision": 0.882,
+    "pieces found": 0.761,
+    "AUC inside the minutes": 0.845
+   }
+  },
+  "Boana prasina": {
+   "the frog": {
+    "average precision": 0.489,
+    "pieces found": 0.309,
+    "AUC inside the minutes": 0.919
+   },
+   "the evening without the frog": {
+    "average precision": 0.054,
+    "pieces found": 0.004,
+    "AUC inside the minutes": 0.532
+   },
+   "its neighbour": {
+    "average precision": 0.037,
+    "pieces found": 0.0,
+    "AUC inside the minutes": 0.459,
+    "which": {
+     "Sphaenorhynchus surdus": 20
+    }
+   },
+   "a relative's class": {
+    "average precision": 0.358,
+    "pieces found": 0.12,
+    "AUC inside the minutes": 0.857,
+    "which": {
+     "Boana platanera": 10,
+     "Boana geographica": 4,
+     "Boana pardalis": 1,
+     "Boana calcarata": 2,
+     "Boana punctata": 1,
+     "Boana crepitans": 1,
+     "Boana albopunctata": 1
+    }
+   },
+   "the frog and the relative": {
+    "average precision": 0.533,
+    "pieces found": 0.361,
+    "AUC inside the minutes": 0.911
+   }
+  },
+  "Boana raniceps": {
+   "the frog": {
+    "average precision": 0.766,
+    "pieces found": 0.564,
+    "AUC inside the minutes": 0.793
+   },
+   "the evening without the frog": {
+    "average precision": 0.179,
+    "pieces found": 0.007,
+    "AUC inside the minutes": 0.609
+   },
+   "its neighbour": {
+    "average precision": 0.104,
+    "pieces found": 0.002,
+    "AUC inside the minutes": 0.493,
+    "which": {
+     "Dendropsophus minutus": 20
+    }
+   },
+   "a relative's class": {
+    "average precision": 0.438,
+    "pieces found": 0.024,
+    "AUC inside the minutes": 0.726,
+    "which": {
+     "Boana lundii": 8,
+     "Boana pugnax": 10,
+     "Boana multifasciata": 1,
+     "Boana punctata": 1
+    }
+   },
+   "the frog and the relative": {
+    "average precision": 0.682,
+    "pieces found": 0.448,
+    "AUC inside the minutes": 0.782
+   }
+  },
+  "Dendropsophus cruzi": {
+   "the frog": {
+    "average precision": 0.204,
+    "pieces found": 0.039,
+    "AUC inside the minutes": 0.757
+   },
+   "the evening without the frog": {
+    "average precision": 0.089,
+    "pieces found": 0.005,
+    "AUC inside the minutes": 0.485
+   },
+   "its neighbour": {
+    "average precision": 0.054,
+    "pieces found": 0.001,
+    "AUC inside the minutes": 0.496,
+    "which": {
+     "Boana albopunctata": 20
+    }
+   },
+   "a relative's class": {
+    "average precision": 0.091,
+    "pieces found": 0.003,
+    "AUC inside the minutes": 0.625,
+    "which": {
+     "Dendropsophus counani": 5,
+     "Dendropsophus mathiassoni": 1,
+     "Dendropsophus joannae": 4,
+     "Dendropsophus rossalleni": 2,
+     "Dendropsophus norandinus": 1,
+     "Dendropsophus rozenmani": 2,
+     "Dendropsophus berthalutzae": 2,
+     "Dendropsophus jimi": 2,
+     "Dendropsophus sarayacuensis": 1
+    }
+   },
+   "the frog and the relative": {
+    "average precision": 0.18,
+    "pieces found": 0.013,
+    "AUC inside the minutes": 0.712
+   }
+  },
+  "Dendropsophus minutus": {
+   "the frog": {
+    "average precision": 0.979,
+    "pieces found": 0.976,
+    "AUC inside the minutes": 0.962
+   },
+   "the evening without the frog": {
+    "average precision": 0.529,
+    "pieces found": 0.065,
+    "AUC inside the minutes": 0.534
+   },
+   "its neighbour": {
+    "average precision": 0.465,
+    "pieces found": 0.008,
+    "AUC inside the minutes": 0.495,
+    "which": {
+     "Leptodactylus podicipinus": 20
+    }
+   },
+   "a relative's class": {
+    "average precision": 0.954,
+    "pieces found": 0.925,
+    "AUC inside the minutes": 0.91,
+    "which": {
+     "Dendropsophus rhodopeplus": 4,
+     "Dendropsophus microcephalus": 14,
+     "Dendropsophus ebraccatus": 1,
+     "Dendropsophus werneri": 1
+    }
+   },
+   "the frog and the relative": {
+    "average precision": 0.981,
+    "pieces found": 0.977,
+    "AUC inside the minutes": 0.952
+   }
+  },
+  "Dendropsophus nahdereri": {
+   "the frog": {
+    "average precision": 0.434,
+    "pieces found": 0.185,
+    "AUC inside the minutes": 0.825
+   },
+   "the evening without the frog": {
+    "average precision": 0.154,
+    "pieces found": 0.008,
+    "AUC inside the minutes": 0.494
+   },
+   "its neighbour": {
+    "average precision": 0.138,
+    "pieces found": 0.002,
+    "AUC inside the minutes": 0.518,
+    "which": {
+     "Scinax perereca": 20
+    }
+   },
+   "a relative's class": {
+    "average precision": 0.122,
+    "pieces found": 0.003,
+    "AUC inside the minutes": 0.507,
+    "which": {
+     "Dendropsophus microps": 9,
+     "Dendropsophus elegans": 3,
+     "Dendropsophus marmoratus": 2,
+     "Dendropsophus leali": 3,
+     "Dendropsophus branneri": 3
+    }
+   },
+   "the frog and the relative": {
+    "average precision": 0.253,
+    "pieces found": 0.019,
+    "AUC inside the minutes": 0.656
+   }
+  },
+  "Dendropsophus nanus": {
+   "the frog": {
+    "average precision": 0.846,
+    "pieces found": 0.708,
+    "AUC inside the minutes": 0.87
+   },
+   "the evening without the frog": {
+    "average precision": 0.431,
+    "pieces found": 0.005,
+    "AUC inside the minutes": 0.548
+   },
+   "its neighbour": {
+    "average precision": 0.431,
+    "pieces found": 0.019,
+    "AUC inside the minutes": 0.543,
+    "which": {
+     "Dendropsophus minutus": 20
+    }
+   },
+   "a relative's class": {
+    "average precision": 0.908,
+    "pieces found": 0.888,
+    "AUC inside the minutes": 0.909,
+    "which": {
+     "Dendropsophus sanborni": 8,
+     "Dendropsophus mathiassoni": 1,
+     "Dendropsophus walfordi": 3,
+     "Dendropsophus rozenmani": 3,
+     "Dendropsophus counani": 1,
+     "Dendropsophus berthalutzae": 2,
+     "Dendropsophus decipiens": 1,
+     "Dendropsophus minusculus": 1
+    }
+   },
+   "the frog and the relative": {
+    "average precision": 0.917,
+    "pieces found": 0.91,
+    "AUC inside the minutes": 0.915
+   }
+  },
+  "Elachistocleis bicolor": {
+   "the frog": {
+    "average precision": 0.272,
+    "pieces found": 0.009,
+    "AUC inside the minutes": 0.661
+   },
+   "the evening without the frog": {
+    "average precision": 0.151,
+    "pieces found": 0.003,
+    "AUC inside the minutes": 0.546
+   },
+   "its neighbour": {
+    "average precision": 0.084,
+    "pieces found": 0.001,
+    "AUC inside the minutes": 0.508,
+    "which": {
+     "Sphaenorhynchus surdus": 20
+    }
+   },
+   "a relative's class": {
+    "average precision": 0.158,
+    "pieces found": 0.0,
+    "AUC inside the minutes": 0.682,
+    "which": {
+     "Elachistocleis cesarii": 15,
+     "Elachistocleis surinamensis": 3,
+     "Elachistocleis helianneae": 2
+    }
+   },
+   "the frog and the relative": {
+    "average precision": 0.29,
+    "pieces found": 0.008,
+    "AUC inside the minutes": 0.707
+   }
+  },
+  "Elachistocleis matogrosso": {
+   "the frog": {
+    "average precision": 0.324,
+    "pieces found": 0.131,
+    "AUC inside the minutes": 0.797
+   },
+   "the evening without the frog": {
+    "average precision": 0.06,
+    "pieces found": 0.001,
+    "AUC inside the minutes": 0.454
+   },
+   "its neighbour": {
+    "average precision": 0.065,
+    "pieces found": 0.0,
+    "AUC inside the minutes": 0.488,
+    "which": {
+     "Physalaemus albonotatus": 20
+    }
+   },
+   "a relative's class": {
+    "average precision": 0.556,
+    "pieces found": 0.409,
+    "AUC inside the minutes": 0.838,
+    "which": {
+     "Elachistocleis cesarii": 7,
+     "Elachistocleis surinamensis": 5,
+     "Elachistocleis ovalis-complex": 1,
+     "Elachistocleis bicolor": 7
+    }
+   },
+   "the frog and the relative": {
+    "average precision": 0.555,
+    "pieces found": 0.364,
+    "AUC inside the minutes": 0.853
+   }
+  },
+  "Leptodactylus fuscus": {
+   "the frog": {
+    "average precision": 0.746,
+    "pieces found": 0.637,
+    "AUC inside the minutes": 0.806
+   },
+   "the evening without the frog": {
+    "average precision": 0.384,
+    "pieces found": 0.107,
+    "AUC inside the minutes": 0.599
+   },
+   "its neighbour": {
+    "average precision": 0.065,
+    "pieces found": 0.0,
+    "AUC inside the minutes": 0.452,
+    "which": {
+     "Pithecopus azureus": 20
+    }
+   },
+   "a relative's class": {
+    "average precision": 0.655,
+    "pieces found": 0.401,
+    "AUC inside the minutes": 0.731,
+    "which": {
+     "Leptodactylus insularum": 4,
+     "Leptodactylus fragilis": 9,
+     "Leptodactylus pentadactylus": 1,
+     "Leptodactylus elenae": 6
+    }
+   },
+   "the frog and the relative": {
+    "average precision": 0.781,
+    "pieces found": 0.657,
+    "AUC inside the minutes": 0.79
+   }
+  },
+  "Leptodactylus labyrinthicus": {
+   "the frog": {
+    "average precision": 0.941,
+    "pieces found": 0.894,
+    "AUC inside the minutes": 0.944
+   },
+   "the evening without the frog": {
+    "average precision": 0.183,
+    "pieces found": 0.003,
+    "AUC inside the minutes": 0.551
+   },
+   "its neighbour": {
+    "average precision": 0.111,
+    "pieces found": 0.0,
+    "AUC inside the minutes": 0.412,
+    "which": {
+     "Physalaemus albonotatus": 20
+    }
+   },
+   "a relative's class": {
+    "average precision": 0.934,
+    "pieces found": 0.911,
+    "AUC inside the minutes": 0.96,
+    "which": {
+     "Leptodactylus latrans": 5,
+     "Leptodactylus paraensis": 2,
+     "Leptodactylus knudseni": 6,
+     "Leptodactylus vastus": 3,
+     "Leptodactylus paranaru": 3,
+     "Leptodactylus myersi": 1
+    }
+   },
+   "the frog and the relative": {
+    "average precision": 0.965,
+    "pieces found": 0.941,
+    "AUC inside the minutes": 0.968
+   }
+  },
+  "Leptodactylus latrans": {
+   "the frog": {
+    "average precision": 0.798,
+    "pieces found": 0.603,
+    "AUC inside the minutes": 0.673
+   },
+   "the evening without the frog": {
+    "average precision": 0.402,
+    "pieces found": 0.016,
+    "AUC inside the minutes": 0.506
+   },
+   "its neighbour": {
+    "average precision": 0.338,
+    "pieces found": 0.003,
+    "AUC inside the minutes": 0.509,
+    "which": {
+     "Sphaenorhynchus surdus": 20
+    }
+   },
+   "a relative's class": {
+    "average precision": 0.876,
+    "pieces found": 0.806,
+    "AUC inside the minutes": 0.763,
+    "which": {
+     "Leptodactylus labyrinthicus": 6,
+     "Leptodactylus vastus": 4,
+     "Leptodactylus luctator": 4,
+     "Leptodactylus paranaru": 6
+    }
+   },
+   "the frog and the relative": {
+    "average precision": 0.886,
+    "pieces found": 0.791,
+    "AUC inside the minutes": 0.754
+   }
+  },
+  "Leptodactylus notoaktites": {
+   "the frog": {
+    "average precision": 0.684,
+    "pieces found": 0.489,
+    "AUC inside the minutes": 0.844
+   },
+   "the evening without the frog": {
+    "average precision": 0.367,
+    "pieces found": 0.115,
+    "AUC inside the minutes": 0.744
+   },
+   "its neighbour": {
+    "average precision": 0.11,
+    "pieces found": 0.002,
+    "AUC inside the minutes": 0.52,
+    "which": {
+     "Boana albomarginata": 20
+    }
+   },
+   "a relative's class": {
+    "average precision": 0.714,
+    "pieces found": 0.538,
+    "AUC inside the minutes": 0.84,
+    "which": {
+     "Leptodactylus longirostris": 5,
+     "Leptodactylus gracilis": 6,
+     "Leptodactylus podicipinus": 3,
+     "Leptodactylus fragilis": 1,
+     "Leptodactylus insularum": 2,
+     "Leptodactylus syphax": 2,
+     "Leptodactylus poecilochilus": 1
+    }
+   },
+   "the frog and the relative": {
+    "average precision": 0.747,
+    "pieces found": 0.579,
+    "AUC inside the minutes": 0.85
+   }
+  },
+  "Leptodactylus podicipinus": {
+   "the frog": {
+    "average precision": 0.916,
+    "pieces found": 0.825,
+    "AUC inside the minutes": 0.753
+   },
+   "the evening without the frog": {
+    "average precision": 0.591,
+    "pieces found": 0.119,
+    "AUC inside the minutes": 0.588
+   },
+   "its neighbour": {
+    "average precision": 0.48,
+    "pieces found": 0.029,
+    "AUC inside the minutes": 0.505,
+    "which": {
+     "Dendropsophus minutus": 20
+    }
+   },
+   "a relative's class": {
+    "average precision": 0.849,
+    "pieces found": 0.696,
+    "AUC inside the minutes": 0.696,
+    "which": {
+     "Leptodactylus intermedius": 5,
+     "Leptodactylus troglodytes": 2,
+     "Leptodactylus albilabris": 3,
+     "Leptodactylus plaumanni": 4,
+     "Leptodactylus melanonotus": 2,
+     "Leptodactylus validus": 3,
+     "Leptodactylus longirostris": 1
+    }
+   },
+   "the frog and the relative": {
+    "average precision": 0.915,
+    "pieces found": 0.83,
+    "AUC inside the minutes": 0.748
+   }
+  },
+  "Phyllomedusa distincta": {
+   "the frog": {
+    "average precision": 0.795,
+    "pieces found": 0.661,
+    "AUC inside the minutes": 0.924
+   },
+   "the evening without the frog": {
+    "average precision": 0.18,
+    "pieces found": 0.008,
+    "AUC inside the minutes": 0.548
+   },
+   "its neighbour": {
+    "average precision": 0.256,
+    "pieces found": 0.006,
+    "AUC inside the minutes": 0.568,
+    "which": {
+     "Boana albomarginata": 20
+    }
+   },
+   "a relative's class": {
+    "average precision": 0.821,
+    "pieces found": 0.699,
+    "AUC inside the minutes": 0.937,
+    "which": {
+     "Phyllomedusa tetraploidea": 10,
+     "Phyllomedusa burmeisteri": 9,
+     "Phyllomedusa sauvagii": 1
+    }
+   },
+   "the frog and the relative": {
+    "average precision": 0.883,
+    "pieces found": 0.819,
+    "AUC inside the minutes": 0.952
+   }
+  },
+  "Phyllomedusa sauvagii": {
+   "the frog": {
+    "average precision": 0.824,
+    "pieces found": 0.719,
+    "AUC inside the minutes": 0.844
+   },
+   "the evening without the frog": {
+    "average precision": 0.375,
+    "pieces found": 0.033,
+    "AUC inside the minutes": 0.53
+   },
+   "its neighbour": {
+    "average precision": 0.173,
+    "pieces found": 0.003,
+    "AUC inside the minutes": 0.469,
+    "which": {
+     "Pithecopus azureus": 20
+    }
+   },
+   "a relative's class": {
+    "average precision": 0.844,
+    "pieces found": 0.773,
+    "AUC inside the minutes": 0.855,
+    "which": {
+     "Phyllomedusa tetraploidea": 18,
+     "Phyllomedusa burmeisteri": 2
+    }
+   },
+   "the frog and the relative": {
+    "average precision": 0.871,
+    "pieces found": 0.808,
+    "AUC inside the minutes": 0.868
+   }
+  },
+  "Physalaemus albonotatus": {
+   "the frog": {
+    "average precision": 0.937,
+    "pieces found": 0.917,
+    "AUC inside the minutes": 0.894
+   },
+   "the evening without the frog": {
+    "average precision": 0.536,
+    "pieces found": 0.053,
+    "AUC inside the minutes": 0.55
+   },
+   "its neighbour": {
+    "average precision": 0.419,
+    "pieces found": 0.003,
+    "AUC inside the minutes": 0.448,
+    "which": {
+     "Dendropsophus minutus": 20
+    }
+   },
+   "a relative's class": {
+    "average precision": 0.955,
+    "pieces found": 0.942,
+    "AUC inside the minutes": 0.904,
+    "which": {
+     "Physalaemus carrizorum": 2,
+     "Physalaemus fischeri": 2,
+     "Physalaemus biligonigerus": 10,
+     "Physalaemus ephippifer": 1,
+     "Physalaemus barrioi": 2,
+     "Physalaemus atim": 3
+    }
+   },
+   "the frog and the relative": {
+    "average precision": 0.961,
+    "pieces found": 0.958,
+    "AUC inside the minutes": 0.919
+   }
+  },
+  "Physalaemus cuvieri": {
+   "the frog": {
+    "average precision": 0.665,
+    "pieces found": 0.37,
+    "AUC inside the minutes": 0.869
+   },
+   "the evening without the frog": {
+    "average precision": 0.265,
+    "pieces found": 0.017,
+    "AUC inside the minutes": 0.568
+   },
+   "its neighbour": {
+    "average precision": 0.146,
+    "pieces found": 0.0,
+    "AUC inside the minutes": 0.491,
+    "which": {
+     "Sphaenorhynchus surdus": 20
+    }
+   },
+   "a relative's class": {
+    "average precision": 0.667,
+    "pieces found": 0.531,
+    "AUC inside the minutes": 0.88,
+    "which": {
+     "Physalaemus ephippifer": 8,
+     "Physalaemus biligonigerus": 8,
+     "Physalaemus nattereri": 2,
+     "Physalaemus riograndensis": 1,
+     "Physalaemus gracilis": 1
+    }
+   },
+   "the frog and the relative": {
+    "average precision": 0.754,
+    "pieces found": 0.59,
+    "AUC inside the minutes": 0.904
+   }
+  },
+  "Physalaemus marmoratus": {
+   "the frog": {
+    "average precision": 0.512,
+    "pieces found": 0.404,
+    "AUC inside the minutes": 0.966
+   },
+   "the evening without the frog": {
+    "average precision": 0.024,
+    "pieces found": 0.0,
+    "AUC inside the minutes": 0.579
+   },
+   "its neighbour": {
+    "average precision": 0.021,
+    "pieces found": 0.0,
+    "AUC inside the minutes": 0.556,
+    "which": {
+     "Boana albopunctata": 20
+    }
+   },
+   "a relative's class": {
+    "average precision": 0.48,
+    "pieces found": 0.33,
+    "AUC inside the minutes": 0.937,
+    "which": {
+     "Physalaemus gracilis": 6,
+     "Physalaemus atim": 5,
+     "Physalaemus carrizorum": 4,
+     "Physalaemus kroyeri": 1,
+     "Physalaemus biligonigerus": 1,
+     "Physalaemus albonotatus": 2,
+     "Physalaemus ephippifer": 1
+    }
+   },
+   "the frog and the relative": {
+    "average precision": 0.634,
+    "pieces found": 0.518,
+    "AUC inside the minutes": 0.97
+   }
+  },
+  "Pithecopus azureus": {
+   "the frog": {
+    "average precision": 0.884,
+    "pieces found": 0.797,
+    "AUC inside the minutes": 0.893
+   },
+   "the evening without the frog": {
+    "average precision": 0.516,
+    "pieces found": 0.098,
+    "AUC inside the minutes": 0.574
+   },
+   "its neighbour": {
+    "average precision": 0.448,
+    "pieces found": 0.034,
+    "AUC inside the minutes": 0.522,
+    "which": {
+     "Dendropsophus minutus": 20
+    }
+   },
+   "a relative's class": {
+    "average precision": 0.884,
+    "pieces found": 0.817,
+    "AUC inside the minutes": 0.881,
+    "which": {
+     "Pithecopus hypochondrialis": 12,
+     "Pithecopus gonzagai": 5,
+     "Pithecopus nordestinus": 2,
+     "Pithecopus rohdei": 1
+    }
+   },
+   "the frog and the relative": {
+    "average precision": 0.908,
+    "pieces found": 0.853,
+    "AUC inside the minutes": 0.905
+   }
+  },
+  "Rhinella icterica": {
+   "the frog": {
+    "average precision": 0.861,
+    "pieces found": 0.779,
+    "AUC inside the minutes": 0.956
+   },
+   "the evening without the frog": {
+    "average precision": 0.061,
+    "pieces found": 0.004,
+    "AUC inside the minutes": 0.555
+   },
+   "its neighbour": {
+    "average precision": 0.029,
+    "pieces found": 0.001,
+    "AUC inside the minutes": 0.457,
+    "which": {
+     "Sphaenorhynchus surdus": 20
+    }
+   },
+   "a relative's class": {
+    "average precision": 0.914,
+    "pieces found": 0.906,
+    "AUC inside the minutes": 0.957,
+    "which": {
+     "Rhinella diptycha": 9,
+     "Rhinella bella": 10,
+     "Rhinella marina": 1
+    }
+   },
+   "the frog and the relative": {
+    "average precision": 0.909,
+    "pieces found": 0.88,
+    "AUC inside the minutes": 0.959
+   }
+  },
+  "Scinax fuscovarius": {
+   "the frog": {
+    "average precision": 0.877,
+    "pieces found": 0.817,
+    "AUC inside the minutes": 0.939
+   },
+   "the evening without the frog": {
+    "average precision": 0.416,
+    "pieces found": 0.068,
+    "AUC inside the minutes": 0.534
+   },
+   "its neighbour": {
+    "average precision": 0.328,
+    "pieces found": 0.026,
+    "AUC inside the minutes": 0.501,
+    "which": {
+     "Dendropsophus minutus": 20
+    }
+   },
+   "a relative's class": {
+    "average precision": 0.873,
+    "pieces found": 0.824,
+    "AUC inside the minutes": 0.899,
+    "which": {
+     "Scinax granulatus": 14,
+     "Scinax ruber": 4,
+     "Scinax nasicus": 1,
+     "Scinax boesemani": 1
+    }
+   },
+   "the frog and the relative": {
+    "average precision": 0.909,
+    "pieces found": 0.897,
+    "AUC inside the minutes": 0.934
+   }
+  },
+  "Scinax perereca": {
+   "the frog": {
+    "average precision": 0.848,
+    "pieces found": 0.75,
+    "AUC inside the minutes": 0.847
+   },
+   "the evening without the frog": {
+    "average precision": 0.555,
+    "pieces found": 0.183,
+    "AUC inside the minutes": 0.695
+   },
+   "its neighbour": {
+    "average precision": 0.24,
+    "pieces found": 0.007,
+    "AUC inside the minutes": 0.449,
+    "which": {
+     "Sphaenorhynchus surdus": 20
+    }
+   },
+   "a relative's class": {
+    "average precision": 0.787,
+    "pieces found": 0.617,
+    "AUC inside the minutes": 0.808,
+    "which": {
+     "Scinax garbei": 2,
+     "Scinax crospedospilus": 2,
+     "Scinax imbegue": 3,
+     "Scinax ruber": 4,
+     "Scinax boesemani": 1,
+     "Scinax hayii": 1,
+     "Scinax fuscomarginatus": 2,
+     "Scinax elaeochroa": 2,
+     "Scinax alter": 1,
+     "Scinax granulatus": 1,
+     "Scinax tymbamirim": 1
+    }
+   },
+   "the frog and the relative": {
+    "average precision": 0.86,
+    "pieces found": 0.769,
+    "AUC inside the minutes": 0.851
+   }
+  },
+  "Sphaenorhynchus surdus": {
+   "the frog": {
+    "average precision": 0.937,
+    "pieces found": 0.996,
+    "AUC inside the minutes": 0.747
+   },
+   "the evening without the frog": {
+    "average precision": 0.802,
+    "pieces found": 0.585,
+    "AUC inside the minutes": 0.535
+   },
+   "its neighbour": {
+    "average precision": 0.784,
+    "pieces found": 0.562,
+    "AUC inside the minutes": 0.552,
+    "which": {
+     "Boana bischoffi": 20
+    }
+   },
+   "a relative's class": {
+    "average precision": 0.96,
+    "pieces found": 1.0,
+    "AUC inside the minutes": 0.787,
+    "which": {
+     "Sphaenorhynchus caramaschii": 20
+    }
+   },
+   "the frog and the relative": {
+    "average precision": 0.954,
+    "pieces found": 0.999,
+    "AUC inside the minutes": 0.786
+   }
+  }
+ }
+}
