@@ -6,6 +6,7 @@ it simply trained on fewer of them. Test 6 split "unseen sites" by the text of t
 python tools/retest_sites.py embed    one Perch vector per recording of the 49-species set (mean of its 5 loudest windows)
 python tools/retest_sites.py measure  the calls of the same recordings, measured the way WildWard Listen does
 python tools/retest_sites.py score    results/retest_sites.json
+python tools/retest_sites.py one_at_a_time    results/retest_sites_one_at_a_time.json (asked for by a reviewer on 30 December)
 """
 import glob, json, sys, time, warnings
 from collections import defaultdict
@@ -122,5 +123,28 @@ def score():
     (ROOT / "results").mkdir(exist_ok=True); (ROOT / "results/retest_sites.json").write_text(json.dumps(out, indent=1), encoding="utf8"); print(json.dumps(out, indent=1))
 
 
+def one_at_a_time():
+    """Part B changed two things at once: equal numbers of recordings, and neighbouring places counted as one. Here each of them alone."""
+    warnings.filterwarnings("ignore")
+    z = np.load(OUT); X, uid = z["E"], z["uid"]; man = {m["uid"]: m for m in json.loads((D / "manifest.json").read_text(encoding="utf8"))}; y = np.array([man[u]["taxon"] for u in uid]); name = np.array([man[u]["locality"] for u in uid])
+    sys.path.insert(0, str(ROOT / "tools")); from better_names import data as places
+    merged, out = places()[3], {}
+    for tag, place in (("October's place names", name), ("places joined within 5 km", merged)):
+        rng, n = np.random.default_rng(18), 2; by = defaultdict(lambda: defaultdict(list)); right = defaultdict(lambda: ([], []))
+        for i, (s, p) in enumerate(zip(y, place)): by[s][p].append(i)
+        ok = [s for s, P in by.items() if any(len(v) >= n for v in P.values()) and len(P) >= n + 1]
+        for _ in range(200):
+            one, many, test = [], [], []
+            for s in ok:
+                P = by[s]; full = [p for p, v in P.items() if len(v) >= n]; home = full[rng.integers(len(full))]; rest = [p for p in P if p != home]; rng.shuffle(rest); others = [home] + rest[1:]
+                test += P[rest[0]]; one += rng.choice(P[home], n, replace=False).tolist(); many += [int(rng.choice(P[p])) for p in rng.permutation(others)[:n]]
+            for k, tr in enumerate((one, many)):
+                g = model().fit(X[tr], y[tr]).predict(X[test])
+                for s in ok: right[s][k].append(np.mean(g[y[test] == s] == s))
+        d = np.array([np.mean(b) - np.mean(a) for a, b in right.values()]); lo, hi = np.percentile([d[rng.integers(0, len(d), len(d))].mean() for _ in range(5000)], [2.5, 97.5])
+        out[tag] = {"species": len(ok), "recordings per species on both sides": n, "one place": round(float(np.mean([np.mean(a) for a, _ in right.values()])), 3), "two places": round(float(np.mean([np.mean(b) for _, b in right.values()])), 3), "gain": round(float(d.mean()), 3), "95% over species": [round(float(lo), 3), round(float(hi), 3)]}
+    (ROOT / "results/retest_sites_one_at_a_time.json").write_text(json.dumps(out, indent=1), encoding="utf8"); print(json.dumps(out, indent=1))
+
+
 if __name__ == "__main__":
-    {"embed": embed_all, "measure": measure_all, "score": score}[sys.argv[1]]()
+    {"embed": embed_all, "measure": measure_all, "score": score, "one_at_a_time": one_at_a_time}[sys.argv[1]]()

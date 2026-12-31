@@ -1,0 +1,24 @@
+{
+ "October's place names": {
+  "species": 44,
+  "recordings per species on both sides": 2,
+  "one place": 0.467,
+  "two places": 0.536,
+  "gain": 0.068,
+  "95% over species": [
+   0.032,
+   0.107
+  ]
+ },
+ "places joined within 5 km": {
+  "species": 27,
+  "recordings per species on both sides": 2,
+  "one place": 0.482,
+  "two places": 0.47,
+  "gain": -0.012,
+  "95% over species": [
+   -0.041,
+   0.016
+  ]
+ }
+}

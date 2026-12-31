@@ -54,3 +54,4 @@ results/*
 !results/other_animals.json
 !results/gibbon_names_perch.json
 !results/gibbon_names_birdnet.json
+!results/retest_sites_one_at_a_time.json
