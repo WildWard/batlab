@@ -1,0 +1,396 @@
+{
+ "clips": {
+  "Danum": {
+   "gibbon": 506,
+   "helmeted hornbill": 23,
+   "rhinoceros hornbill": 50,
+   "argus": 6,
+   "noise": 2171
+  },
+  "Maliau": {
+   "gibbon": 110,
+   "helmeted hornbill": 0,
+   "rhinoceros hornbill": 4,
+   "argus": 0,
+   "noise": 95
+  }
+ },
+ "recordings": {
+  "Danum": 577,
+  "Maliau": 7
+ },
+ "gibbon": {
+  "perch, 1 examples": {
+   "Danum": {
+    "AUC": 0.984,
+    "worst and best draw": [
+     0.966,
+     0.994
+    ]
+   },
+   "Maliau": {
+    "AUC": 0.886,
+    "worst and best draw": [
+     0.861,
+     0.907
+    ]
+   }
+  },
+  "perch, 3 examples": {
+   "Danum": {
+    "AUC": 0.989,
+    "worst and best draw": [
+     0.98,
+     0.994
+    ]
+   },
+   "Maliau": {
+    "AUC": 0.896,
+    "worst and best draw": [
+     0.884,
+     0.91
+    ]
+   }
+  },
+  "perch, 5 examples": {
+   "Danum": {
+    "AUC": 0.99,
+    "worst and best draw": [
+     0.984,
+     0.994
+    ]
+   },
+   "Maliau": {
+    "AUC": 0.892,
+    "worst and best draw": [
+     0.881,
+     0.906
+    ]
+   }
+  },
+  "perch, 10 examples": {
+   "Danum": {
+    "AUC": 0.991,
+    "95% over recordings": [
+     0.985,
+     0.995
+    ]
+   },
+   "Maliau": {
+    "AUC": 0.89,
+    "95% over recordings": [
+     0.837,
+     0.946
+    ]
+   },
+   "cut-off set in Danum": {
+    "Danum": {
+     "calls found": 0.953,
+     "other clips shown": 0.024
+    },
+    "Maliau": {
+     "calls found": 0.927,
+     "other clips shown": 0.323
+    }
+   }
+  },
+  "bands, 1 examples": {
+   "Danum": {
+    "AUC": 0.891,
+    "worst and best draw": [
+     0.767,
+     0.937
+    ]
+   },
+   "Maliau": {
+    "AUC": 0.706,
+    "worst and best draw": [
+     0.629,
+     0.801
+    ]
+   }
+  },
+  "bands, 3 examples": {
+   "Danum": {
+    "AUC": 0.933,
+    "worst and best draw": [
+     0.842,
+     0.968
+    ]
+   },
+   "Maliau": {
+    "AUC": 0.74,
+    "worst and best draw": [
+     0.65,
+     0.842
+    ]
+   }
+  },
+  "bands, 5 examples": {
+   "Danum": {
+    "AUC": 0.938,
+    "worst and best draw": [
+     0.859,
+     0.974
+    ]
+   },
+   "Maliau": {
+    "AUC": 0.754,
+    "worst and best draw": [
+     0.681,
+     0.824
+    ]
+   }
+  },
+  "bands, 10 examples": {
+   "Danum": {
+    "AUC": 0.945,
+    "95% over recordings": [
+     0.928,
+     0.959
+    ]
+   },
+   "Maliau": {
+    "AUC": 0.755,
+    "95% over recordings": [
+     0.63,
+     0.911
+    ]
+   },
+   "cut-off set in Danum": {
+    "Danum": {
+     "calls found": 0.053,
+     "other clips shown": 0.001
+    },
+    "Maliau": {
+     "calls found": 0.0,
+     "other clips shown": 0.0
+    }
+   }
+  },
+  "perch, its own class Hylobates funereus": {
+   "Danum": {
+    "AUC": 0.988,
+    "95% over recordings": [
+     0.981,
+     0.993
+    ]
+   },
+   "Maliau": {
+    "AUC": 0.792,
+    "95% over recordings": [
+     0.724,
+     0.858
+    ]
+   },
+   "cut-off set in Danum": {
+    "Danum": {
+     "calls found": 0.935,
+     "other clips shown": 0.023
+    },
+    "Maliau": {
+     "calls found": 0.909,
+     "other clips shown": 0.424
+    }
+   }
+  },
+  "perch, its own class Hylobates muelleri": {
+   "Danum": {
+    "AUC": 0.991,
+    "95% over recordings": [
+     0.985,
+     0.996
+    ]
+   },
+   "Maliau": {
+    "AUC": 0.866,
+    "95% over recordings": [
+     0.809,
+     0.923
+    ]
+   },
+   "cut-off set in Danum": {
+    "Danum": {
+     "calls found": 0.962,
+     "other clips shown": 0.024
+    },
+    "Maliau": {
+     "calls found": 0.918,
+     "other clips shown": 0.434
+    }
+   }
+  }
+ },
+ "helmeted hornbill": {
+  "perch, 1 examples": {
+   "Danum": {
+    "AUC": 0.992,
+    "worst and best draw": [
+     0.973,
+     0.998
+    ]
+   }
+  },
+  "perch, 3 examples": {
+   "Danum": {
+    "AUC": 0.997,
+    "worst and best draw": [
+     0.991,
+     0.999
+    ]
+   }
+  },
+  "perch, 5 examples": {
+   "Danum": {
+    "AUC": 0.998,
+    "worst and best draw": [
+     0.995,
+     0.999
+    ]
+   }
+  },
+  "perch, 10 examples": {
+   "Danum": {
+    "AUC": 0.999,
+    "95% over recordings": [
+     0.995,
+     1.0
+    ]
+   },
+   "cut-off set in Danum": {
+    "Danum": {
+     "calls found": 0.913,
+     "other clips shown": 0.001
+    }
+   }
+  },
+  "bands, 1 examples": {
+   "Danum": {
+    "AUC": 0.934,
+    "worst and best draw": [
+     0.799,
+     0.999
+    ]
+   }
+  },
+  "bands, 3 examples": {
+   "Danum": {
+    "AUC": 0.986,
+    "worst and best draw": [
+     0.951,
+     0.999
+    ]
+   }
+  },
+  "bands, 5 examples": {
+   "Danum": {
+    "AUC": 0.996,
+    "worst and best draw": [
+     0.987,
+     0.999
+    ]
+   }
+  },
+  "bands, 10 examples": {
+   "Danum": {
+    "AUC": 0.996,
+    "95% over recordings": [
+     0.989,
+     0.999
+    ]
+   },
+   "cut-off set in Danum": {
+    "Danum": {
+     "calls found": 0.609,
+     "other clips shown": 0.0
+    }
+   }
+  }
+ },
+ "rhinoceros hornbill": {
+  "perch, 1 examples": {
+   "Danum": {
+    "AUC": 0.999,
+    "worst and best draw": [
+     0.997,
+     1.0
+    ]
+   }
+  },
+  "perch, 3 examples": {
+   "Danum": {
+    "AUC": 0.999,
+    "worst and best draw": [
+     0.998,
+     1.0
+    ]
+   }
+  },
+  "perch, 5 examples": {
+   "Danum": {
+    "AUC": 0.999,
+    "worst and best draw": [
+     0.999,
+     1.0
+    ]
+   }
+  },
+  "perch, 10 examples": {
+   "Danum": {
+    "AUC": 1.0,
+    "95% over recordings": [
+     0.999,
+     1.0
+    ]
+   },
+   "cut-off set in Danum": {
+    "Danum": {
+     "calls found": 0.96,
+     "other clips shown": 0.002
+    }
+   }
+  },
+  "bands, 1 examples": {
+   "Danum": {
+    "AUC": 0.869,
+    "worst and best draw": [
+     0.684,
+     0.92
+    ]
+   }
+  },
+  "bands, 3 examples": {
+   "Danum": {
+    "AUC": 0.91,
+    "worst and best draw": [
+     0.8,
+     0.959
+    ]
+   }
+  },
+  "bands, 5 examples": {
+   "Danum": {
+    "AUC": 0.923,
+    "worst and best draw": [
+     0.87,
+     0.962
+    ]
+   }
+  },
+  "bands, 10 examples": {
+   "Danum": {
+    "AUC": 0.935,
+    "95% over recordings": [
+     0.88,
+     0.978
+    ]
+   },
+   "cut-off set in Danum": {
+    "Danum": {
+     "calls found": 0.4,
+     "other clips shown": 0.001
+    }
+   }
+  }
+ }
+}

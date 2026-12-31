@@ -1,0 +1,23 @@
+{
+ "clips without a marked call": 99,
+ "shown": {
+  "taught": 32,
+  "Hylobates funereus": 42,
+  "Hylobates muelleri": 43
+ },
+ "shown by all three": 29,
+ "up to 2 minutes from a marked call": {
+  "clips": 23,
+  "shown": 19
+ },
+ "farther away, or in a recording without one": {
+  "clips": 76,
+  "shown": 13
+ },
+ "AUC of the length of a clip alone": {
+  "gibbon, Danum": 0.54,
+  "helmeted hornbill, Danum": 0.39,
+  "rhinoceros hornbill, Danum": 0.58,
+  "gibbon, Maliau": 0.5
+ }
+}

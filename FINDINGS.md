@@ -695,11 +695,45 @@ The last two columns stand at the threshold where 90% of the pieces shown are ri
 
 **It does not pass.** The first half of the rule holds: with ten examples the average precision is at least 0.7 and at least 70% of the calls are found, for all four animals. The second half does not: it had to beat both rivals for three of them. It beats the plain spectrum for all four, but the ready-made classes only for the gibbon. For the hornbills and the tarsier one of the two big models already has a class that is as good or better.
 
-**Seen afterwards: the name matters.** Both models list the gibbon of Sabah under its present name, *Hylobates funereus*, and under that name they hardly find it (0.29 and 0.24). Under the older and wider name *Hylobates muelleri* Perch reaches 0.70, BirdNET 0.29. Nobody who picks the right name from the list would know that. Ten examples (0.86) need no name.
+**Seen afterwards: the name matters.** Both models list the gibbon of Sabah under its present name, *Hylobates funereus*, and under that name they hardly find it (0.29 and 0.24). Under the older and wider name *Hylobates muelleri* Perch reaches 0.70, BirdNET 0.29. Nobody who picks the right name from the list would know that. (This is one recording. In the short clips of Test 27 both names do equally well in Danum.) Ten examples (0.86) need no name.
 
 **What follows.** Where a big model knows the animal, use its ready-made class, and check it on your own recordings. Where it doesn't, a few clips go a long way, and Perch is the better base for that: on the numbers of BirdNET the same teaching fails for the gibbon and the rhinoceros hornbill.
 
 **Limits.** Two places, two sets by the same group, few calls (5 and 7 for the hornbills). Examples and test come from the same forests and the same kind of recorder. The Danum set holds only ten clips of each animal, so with ten examples there is just one draw. This shows that the idea is worth following. It does not show how good it is somewhere new.
+
+## Test 27: do the examples work in the next forest? (31 December 2026, rules in [PROTOCOL_ANIMALS.md](PROTOCOL_ANIMALS.md); `tools/next_forest.py`) One yes, two no
+
+Test 26 had few calls, and its examples and test recordings came from the same forest. A second open set by the same people ([Clink and Ahmad 2024](https://zenodo.org/records/14213067), CC BY 4.0) holds 2,756 short clips from other recorders in Danum Valley, and 209 clips from Maliau Basin, another forest roughly 100 km away, recorded a year later. The ten examples of each animal are the ones of Test 26. AUC says how often a clip with the animal gets a higher score than one without (1 is perfect, 0.5 is chance).
+
+| Female gibbon | Danum, other recorders (506 calls) | 95% over recordings | Maliau, the next forest (110 calls) | 95% over recordings |
+|---|---|---|---|---|
+| Perch, taught with ten examples from Danum | 0.99 | 0.98 to 0.99 | **0.89** | 0.84 to 0.95 |
+| Perch, its own class *Hylobates muelleri* | 0.99 | 0.98 to 1.00 | 0.87 | 0.81 to 0.92 |
+| Perch, its own class *Hylobates funereus* | 0.99 | 0.98 to 0.99 | 0.79 | 0.72 to 0.86 |
+| Plain spectrum, taught with the same ten | 0.94 | 0.93 to 0.96 | 0.76 | 0.63 to 0.91 |
+
+1. **Test 26 holds with many calls: yes.** In the same forest ten examples reach 0.991 for the gibbon, 0.999 for the helmeted hornbill (23 calls) and 1.000 for the rhinoceros hornbill (50 calls). Longer clips get more tries, so we checked: the length of a clip alone gives 0.39 to 0.58.
+2. **The examples work in the next forest: no.** 0.89 is just below the 0.90 we had asked for, and the fall of 0.10 is twice what the rule allows. In numbers they stay ahead of Perch's own classes and the plain spectrum there, but with seven recordings the intervals overlap.
+3. **The cut-off travels: no.** Set in Danum, where nine of ten clips shown are right, it finds 93% of the calls in Maliau, but it also shows 32% of the other clips. In Danum it was 2%.
+
+**Seen afterwards: many of the wrong ones may be gibbons.** Of the 99 clips from Maliau without a marked call, 23 lie within two minutes of one, and 19 of these are shown. Farther away it is 13 of 76, which is still 17%. A pair of gibbons sings for many minutes. The makers marked the female's call and put everything else into one catch-all class, so the male's song too. We have not listened to the clips.
+
+**A brake on Test 26.** There Perch hardly found the gibbon under its present name. In these clips from Danum the present name does as well as the old one, and only in Maliau it falls behind. So that trap showed in one recording, and it is no general rule. Trying both names is still cheap.
+
+## Test 28: a few answers from the new forest (31 December 2026, rules in [PROTOCOL_ANIMALS.md](PROTOCOL_ANIMALS.md); `tools/next_forest.py answers`) No help seen
+
+With bats, three named recordings of each species from the new place were the cure (Test 21). Here a user answers a few clips from one recording in Maliau, half of them with a gibbon. The test clips are those of the other Maliau recordings. 50 draws.
+
+| | AUC | Calls found | Other clips shown |
+|---|---|---|---|
+| Examples from Danum only | 0.89 | 93% | 32% |
+| and 1 answer of each kind | 0.90 | 92% | 32% |
+| and 3 answers of each kind | 0.89 | 89% | 27% |
+| and 5 answers of each kind | 0.89 | 88% | 27% |
+
+**No help by our rule**, which asked for a rise of 0.03 in the AUC and half as many wrong clips. The two tests differ: with the bats, 28% of the recordings at a new place were of species the program did not know, here it is the same animal. If many of the wrong clips do hold gibbons, no answer can cure that.
+
+**What follows from both.** Ten examples from one forest find the animal in the next one well enough to put the best clips first. How far down the list to trust them has to be checked by ear in every forest anew. **Limits:** one animal, and in Maliau seven recordings from two recorders in four days.
 
 ## The finished program: WildWard Listen 0.6.0 (30 December 2026, `tools/measure_library.py`, `tools/final_listen.py`)
 

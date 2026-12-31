@@ -48,7 +48,7 @@
 
 # Test 28: a few answers from the new forest. Rules, written before the run
 
-31 December 2026, 02:15, after the result of Test 27 was known: in Maliau the ten examples from Danum rank the clips well, but the cut-off set in Danum shows far too many wrong ones. With bats, three named recordings of each species from the new place were the cure (Test 21). Is it so for the gibbon?
+31 December 2026, 02:09, after the result of Test 27 was known: in Maliau the ten examples from Danum rank the clips well, but the cut-off set in Danum shows far too many wrong ones. With bats, three named recordings of each species from the new place were the cure (Test 21). Is it so for the gibbon?
 
 **Data and recipe** as in Test 27. In addition the user has answered k clips with a gibbon and k clips without one, all from a single recording in Maliau (one recorder, one morning). k is 1, 3 and 5. These answers count three times as much as the examples from Danum, as in Listen. The test clips are those of the other Maliau recordings. 50 draws: a recording that has at least five clips of both kinds, then k of each kind from it. The same draws and test clips are also scored without the answers.
 

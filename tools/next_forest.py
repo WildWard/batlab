@@ -2,6 +2,8 @@
 
 python tools/next_forest.py embed <folder with testclips.zip and testclipsmaliau.zip> <folder of Perch 2.0>      -> data/windows/next_forest.npz
 python tools/next_forest.py score      -> results/next_forest.json (needs data/windows/animals.npz of Test 26 for the examples)
+python tools/next_forest.py answers    Test 28: a few answers from the new forest -> results/next_forest_answers.json
+python tools/next_forest.py wrong      looked at afterwards: which clips from Maliau are shown wrongly? -> results/next_forest_wrong.json
 """
 import json, sys, time, warnings, zipfile
 from pathlib import Path
@@ -77,4 +79,42 @@ def score():
     (ROOT / "results/next_forest.json").write_text(json.dumps(out, indent=1), encoding="utf8"); print(json.dumps(out, indent=1))
 
 
-if __name__ == "__main__": {"embed": embed, "score": score}[sys.argv[1]]()
+def answers():
+    warnings.filterwarnings("ignore")
+    from sklearn.linear_model import LogisticRegression
+    from sklearn.pipeline import make_pipeline
+    from sklearn.preprocessing import StandardScaler
+    z, old = np.load(OUT), np.load(ROOT / "data/windows/animals.npz"); info, ex = json.loads(str(z["info"])), json.loads(str(old["info"])); clip = z["clip"]; T = z["perch_E"].astype(float); forest, kind, rec = (np.array([i[k] for i in info]) for k in ("forest", "kind", "recording")); y = kind == "gibbon"; dan, mal = forest == "Danum", forest == "Maliau"
+    f = old["perch_file"]; danum = [i for i, e in enumerate(ex) if e["set"] == "danum" and e["kind"] != "test"]; tr = np.flatnonzero(np.isin(f, danum)); X = old["perch_E"][tr].astype(float); g = np.array([ex[i]["kind"] == "gibbon.female" for i in f[tr]]); w = 1 / np.bincount(f, minlength=len(ex))[f[tr]]
+    homes = [r for r in sorted(set(rec[mal])) if min((mal & (rec == r) & y).sum(), (mal & (rec == r) & ~y).sum()) >= 5]; out = {"recordings a user could answer in": homes, "draws": 50}
+    def run(own, test):
+        at = np.flatnonzero(np.isin(clip, own)); m = make_pipeline(StandardScaler(), LogisticRegression(C=.05, max_iter=3000, class_weight="balanced")); W = np.r_[w, 3 / np.bincount(clip, minlength=len(info))[clip[at]]]
+        m.fit(np.vstack([X, T[at]]), np.r_[g, y[clip[at]]], logisticregression__sample_weight=W / W.mean()); v = np.full(len(info), -np.inf); np.maximum.at(v, clip, m.decision_function(T))
+        o = (-v[dan]).argsort(kind="stable"); ok = np.flatnonzero(y[dan][o].cumsum() / np.arange(1, len(o) + 1) >= .9); cut = np.sort(v[dan])[::-1][ok[-1]]; return auc(v[test], y[test]), (v[test & y] >= cut).mean(), (v[test & ~y] >= cut).mean()
+    for k in (1, 3, 5):
+        rows = []
+        for d in range(50):
+            r = np.random.default_rng([28, k, d]); h = homes[r.integers(len(homes))]; own = [int(i) for t in (y, ~y) for i in r.permutation(np.flatnonzero(mal & (rec == h) & t))[:k]]; test = mal & (rec != h); rows.append((*run([], test), *run(own, test)))
+        a = np.array(rows); q = lambda c: {"mean": round(float(a[:, c].mean()), 3), "middle 90% of draws": [round(float(np.percentile(a[:, c], p)), 3) for p in (5, 95)]}
+        out[f"{k} answers of each kind"] = {"without the answers": {"AUC": q(0), "calls found": q(1), "other clips shown": q(2)}, "with the answers": {"AUC": q(3), "calls found": q(4), "other clips shown": q(5)}}
+    (ROOT / "results/next_forest_answers.json").write_text(json.dumps(out, indent=1), encoding="utf8"); print(json.dumps(out, indent=1))
+
+
+def wrong():
+    """The clips from Maliau without a marked gibbon call that lie above the cut-off set in Danum: how far is the next marked call, and do Perch's own classes show the same ones?"""
+    warnings.filterwarnings("ignore")
+    from sklearn.linear_model import LogisticRegression
+    from sklearn.pipeline import make_pipeline
+    from sklearn.preprocessing import StandardScaler
+    z, old = np.load(OUT), np.load(ROOT / "data/windows/animals.npz"); info, ex = json.loads(str(z["info"])), json.loads(str(old["info"])); clip = z["clip"]; kind, rec, dan = np.array([i["kind"] for i in info]), np.array([i["recording"] for i in info]), np.array([i["forest"] == "Danum" for i in info]); y = kind == "gibbon"
+    f = old["perch_file"]; danum = [i for i, e in enumerate(ex) if e["set"] == "danum" and e["kind"] != "test"]; tr = np.flatnonzero(np.isin(f, danum)); w = 1 / np.bincount(f, minlength=len(ex))[f[tr]]
+    m = make_pipeline(StandardScaler(), LogisticRegression(C=.05, max_iter=3000, class_weight="balanced")).fit(old["perch_E"][tr].astype(float), [ex[i]["kind"] == "gibbon.female" for i in f[tr]], logisticregression__sample_weight=w / w.mean()); shown = {}
+    for n, v in (("taught", m.decision_function(z["perch_E"].astype(float))), ("Hylobates funereus", z["perch_own"][:, 0]), ("Hylobates muelleri", z["perch_own"][:, 1])):
+        q = np.full(len(info), -np.inf); np.maximum.at(q, clip, v); o = (-q[dan]).argsort(kind="stable"); ok = np.flatnonzero(y[dan][o].cumsum() / np.arange(1, len(o) + 1) >= .9); shown[n] = q >= np.sort(q[dan])[::-1][ok[-1]]
+    second = np.array([0 if d else float(i["name"].rsplit("_", 1)[1][:-4]) for i, d in zip(info, dan)]); other = np.flatnonzero(~dan & ~y); far = np.array([min([abs(second[i] - second[j]) for j in np.flatnonzero(~dan & y & (rec == rec[i]))] or [np.inf]) for i in other]); s = shown["taught"][other]
+    out = {"clips without a marked call": len(other), "shown": {n: int(v[other].sum()) for n, v in shown.items()}, "shown by all three": int(np.all([v[other] for v in shown.values()], 0).sum()), "up to 2 minutes from a marked call": {"clips": int((far <= 120).sum()), "shown": int(s[far <= 120].sum())}, "farther away, or in a recording without one": {"clips": int((far > 120).sum()), "shown": int(s[far > 120].sum())}}
+    n, forest = np.bincount(clip, minlength=len(info)).astype(float), np.where(dan, "Danum", "Maliau"); out["AUC of the length of a clip alone"] = {f"{a}, {p}": round(auc(n[forest == p], (kind == a)[forest == p]), 2) for p in ("Danum", "Maliau") for a in ("gibbon", "helmeted hornbill", "rhinoceros hornbill") if ((kind == a) & (forest == p)).sum() >= 10}
+    (ROOT / "results/next_forest_wrong.json").write_text(json.dumps(out, indent=1), encoding="utf8"); print(json.dumps(out, indent=1))
+
+
+if __name__ == "__main__": {"embed": embed, "score": score, "answers": answers, "wrong": wrong}[sys.argv[1]]()

@@ -1,0 +1,153 @@
+{
+ "recordings a user could answer in": [
+  "M10_20190823_064004",
+  "M10_20190824_060003",
+  "M11_20190823_060003",
+  "M11_20190825_064003"
+ ],
+ "draws": 50,
+ "1 answers of each kind": {
+  "without the answers": {
+   "AUC": {
+    "mean": 0.895,
+    "middle 90% of draws": [
+     0.87,
+     0.903
+    ]
+   },
+   "calls found": {
+    "mean": 0.937,
+    "middle 90% of draws": [
+     0.904,
+     0.958
+    ]
+   },
+   "other clips shown": {
+    "mean": 0.318,
+    "middle 90% of draws": [
+     0.298,
+     0.337
+    ]
+   }
+  },
+  "with the answers": {
+   "AUC": {
+    "mean": 0.896,
+    "middle 90% of draws": [
+     0.87,
+     0.918
+    ]
+   },
+   "calls found": {
+    "mean": 0.919,
+    "middle 90% of draws": [
+     0.83,
+     0.958
+    ]
+   },
+   "other clips shown": {
+    "mean": 0.316,
+    "middle 90% of draws": [
+     0.208,
+     0.39
+    ]
+   }
+  }
+ },
+ "3 answers of each kind": {
+  "without the answers": {
+   "AUC": {
+    "mean": 0.89,
+    "middle 90% of draws": [
+     0.87,
+     0.903
+    ]
+   },
+   "calls found": {
+    "mean": 0.93,
+    "middle 90% of draws": [
+     0.904,
+     0.958
+    ]
+   },
+   "other clips shown": {
+    "mean": 0.317,
+    "middle 90% of draws": [
+     0.298,
+     0.337
+    ]
+   }
+  },
+  "with the answers": {
+   "AUC": {
+    "mean": 0.893,
+    "middle 90% of draws": [
+     0.856,
+     0.925
+    ]
+   },
+   "calls found": {
+    "mean": 0.893,
+    "middle 90% of draws": [
+     0.816,
+     0.948
+    ]
+   },
+   "other clips shown": {
+    "mean": 0.27,
+    "middle 90% of draws": [
+     0.16,
+     0.373
+    ]
+   }
+  }
+ },
+ "5 answers of each kind": {
+  "without the answers": {
+   "AUC": {
+    "mean": 0.89,
+    "middle 90% of draws": [
+     0.87,
+     0.903
+    ]
+   },
+   "calls found": {
+    "mean": 0.929,
+    "middle 90% of draws": [
+     0.904,
+     0.958
+    ]
+   },
+   "other clips shown": {
+    "mean": 0.318,
+    "middle 90% of draws": [
+     0.298,
+     0.337
+    ]
+   }
+  },
+  "with the answers": {
+   "AUC": {
+    "mean": 0.886,
+    "middle 90% of draws": [
+     0.837,
+     0.921
+    ]
+   },
+   "calls found": {
+    "mean": 0.875,
+    "middle 90% of draws": [
+     0.722,
+     0.953
+    ]
+   },
+   "other clips shown": {
+    "mean": 0.27,
+    "middle 90% of draws": [
+     0.155,
+     0.38
+    ]
+   }
+  }
+ }
+}
