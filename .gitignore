@@ -51,3 +51,6 @@ results/*
 !results/final_listen.json
 !results/jambi_rivals_bat.json
 !results/more_vietnam.json
+!results/other_animals.json
+!results/gibbon_names_perch.json
+!results/gibbon_names_birdnet.json

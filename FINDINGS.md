@@ -636,36 +636,70 @@ After Test 17 the natural step: multiply Listen's probabilities with a rule for 
 
 ## Test 25: does a bigger library help at new places? (30 December 2026, rules in [PROTOCOL_BETTER.md](PROTOCOL_BETTER.md); `tools/fetch_more_vietnam.py`, `tools/more_vietnam.py`) No gain seen overall
 
-In October our script had kept only recordings that ChiroVox lists with 384 or 500 kHz. This test goes back for the others from Vietnam. 712 of them have a sure name, 650 of those may be downloaded, and for **421** the recording speed is sure (Vu Dinh Thong 225, Neil M. Furey 157, Dai Fukui 33, Vuong Tan Tu 6). The rest stayed out, as the rules say: for their recordist and detector the bats with a constant tone did not land close enough to their known tone, or there was none to check it with. 416 are used, of 51 species, 30 of them new to the library.
+In October our script had kept only recordings that ChiroVox lists with 384 or 500 kHz. This test goes back for the others from Vietnam. 712 of them have a sure name, 650 of those may be downloaded, and for **421** the recording speed is sure (Vu Dinh Thong 225, Neil M. Furey 157, Dai Fukui 33, Vuong Tan Tu 6). Of the other 229, 10 could not be opened. 219 stayed out, as the rules say: for their recordist and detector the bats with a constant tone were not close enough to their known tone, or there was none to check it with. 416 are used, of 51 species, 30 of them new to the library.
 
 **Question 1: do they help?** The 488 test recordings of Test 18, each place once, the recipe of Listen 0.6.0. (Alone, the old library gets 44.3% here and 45.1% in Test 18, because here one place at a time is kept out, there several together, five times over.)
 
 | | Old library | With the added ones | Difference | 95% over recordings | over places |
 |---|---|---|---|---|---|
-| Species | 44.3% | 47.3% | +3.1 | -0.2 to +6.4 | -3.1 to +11.7 |
-| Genus | 80.9% | 80.7% | -0.2 | -2.3 to +2.0 | -2.3 to +2.7 |
+| Species | 44.3% | 47.5% | +3.3 | 0.0 to +6.8 | -3.0 to +11.5 |
+| Genus | 80.9% | 80.9% | 0.0 | -2.0 to +2.3 | -1.9 to +2.5 |
 | Right one among three | 75.2% | 76.0% | +0.8 | -2.3 to +3.9 | -6.8 to +11.5 |
 
-**No gain by our rule.** The species score rises by the 3 points that were asked for, but the interval over places includes zero. With only as many recordings of each species as before (the control) the difference is +0.6 points.
+**No gain by our rule.** The species score rises by the 3 points that were asked for, but the interval over places includes zero. With only as many recordings of each species as before (the control) the difference is +0.7 points.
 
-**Seen afterwards**, so an observation and not a test: all the added recordings are from Vietnam, and that is where they help.
+**Seen afterwards**, so an observation and not a test: all the added recordings are from Vietnam, and so is the gain.
 
 | Test places in | Recordings | Places | Old library | With the added ones | Difference | 95% over places |
 |---|---|---|---|---|---|---|
-| Vietnam | 259 | 6 | 51.4% | 60.2% | +8.9 | +0.0 to +17.1 |
-| Malaysia | 206 | 6 | 37.9% | 33.0% | -4.9 | -9.7 to -1.4 |
-| Indonesia | 23 | 3 | 21.7% | 30.4% | +8.7 | +0.0 to +11.1 |
+| Vietnam | 259 | 6 | 51.4% | 61.0% | +9.7 | +0.4 to +17.6 |
+| Malaysia | 206 | 6 | 37.9% | 33.5% | -4.4 | -9.9 to -1.4 |
+| Indonesia | 23 | 3 | 21.7% | 21.7% | 0.0 | -11.1 to +9.1 |
 
-The largest step (41% to 63%) is at the places of one expedition in Hoa Binh Province in 2023 (86 recordings). We checked it for a leak: the nearest added recording of the same species is more than 40 km away in 97% of the cases, never closer than 9 km, and at least four years older. In Malaysia the added recordings hurt: more species to choose from, and none of them recorded there.
+Most of it comes from one expedition in Hoa Binh Province in 2023: 19 of the 25 additional right answers in Vietnam (its 86 recordings go from 41% to 63%). At three of the other five places nothing changed. We checked the expedition for a leak: 80 of the 86 have an added recording of the same species. For 77 of them the nearest one is more than 40 km away, it is never closer than 9 km, and it is at least four years older. In Malaysia the added recordings hurt: more species to choose from, and none of them recorded there.
 
-**Question 2: what to expect at a new place now.** Every place, old and added, is the new one once: 899 recordings, 52 places. **56% species** (48-66 over places), 88% genus (84-92), 80% right among three (76-85). **This is not a step from 45 to 56%.** The test itself has changed: three quarters of it is now from Vietnam, where the library is big.
+**Question 2: what to expect at a new place now.** Every place, old and added, is the new one once: 899 recordings, 44 places. **54% species** (45-64 over places), 87% genus (83-91), 79% right among three (75-84). **This is not a step from 45 to 54%.** The test itself has changed: three quarters of it is now from Vietnam, where the library is big, and the added recordings come from four people with one kind of detector each, so library and test often share both.
 
-| New places in | Recordings | Places | Species | Right species | Right genus | Right among three |
+| New places in (split afterwards) | Recordings | Places | Species | Right species | Right genus | Right among three |
 |---|---|---|---|---|---|---|
-| Vietnam | 670 | 42 | 40 | 63% (53-72) | 92% (89-94) | 83% (78-89) |
-| Malaysia and Indonesia | 229 | 10 | 22 | 36% (29-41) | 78% (61-87) | 71% (54-77) |
+| Vietnam | 670 | 35 | 40 | 61% (51-71) | 90% (87-93) | 82% (78-88) |
+| Malaysia and Indonesia | 229 | 9 | 22 | 32% (23-38) | 77% (62-86) | 68% (52-73) |
 
-**What follows.** A library seems to help where it comes from. 416 recordings from Vietnam do less for a place in Borneo than three named recordings from the place itself (Test 21). Listen stays as it is. So build your library from the region you work in.
+A first run of Question 2 told places apart by their coordinates alone and not, as in Test 18, by name as well. One expedition then counted as four places, and the result was 56%. This was found and corrected before anything was published.
+
+**What follows.** A library seems to help where it comes from. 416 recordings from Vietnam do less for a place in Borneo than three named recordings of each species from the place itself (Test 21). Listen stays as it is. So build your library from the region you work in.
+
+## Test 26: a handful of examples, and then another animal? (30 December 2026, rules in [PROTOCOL_ANIMALS.md](PROTOCOL_ANIMALS.md); `tools/other_animals.py`, `tools/gibbon_names.py`) Works for all four animals, does not pass our rule
+
+WildWard is for every animal, and so far only bats were tested. This is the first look at others. Somebody has a few example clips of an animal. Can the approach of Listen, a ready sound model with a small classifier on top, find that animal in long recordings it has never heard? The data are two open sets from forests of the region, both CC BY 4.0: Danum Valley in Sabah ([Clink and Ahmad 2024](https://zenodo.org/records/10790619)) and Tangkoko in Sulawesi ([Clink and Tasirin 2026](https://zenodo.org/records/18483496)). The example clips come from other recorders and other days than the test recordings; we checked that in the file names.
+
+**Taught with a few examples, on the numbers of Perch 2.0.** Average precision: 1 is perfect, chance is 0.04 to 0.07.
+
+| Animal | Marked calls in the test | 1 example | 3 examples | 10 examples | Calls found with 10 | Shown wrongly per hour |
+|---|---|---|---|---|---|---|
+| Bornean gibbon, female | 23 in 2 hours | 0.82 | 0.84 | **0.86** | 87% | 2.5 |
+| Helmeted hornbill | 5 in 2 hours | 0.60 | 0.80 | **0.89** | 5 of 5 | 4.0 |
+| Rhinoceros hornbill | 7 in 2 hours | 0.78 | 0.77 | **0.79** | 5 of 7 | 0.5 |
+| Tarsier, duets | 31 in 6 hours | 0.78 | 0.85 | **0.85** | 84% | 3.0 |
+
+The last two columns stand at the threshold where 90% of the pieces shown are right. It is read from the test itself, so it shows what is possible, not what a user would get.
+
+**Against the rivals** (average precision; taught means with ten examples)
+
+| Animal | Perch 2.0, taught | Perch, its own class | BirdNET 3.0, taught | BirdNET, its own class | Plain spectrum, taught |
+|---|---|---|---|---|---|
+| Bornean gibbon, female | **0.86** | 0.29 | 0.38 | 0.24 | 0.35 |
+| Helmeted hornbill | **0.89** | 0.44 | 0.92 | 0.93 | 0.69 |
+| Rhinoceros hornbill | **0.79** | 0.79 | 0.29 | 0.83 | 0.42 |
+| Tarsier, duets | **0.85** | 0.87 | 0.85 | has none | 0.50 |
+
+**It does not pass.** The first half of the rule holds: with ten examples the average precision is at least 0.7 and at least 70% of the calls are found, for all four animals. The second half does not: it had to beat both rivals for three of them. It beats the plain spectrum for all four, but the ready-made classes only for the gibbon. For the hornbills and the tarsier one of the two big models already has a class that is as good or better.
+
+**Seen afterwards: the name matters.** Both models list the gibbon of Sabah under its present name, *Hylobates funereus*, and under that name they hardly find it (0.29 and 0.24). Under the older and wider name *Hylobates muelleri* Perch reaches 0.70, BirdNET 0.29. Nobody who picks the right name from the list would know that. Ten examples (0.86) need no name.
+
+**What follows.** Where a big model knows the animal, use its ready-made class, and check it on your own recordings. Where it doesn't, a few clips go a long way, and Perch is the better base for that: on the numbers of BirdNET the same teaching fails for the gibbon and the rhinoceros hornbill.
+
+**Limits.** Two places, two sets by the same group, few calls (5 and 7 for the hornbills). Examples and test come from the same forests and the same kind of recorder. The Danum set holds only ten clips of each animal, so with ten examples there is just one draw. This shows that the idea is worth following. It does not show how good it is somewhere new.
 
 ## The finished program: WildWard Listen 0.6.0 (30 December 2026, `tools/measure_library.py`, `tools/final_listen.py`)
 

@@ -1,0 +1,524 @@
+{
+ "gibbon": {
+  "pieces": 1430,
+  "with the animal": 77,
+  "calls": 23,
+  "hours": 2.0,
+  "chance": 0.054,
+  "perch, its own class": {
+   "average precision": 0.29,
+   "calls found": 0.0,
+   "wrong per hour": 0.0
+  },
+  "perch, 1 examples": {
+   "average precision": 0.818,
+   "worst and best draw": [
+    0.675,
+    0.864
+   ],
+   "calls found": 0.77,
+   "wrong per hour": 2.3
+  },
+  "perch, 3 examples": {
+   "average precision": 0.838,
+   "worst and best draw": [
+    0.762,
+    0.878
+   ],
+   "calls found": 0.813,
+   "wrong per hour": 2.35
+  },
+  "perch, 5 examples": {
+   "average precision": 0.861,
+   "worst and best draw": [
+    0.841,
+    0.879
+   ],
+   "calls found": 0.837,
+   "wrong per hour": 2.52
+  },
+  "perch, 10 examples": {
+   "average precision": 0.858,
+   "worst and best draw": [
+    0.858,
+    0.858
+   ],
+   "calls found": 0.87,
+   "wrong per hour": 2.5
+  },
+  "birdnet, its own class": {
+   "average precision": 0.243,
+   "calls found": 0.0,
+   "wrong per hour": 0.0
+  },
+  "birdnet, 1 examples": {
+   "average precision": 0.389,
+   "worst and best draw": [
+    0.148,
+    0.645
+   ],
+   "calls found": 0.113,
+   "wrong per hour": 0.15
+  },
+  "birdnet, 3 examples": {
+   "average precision": 0.29,
+   "worst and best draw": [
+    0.12,
+    0.653
+   ],
+   "calls found": 0.093,
+   "wrong per hour": 0.17
+  },
+  "birdnet, 5 examples": {
+   "average precision": 0.344,
+   "worst and best draw": [
+    0.132,
+    0.616
+   ],
+   "calls found": 0.05,
+   "wrong per hour": 0.05
+  },
+  "birdnet, 10 examples": {
+   "average precision": 0.378,
+   "worst and best draw": [
+    0.378,
+    0.378
+   ],
+   "calls found": 0.0,
+   "wrong per hour": 0.0
+  },
+  "bands, 1 examples": {
+   "average precision": 0.241,
+   "worst and best draw": [
+    0.127,
+    0.502
+   ],
+   "calls found": 0.007,
+   "wrong per hour": 0.0
+  },
+  "bands, 3 examples": {
+   "average precision": 0.324,
+   "worst and best draw": [
+    0.172,
+    0.46
+   ],
+   "calls found": 0.011,
+   "wrong per hour": 0.0
+  },
+  "bands, 5 examples": {
+   "average precision": 0.343,
+   "worst and best draw": [
+    0.27,
+    0.407
+   ],
+   "calls found": 0.011,
+   "wrong per hour": 0.0
+  },
+  "bands, 10 examples": {
+   "average precision": 0.353,
+   "worst and best draw": [
+    0.353,
+    0.353
+   ],
+   "calls found": 0.0,
+   "wrong per hour": 0.0
+  }
+ },
+ "helmeted hornbill": {
+  "pieces": 1437,
+  "with the animal": 102,
+  "calls": 5,
+  "hours": 2.0,
+  "chance": 0.071,
+  "perch, its own class": {
+   "average precision": 0.439,
+   "calls found": 0.0,
+   "wrong per hour": 0.0
+  },
+  "perch, 1 examples": {
+   "average precision": 0.596,
+   "worst and best draw": [
+    0.363,
+    0.825
+   ],
+   "calls found": 0.78,
+   "wrong per hour": 1.27
+  },
+  "perch, 3 examples": {
+   "average precision": 0.8,
+   "worst and best draw": [
+    0.598,
+    0.916
+   ],
+   "calls found": 0.95,
+   "wrong per hour": 3.15
+  },
+  "perch, 5 examples": {
+   "average precision": 0.85,
+   "worst and best draw": [
+    0.759,
+    0.922
+   ],
+   "calls found": 1.0,
+   "wrong per hour": 3.55
+  },
+  "perch, 10 examples": {
+   "average precision": 0.894,
+   "worst and best draw": [
+    0.894,
+    0.894
+   ],
+   "calls found": 1.0,
+   "wrong per hour": 4.0
+  },
+  "birdnet, its own class": {
+   "average precision": 0.934,
+   "calls found": 1.0,
+   "wrong per hour": 4.5
+  },
+  "birdnet, 1 examples": {
+   "average precision": 0.565,
+   "worst and best draw": [
+    0.218,
+    0.904
+   ],
+   "calls found": 0.4,
+   "wrong per hour": 0.87
+  },
+  "birdnet, 3 examples": {
+   "average precision": 0.617,
+   "worst and best draw": [
+    0.214,
+    0.917
+   ],
+   "calls found": 0.36,
+   "wrong per hour": 1.12
+  },
+  "birdnet, 5 examples": {
+   "average precision": 0.742,
+   "worst and best draw": [
+    0.263,
+    0.932
+   ],
+   "calls found": 0.51,
+   "wrong per hour": 1.82
+  },
+  "birdnet, 10 examples": {
+   "average precision": 0.923,
+   "worst and best draw": [
+    0.923,
+    0.923
+   ],
+   "calls found": 1.0,
+   "wrong per hour": 4.5
+  },
+  "bands, 1 examples": {
+   "average precision": 0.478,
+   "worst and best draw": [
+    0.162,
+    0.674
+   ],
+   "calls found": 0.6,
+   "wrong per hour": 0.97
+  },
+  "bands, 3 examples": {
+   "average precision": 0.595,
+   "worst and best draw": [
+    0.265,
+    0.724
+   ],
+   "calls found": 0.73,
+   "wrong per hour": 1.62
+  },
+  "bands, 5 examples": {
+   "average precision": 0.671,
+   "worst and best draw": [
+    0.577,
+    0.728
+   ],
+   "calls found": 0.85,
+   "wrong per hour": 1.97
+  },
+  "bands, 10 examples": {
+   "average precision": 0.686,
+   "worst and best draw": [
+    0.686,
+    0.686
+   ],
+   "calls found": 0.8,
+   "wrong per hour": 2.0
+  }
+ },
+ "rhinoceros hornbill": {
+  "pieces": 1438,
+  "with the animal": 55,
+  "calls": 7,
+  "hours": 2.0,
+  "chance": 0.038,
+  "perch, its own class": {
+   "average precision": 0.787,
+   "calls found": 1.0,
+   "wrong per hour": 1.5
+  },
+  "perch, 1 examples": {
+   "average precision": 0.783,
+   "worst and best draw": [
+    0.609,
+    0.828
+   ],
+   "calls found": 0.45,
+   "wrong per hour": 0.3
+  },
+  "perch, 3 examples": {
+   "average precision": 0.774,
+   "worst and best draw": [
+    0.698,
+    0.829
+   ],
+   "calls found": 0.536,
+   "wrong per hour": 0.22
+  },
+  "perch, 5 examples": {
+   "average precision": 0.784,
+   "worst and best draw": [
+    0.75,
+    0.806
+   ],
+   "calls found": 0.529,
+   "wrong per hour": 0.22
+  },
+  "perch, 10 examples": {
+   "average precision": 0.788,
+   "worst and best draw": [
+    0.788,
+    0.788
+   ],
+   "calls found": 0.714,
+   "wrong per hour": 0.5
+  },
+  "birdnet, its own class": {
+   "average precision": 0.828,
+   "calls found": 1.0,
+   "wrong per hour": 1.5
+  },
+  "birdnet, 1 examples": {
+   "average precision": 0.628,
+   "worst and best draw": [
+    0.295,
+    0.926
+   ],
+   "calls found": 0.343,
+   "wrong per hour": 0.67
+  },
+  "birdnet, 3 examples": {
+   "average precision": 0.645,
+   "worst and best draw": [
+    0.236,
+    0.891
+   ],
+   "calls found": 0.421,
+   "wrong per hour": 0.7
+  },
+  "birdnet, 5 examples": {
+   "average precision": 0.668,
+   "worst and best draw": [
+    0.223,
+    0.893
+   ],
+   "calls found": 0.579,
+   "wrong per hour": 1.07
+  },
+  "birdnet, 10 examples": {
+   "average precision": 0.29,
+   "worst and best draw": [
+    0.29,
+    0.29
+   ],
+   "calls found": 0.0,
+   "wrong per hour": 0.0
+  },
+  "bands, 1 examples": {
+   "average precision": 0.484,
+   "worst and best draw": [
+    0.039,
+    0.668
+   ],
+   "calls found": 0.443,
+   "wrong per hour": 0.57
+  },
+  "bands, 3 examples": {
+   "average precision": 0.466,
+   "worst and best draw": [
+    0.196,
+    0.746
+   ],
+   "calls found": 0.543,
+   "wrong per hour": 0.6
+  },
+  "bands, 5 examples": {
+   "average precision": 0.425,
+   "worst and best draw": [
+    0.192,
+    0.566
+   ],
+   "calls found": 0.464,
+   "wrong per hour": 0.3
+  },
+  "bands, 10 examples": {
+   "average precision": 0.419,
+   "worst and best draw": [
+    0.419,
+    0.419
+   ],
+   "calls found": 0.571,
+   "wrong per hour": 0.5
+  }
+ },
+ "tarsier": {
+  "pieces": 4306,
+  "with the animal": 235,
+  "calls": 31,
+  "hours": 6.0,
+  "chance": 0.055,
+  "perch, its own class": {
+   "average precision": 0.874,
+   "calls found": 0.839,
+   "wrong per hour": 3.0
+  },
+  "perch, 1 examples": {
+   "average precision": 0.782,
+   "worst and best draw": [
+    0.205,
+    0.887
+   ],
+   "calls found": 0.671,
+   "wrong per hour": 2.54
+  },
+  "perch, 3 examples": {
+   "average precision": 0.854,
+   "worst and best draw": [
+    0.713,
+    0.898
+   ],
+   "calls found": 0.821,
+   "wrong per hour": 3.05
+  },
+  "perch, 5 examples": {
+   "average precision": 0.849,
+   "worst and best draw": [
+    0.705,
+    0.901
+   ],
+   "calls found": 0.806,
+   "wrong per hour": 2.97
+  },
+  "perch, 10 examples": {
+   "average precision": 0.852,
+   "worst and best draw": [
+    0.791,
+    0.896
+   ],
+   "calls found": 0.839,
+   "wrong per hour": 3.02
+  },
+  "perch, 30 examples": {
+   "average precision": 0.879,
+   "worst and best draw": [
+    0.879,
+    0.879
+   ],
+   "calls found": 0.871,
+   "wrong per hour": 3.17
+  },
+  "birdnet, 1 examples": {
+   "average precision": 0.798,
+   "worst and best draw": [
+    0.606,
+    0.865
+   ],
+   "calls found": 0.7,
+   "wrong per hour": 2.68
+  },
+  "birdnet, 3 examples": {
+   "average precision": 0.842,
+   "worst and best draw": [
+    0.801,
+    0.867
+   ],
+   "calls found": 0.811,
+   "wrong per hour": 3.17
+  },
+  "birdnet, 5 examples": {
+   "average precision": 0.847,
+   "worst and best draw": [
+    0.804,
+    0.876
+   ],
+   "calls found": 0.852,
+   "wrong per hour": 3.18
+  },
+  "birdnet, 10 examples": {
+   "average precision": 0.848,
+   "worst and best draw": [
+    0.827,
+    0.873
+   ],
+   "calls found": 0.868,
+   "wrong per hour": 3.29
+  },
+  "birdnet, 30 examples": {
+   "average precision": 0.859,
+   "worst and best draw": [
+    0.859,
+    0.859
+   ],
+   "calls found": 0.871,
+   "wrong per hour": 3.33
+  },
+  "bands, 1 examples": {
+   "average precision": 0.338,
+   "worst and best draw": [
+    0.055,
+    0.626
+   ],
+   "calls found": 0.208,
+   "wrong per hour": 0.67
+  },
+  "bands, 3 examples": {
+   "average precision": 0.443,
+   "worst and best draw": [
+    0.295,
+    0.652
+   ],
+   "calls found": 0.292,
+   "wrong per hour": 0.91
+  },
+  "bands, 5 examples": {
+   "average precision": 0.486,
+   "worst and best draw": [
+    0.176,
+    0.659
+   ],
+   "calls found": 0.316,
+   "wrong per hour": 0.97
+  },
+  "bands, 10 examples": {
+   "average precision": 0.503,
+   "worst and best draw": [
+    0.285,
+    0.621
+   ],
+   "calls found": 0.302,
+   "wrong per hour": 0.96
+  },
+  "bands, 30 examples": {
+   "average precision": 0.6,
+   "worst and best draw": [
+    0.6,
+    0.6
+   ],
+   "calls found": 0.323,
+   "wrong per hour": 1.0
+  }
+ }
+}

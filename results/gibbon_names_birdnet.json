@@ -1,0 +1,54 @@
+{
+ "pieces": 1430,
+ "with a female gibbon": 77,
+ "Hoolock hoolock": {
+  "average precision": 0.184,
+  "calls found": 0.0,
+  "wrong per hour": 0.0
+ },
+ "Hylobates agilis": {
+  "average precision": 0.238,
+  "calls found": 0.0,
+  "wrong per hour": 0.0
+ },
+ "Hylobates funereus": {
+  "average precision": 0.243,
+  "calls found": 0.0,
+  "wrong per hour": 0.0
+ },
+ "Hylobates pileatus": {
+  "average precision": 0.569,
+  "calls found": 0.652,
+  "wrong per hour": 1.0
+ },
+ "Hylobates lar": {
+  "average precision": 0.246,
+  "calls found": 0.0,
+  "wrong per hour": 0.0
+ },
+ "Hylobates moloch": {
+  "average precision": 0.374,
+  "calls found": 0.087,
+  "wrong per hour": 0.0
+ },
+ "Hylobates muelleri": {
+  "average precision": 0.289,
+  "calls found": 0.0,
+  "wrong per hour": 0.0
+ },
+ "Nomascus gabriellae": {
+  "average precision": 0.242,
+  "calls found": 0.0,
+  "wrong per hour": 0.0
+ },
+ "Symphalangus syndactylus": {
+  "average precision": 0.096,
+  "calls found": 0.0,
+  "wrong per hour": 0.0
+ },
+ "the best of all gibbon names": {
+  "average precision": 0.305,
+  "calls found": 0.043,
+  "wrong per hour": 0.0
+ }
+}

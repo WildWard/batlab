@@ -64,7 +64,7 @@ def table():
     z = np.load(W / "more_vietnam.npz"); m = {q["uid"]: q for q in json.loads((NEW / "manifest.json").read_text(encoding="utf8"))}; pos = lambda u: (float(raw[u]["latitude"]), float(raw[u]["longitude"]))
     keep = [i for i, u in enumerate(z["uid"]) if str(raw[str(u)]["latitude"]).strip() and str(raw[str(u)]["longitude"]).strip()]
     np.savez_compressed(W / "more_table.npz", E=np.vstack([E, z["E"][keep]]).astype(np.float32), F=np.vstack([F["F"].astype(float), z["F"][keep]]), y=np.array(list(y) + [m[str(z["uid"][i])]["taxon"] for i in keep]), old=np.r_[np.ones(len(y), bool), np.zeros(len(keep), bool)],
-                        place=np.array(list(place) + [""] * len(keep)), pos=np.array([pos(str(u)) for u in uid] + [pos(str(z["uid"][i])) for i in keep]), day=np.array(list(day) + [m[str(z["uid"][i])]["date"] for i in keep]), who=np.array([""] * len(y) + [m[str(z["uid"][i])]["recorded_by"] for i in keep])); print(len(y), "old", len(keep), "added")
+                        place=np.array(list(place) + ["Vietnam/" + m[str(z["uid"][i])]["locality"].strip() for i in keep]), pos=np.array([pos(str(u)) for u in uid] + [pos(str(z["uid"][i])) for i in keep]), day=np.array(list(day) + [m[str(z["uid"][i])]["date"] for i in keep]), who=np.array([""] * len(y) + [m[str(z["uid"][i])]["recorded_by"] for i in keep])); print(len(y), "old", len(keep), "added")
 
 
 def km(a, b):
@@ -73,12 +73,13 @@ def km(a, b):
 
 def data():
     z = np.load(W / "more_table.npz"); d = {k: z[k] for k in z.files}; rng = np.random.default_rng(25); y, pos, old = d["y"], d["pos"], d["old"]; n = len(y)
-    near = km(pos[:, None], pos[None]) <= 5; new = np.full(n, -1); c = 0                          # places over old and added recordings: chains of 5 km
+    near = km(pos[:, None], pos[None]) <= 5; new = np.full(n, -1); c = 0                          # places over old and added recordings, as in Test 18: chains of
+    name = d["place"]; join = near | (name[:, None] == name[None]) & (np.char.str_len(name) > len("Vietnam/"))[:, None] | (old & (name == "Vietnam/"))[:, None] & (old & (name == "Vietnam/"))[None]      # 5 km or of one name; the old recordings without a name are one place there
     for i in range(n):
         if new[i] < 0:
             todo = [i]; new[i] = c
             while todo:
-                j = todo.pop(); nb = np.flatnonzero(near[j] & (new < 0)); new[nb] = c; todo += nb.tolist()
+                j = todo.pop(); nb = np.flatnonzero(join[j] & (new < 0)); new[nb] = c; todo += nb.tolist()
             c += 1
     use = old.copy()                                                                               # at most 15 added recordings per species and place
     for s, p in sorted({(a, b) for a, b in zip(y[~old], new[~old])}): ix = np.flatnonzero(~old & (y == s) & (new == p)); use[rng.permutation(ix)[:CAP]] = True

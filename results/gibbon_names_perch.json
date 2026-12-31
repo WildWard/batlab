@@ -1,0 +1,79 @@
+{
+ "pieces": 1430,
+ "with a female gibbon": 77,
+ "Hoolock hoolock": {
+  "average precision": 0.243,
+  "calls found": 0.0,
+  "wrong per hour": 0.0
+ },
+ "Hoolock tianxing": {
+  "average precision": 0.113,
+  "calls found": 0.0,
+  "wrong per hour": 0.0
+ },
+ "Hylobates agilis": {
+  "average precision": 0.315,
+  "calls found": 0.0,
+  "wrong per hour": 0.0
+ },
+ "Hylobates funereus": {
+  "average precision": 0.29,
+  "calls found": 0.0,
+  "wrong per hour": 0.0
+ },
+ "Hylobates klossii": {
+  "average precision": 0.712,
+  "calls found": 0.826,
+  "wrong per hour": 2.0
+ },
+ "Hylobates lar": {
+  "average precision": 0.284,
+  "calls found": 0.043,
+  "wrong per hour": 0.0
+ },
+ "Hylobates moloch": {
+  "average precision": 0.387,
+  "calls found": 0.0,
+  "wrong per hour": 0.0
+ },
+ "Hylobates muelleri": {
+  "average precision": 0.703,
+  "calls found": 0.783,
+  "wrong per hour": 2.0
+ },
+ "Hylobates pileatus": {
+  "average precision": 0.203,
+  "calls found": 0.0,
+  "wrong per hour": 0.0
+ },
+ "Nomascus annamensis": {
+  "average precision": 0.055,
+  "calls found": 0.0,
+  "wrong per hour": 0.0
+ },
+ "Nomascus concolor": {
+  "average precision": 0.382,
+  "calls found": 0.0,
+  "wrong per hour": 0.0
+ },
+ "Nomascus gabriellae": {
+  "average precision": 0.113,
+  "calls found": 0.0,
+  "wrong per hour": 0.0
+ },
+ "Nomascus leucogenys": {
+  "average precision": 0.415,
+  "calls found": 0.043,
+  "wrong per hour": 0.0
+ },
+ "Symphalangus syndactylus": {
+  "average precision": 0.071,
+  "calls found": 0.0,
+  "wrong per hour": 0.0
+ },
+ "the best of all gibbon names": {
+  "average precision": 0.29,
+  "calls found": 0.043,
+  "wrong per hour": 0.0
+ }
+}

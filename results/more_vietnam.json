@@ -51,25 +51,25 @@
   },
   "B": {
    "species": {
-    "value": 0.473,
+    "value": 0.475,
     "over recordings": [
-     0.43,
-     0.516
+     0.432,
+     0.518
     ],
     "over places": [
      0.364,
-     0.6
+     0.603
     ]
    },
    "genus": {
-    "value": 0.807,
+    "value": 0.809,
     "over recordings": [
-     0.773,
-     0.838
+     0.775,
+     0.84
     ],
     "over places": [
-     0.755,
-     0.86
+     0.757,
+     0.861
     ]
    },
    "among three": {
@@ -89,7 +89,7 @@
     "value": 0.449,
     "over recordings": [
      0.41,
-     0.49
+     0.491
     ],
     "over places": [
      0.381,
@@ -103,7 +103,7 @@
      0.841
     ],
     "over places": [
-     0.748,
+     0.749,
      0.873
     ]
    },
@@ -121,25 +121,25 @@
   },
   "B minus A": {
    "species": {
-    "value": 0.031,
+    "value": 0.033,
     "over recordings": [
-     -0.002,
-     0.064
+     0.0,
+     0.068
     ],
     "over places": [
-     -0.031,
-     0.117
+     -0.03,
+     0.115
     ]
    },
    "genus": {
-    "value": -0.002,
+    "value": 0.0,
     "over recordings": [
-     -0.023,
-     0.02
+     -0.02,
+     0.023
     ],
     "over places": [
-     -0.023,
-     0.027
+     -0.019,
+     0.025
     ]
    },
    "among three": {
@@ -156,10 +156,10 @@
   },
   "same number minus A": {
    "species": {
-    "value": 0.006,
+    "value": 0.007,
     "over recordings": [
      -0.017,
-     0.029
+     0.03
     ],
     "over places": [
      -0.011,
@@ -170,7 +170,7 @@
     "value": 0.0,
     "over recordings": [
      -0.016,
-     0.016
+     0.017
     ],
     "over places": [
      -0.015,
@@ -198,7 +198,7 @@
    "Indonesia/Kakenauwe Nature Reserve": [
     9,
     0.44,
-    0.56
+    0.33
    ],
    "Indonesia/Lapago Camp, Lambusango Wildlife Reserve": [
     11,
@@ -218,7 +218,7 @@
    "Malaysia/Gunung Mulu National Park": [
     131,
     0.36,
-    0.31
+    0.32
    ],
    "Malaysia/Moon Gate Forest": [
     19,
@@ -253,7 +253,7 @@
    "Vietnam/Ngoc Son Ngoc Luong NR": [
     37,
     0.7,
-    0.7
+    0.73
    ],
    "Vietnam/Phia Oac NR": [
     29,
@@ -263,64 +263,64 @@
    "Vietnam/Xuan Lien NR": [
     33,
     0.64,
-    0.76
+    0.79
    ]
   }
  },
  "question 2": {
   "recordings": 899,
   "species": {
-   "value": 0.564,
+   "value": 0.539,
    "over recordings": [
-    0.532,
-    0.595
+    0.507,
+    0.572
    ],
    "over places": [
-    0.479,
-    0.66
+    0.446,
+    0.642
    ]
   },
-  "places": 52,
+  "places": 44,
   "genus": {
-   "value": 0.882,
+   "value": 0.867,
    "over recordings": [
-    0.861,
-    0.903
+    0.844,
+    0.89
    ],
    "over places": [
-    0.844,
-    0.919
+    0.831,
+    0.908
    ]
   },
   "among three": {
-   "value": 0.803,
+   "value": 0.788,
    "over recordings": [
-    0.775,
-    0.829
+    0.759,
+    0.815
    ],
    "over places": [
-    0.761,
-    0.849
+    0.746,
+    0.836
    ]
   },
-  "old recordings only": 0.491,
-  "added recordings only": 0.672
+  "old recordings only": 0.448,
+  "added recordings only": 0.675
  },
  "seen afterwards, by country": {
   "Indonesia": {
    "recordings": 23,
    "places": 3,
    "A": 0.217,
-   "B": 0.304,
+   "B": 0.217,
    "B minus A": {
-    "value": 0.087,
+    "value": 0.0,
     "over recordings": [
-     0.0,
-     0.217
+     -0.13,
+     0.13
     ],
     "over places": [
-     0.0,
-     0.111
+     -0.111,
+     0.091
     ]
    }
   },
@@ -328,15 +328,15 @@
    "recordings": 206,
    "places": 6,
    "A": 0.379,
-   "B": 0.33,
+   "B": 0.335,
    "B minus A": {
-    "value": -0.049,
+    "value": -0.044,
     "over recordings": [
      -0.092,
-     -0.005
+     0.005
     ],
     "over places": [
-     -0.097,
+     -0.099,
      -0.014
     ]
    }
@@ -345,16 +345,16 @@
    "recordings": 259,
    "places": 6,
    "A": 0.514,
-   "B": 0.602,
+   "B": 0.61,
    "B minus A": {
-    "value": 0.089,
+    "value": 0.097,
     "over recordings": [
-     0.039,
-     0.139
+     0.046,
+     0.147
     ],
     "over places": [
-     0.0,
-     0.171
+     0.004,
+     0.176
     ]
    }
   }
@@ -362,77 +362,77 @@
  "question 2, by country": {
   "Vietnam": {
    "recordings": 670,
-   "places": 42,
+   "places": 35,
    "species": 40,
    "right species": {
-    "value": 0.634,
+    "value": 0.613,
     "over recordings": [
-     0.597,
-     0.67
+     0.575,
+     0.652
     ],
     "over places": [
-     0.526,
-     0.719
+     0.51,
+     0.707
     ]
    },
    "right genus": {
-    "value": 0.916,
+    "value": 0.899,
     "over recordings": [
-     0.894,
-     0.936
+     0.875,
+     0.919
     ],
     "over places": [
-     0.891,
-     0.944
+     0.872,
+     0.932
     ]
    },
    "right among three": {
-    "value": 0.834,
+    "value": 0.824,
     "over recordings": [
-     0.806,
-     0.861
+     0.794,
+     0.852
     ],
     "over places": [
-     0.785,
-     0.89
+     0.779,
+     0.883
     ]
    }
   },
   "Malaysia and Indonesia": {
    "recordings": 229,
-   "places": 10,
+   "places": 9,
    "species": 22,
    "right species": {
-    "value": 0.358,
+    "value": 0.323,
     "over recordings": [
-     0.297,
-     0.419
+     0.266,
+     0.384
     ],
     "over places": [
-     0.291,
-     0.414
+     0.227,
+     0.378
     ]
    },
    "right genus": {
-    "value": 0.782,
+    "value": 0.773,
     "over recordings": [
-     0.725,
-     0.834
+     0.716,
+     0.825
     ],
     "over places": [
-     0.606,
-     0.867
+     0.622,
+     0.862
     ]
    },
    "right among three": {
-    "value": 0.712,
+    "value": 0.681,
     "over recordings": [
-     0.651,
-     0.769
+     0.62,
+     0.738
     ],
     "over places": [
-     0.544,
-     0.768
+     0.517,
+     0.733
     ]
    }
   }
