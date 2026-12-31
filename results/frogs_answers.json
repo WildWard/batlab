@@ -1,0 +1,2420 @@
+{
+ "all 29 frogs": {
+  "ten examples, Test 29": {
+   "pieces found": 0.625,
+   "average precision": 0.741,
+   "pass, of the 26 known": 17,
+   "pass, of the 3 unknown": 0
+  },
+  "picked by the program, 0 answers": {
+   "pieces found": 0.174,
+   "average precision": 0.427,
+   "pass, of the 26 known": 0,
+   "pass, of the 3 unknown": 0
+  },
+  "picked by the program, 10 answers": {
+   "pieces found": 0.27,
+   "average precision": 0.515,
+   "pass, of the 26 known": 1,
+   "pass, of the 3 unknown": 0
+  },
+  "picked by the program, 20 answers": {
+   "pieces found": 0.358,
+   "average precision": 0.583,
+   "pass, of the 26 known": 4,
+   "pass, of the 3 unknown": 0
+  },
+  "picked by the program, 50 answers": {
+   "pieces found": 0.505,
+   "average precision": 0.677,
+   "pass, of the 26 known": 11,
+   "pass, of the 3 unknown": 0
+  },
+  "picked by the program, 100 answers": {
+   "pieces found": 0.598,
+   "average precision": 0.734,
+   "pass, of the 26 known": 14,
+   "pass, of the 3 unknown": 1
+  },
+  "picked at random, 0 answers": {
+   "pieces found": 0.174,
+   "average precision": 0.427,
+   "pass, of the 26 known": 0,
+   "pass, of the 3 unknown": 0
+  },
+  "picked at random, 10 answers": {
+   "pieces found": 0.268,
+   "average precision": 0.511,
+   "pass, of the 26 known": 2,
+   "pass, of the 3 unknown": 0
+  },
+  "picked at random, 20 answers": {
+   "pieces found": 0.352,
+   "average precision": 0.56,
+   "pass, of the 26 known": 6,
+   "pass, of the 3 unknown": 0
+  },
+  "picked at random, 50 answers": {
+   "pieces found": 0.483,
+   "average precision": 0.643,
+   "pass, of the 26 known": 12,
+   "pass, of the 3 unknown": 0
+  },
+  "picked at random, 100 answers": {
+   "pieces found": 0.565,
+   "average precision": 0.696,
+   "pass, of the 26 known": 14,
+   "pass, of the 3 unknown": 0
+  },
+  "gain in pieces found over random, 10 answers": {
+   "mean": 0.002,
+   "95% over frogs": [
+    -0.028,
+    0.032
+   ]
+  },
+  "gain in pieces found over random, 20 answers": {
+   "mean": 0.006,
+   "95% over frogs": [
+    -0.037,
+    0.051
+   ]
+  },
+  "gain in pieces found over random, 50 answers": {
+   "mean": 0.022,
+   "95% over frogs": [
+    -0.031,
+    0.078
+   ]
+  },
+  "gain in pieces found over random, 100 answers": {
+   "mean": 0.033,
+   "95% over frogs": [
+    -0.018,
+    0.086
+   ]
+  }
+ },
+ "frogs": {
+  "Boana albomarginata": {
+   "in Perch's list": true,
+   "ten examples, Test 29": {
+    "average precision": 0.943,
+    "pieces found": 0.961,
+    "AUC inside the minutes": 0.956,
+    "pieces with the frog among them": 10.0,
+    "passes": true
+   },
+   "picked by the program, 0 answers": {
+    "average precision": 0.649,
+    "pieces found": 0.45,
+    "AUC inside the minutes": 0.882,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked by the program, 10 answers": {
+    "average precision": 0.709,
+    "pieces found": 0.486,
+    "AUC inside the minutes": 0.908,
+    "pieces with the frog among them": 10.2,
+    "passes": false
+   },
+   "picked by the program, 20 answers": {
+    "average precision": 0.814,
+    "pieces found": 0.664,
+    "AUC inside the minutes": 0.921,
+    "pieces with the frog among them": 18.9,
+    "passes": true
+   },
+   "picked by the program, 50 answers": {
+    "average precision": 0.871,
+    "pieces found": 0.766,
+    "AUC inside the minutes": 0.939,
+    "pieces with the frog among them": 46.5,
+    "passes": true
+   },
+   "picked by the program, 100 answers": {
+    "average precision": 0.907,
+    "pieces found": 0.866,
+    "AUC inside the minutes": 0.942,
+    "pieces with the frog among them": 89.2,
+    "passes": true
+   },
+   "picked at random, 0 answers": {
+    "average precision": 0.649,
+    "pieces found": 0.45,
+    "AUC inside the minutes": 0.882,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked at random, 10 answers": {
+    "average precision": 0.712,
+    "pieces found": 0.528,
+    "AUC inside the minutes": 0.902,
+    "pieces with the frog among them": 1.9,
+    "passes": true
+   },
+   "picked at random, 20 answers": {
+    "average precision": 0.829,
+    "pieces found": 0.681,
+    "AUC inside the minutes": 0.928,
+    "pieces with the frog among them": 3.1,
+    "passes": true
+   },
+   "picked at random, 50 answers": {
+    "average precision": 0.889,
+    "pieces found": 0.846,
+    "AUC inside the minutes": 0.941,
+    "pieces with the frog among them": 6.5,
+    "passes": true
+   },
+   "picked at random, 100 answers": {
+    "average precision": 0.925,
+    "pieces found": 0.895,
+    "AUC inside the minutes": 0.948,
+    "pieces with the frog among them": 10.9,
+    "passes": true
+   }
+  },
+  "Boana albopunctata": {
+   "in Perch's list": true,
+   "ten examples, Test 29": {
+    "average precision": 0.959,
+    "pieces found": 0.927,
+    "AUC inside the minutes": 0.96,
+    "pieces with the frog among them": 10.0,
+    "passes": true
+   },
+   "picked by the program, 0 answers": {
+    "average precision": 0.594,
+    "pieces found": 0.335,
+    "AUC inside the minutes": 0.715,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked by the program, 10 answers": {
+    "average precision": 0.72,
+    "pieces found": 0.486,
+    "AUC inside the minutes": 0.834,
+    "pieces with the frog among them": 8.8,
+    "passes": false
+   },
+   "picked by the program, 20 answers": {
+    "average precision": 0.745,
+    "pieces found": 0.532,
+    "AUC inside the minutes": 0.84,
+    "pieces with the frog among them": 18.6,
+    "passes": true
+   },
+   "picked by the program, 50 answers": {
+    "average precision": 0.834,
+    "pieces found": 0.696,
+    "AUC inside the minutes": 0.889,
+    "pieces with the frog among them": 47.1,
+    "passes": true
+   },
+   "picked by the program, 100 answers": {
+    "average precision": 0.876,
+    "pieces found": 0.77,
+    "AUC inside the minutes": 0.904,
+    "pieces with the frog among them": 94.5,
+    "passes": true
+   },
+   "picked at random, 0 answers": {
+    "average precision": 0.594,
+    "pieces found": 0.335,
+    "AUC inside the minutes": 0.715,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked at random, 10 answers": {
+    "average precision": 0.714,
+    "pieces found": 0.459,
+    "AUC inside the minutes": 0.784,
+    "pieces with the frog among them": 3.9,
+    "passes": false
+   },
+   "picked at random, 20 answers": {
+    "average precision": 0.811,
+    "pieces found": 0.631,
+    "AUC inside the minutes": 0.859,
+    "pieces with the frog among them": 7.0,
+    "passes": true
+   },
+   "picked at random, 50 answers": {
+    "average precision": 0.894,
+    "pieces found": 0.813,
+    "AUC inside the minutes": 0.906,
+    "pieces with the frog among them": 15.8,
+    "passes": true
+   },
+   "picked at random, 100 answers": {
+    "average precision": 0.923,
+    "pieces found": 0.87,
+    "AUC inside the minutes": 0.924,
+    "pieces with the frog among them": 31.4,
+    "passes": true
+   }
+  },
+  "Boana bischoffi": {
+   "in Perch's list": true,
+   "ten examples, Test 29": {
+    "average precision": 0.939,
+    "pieces found": 0.963,
+    "AUC inside the minutes": 0.779,
+    "pieces with the frog among them": 10.0,
+    "passes": true
+   },
+   "picked by the program, 0 answers": {
+    "average precision": 0.786,
+    "pieces found": 0.48,
+    "AUC inside the minutes": 0.558,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked by the program, 10 answers": {
+    "average precision": 0.801,
+    "pieces found": 0.505,
+    "AUC inside the minutes": 0.595,
+    "pieces with the frog among them": 10.4,
+    "passes": false
+   },
+   "picked by the program, 20 answers": {
+    "average precision": 0.829,
+    "pieces found": 0.618,
+    "AUC inside the minutes": 0.617,
+    "pieces with the frog among them": 19.7,
+    "passes": false
+   },
+   "picked by the program, 50 answers": {
+    "average precision": 0.866,
+    "pieces found": 0.762,
+    "AUC inside the minutes": 0.654,
+    "pieces with the frog among them": 48.4,
+    "passes": false
+   },
+   "picked by the program, 100 answers": {
+    "average precision": 0.889,
+    "pieces found": 0.814,
+    "AUC inside the minutes": 0.683,
+    "pieces with the frog among them": 96.5,
+    "passes": false
+   },
+   "picked at random, 0 answers": {
+    "average precision": 0.786,
+    "pieces found": 0.48,
+    "AUC inside the minutes": 0.558,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked at random, 10 answers": {
+    "average precision": 0.837,
+    "pieces found": 0.631,
+    "AUC inside the minutes": 0.646,
+    "pieces with the frog among them": 7.2,
+    "passes": false
+   },
+   "picked at random, 20 answers": {
+    "average precision": 0.86,
+    "pieces found": 0.785,
+    "AUC inside the minutes": 0.662,
+    "pieces with the frog among them": 13.5,
+    "passes": false
+   },
+   "picked at random, 50 answers": {
+    "average precision": 0.897,
+    "pieces found": 0.901,
+    "AUC inside the minutes": 0.693,
+    "pieces with the frog among them": 31.6,
+    "passes": false
+   },
+   "picked at random, 100 answers": {
+    "average precision": 0.92,
+    "pieces found": 0.95,
+    "AUC inside the minutes": 0.711,
+    "pieces with the frog among them": 63.0,
+    "passes": false
+   }
+  },
+  "Boana faber": {
+   "in Perch's list": true,
+   "ten examples, Test 29": {
+    "average precision": 0.951,
+    "pieces found": 0.948,
+    "AUC inside the minutes": 0.748,
+    "pieces with the frog among them": 10.0,
+    "passes": false
+   },
+   "picked by the program, 0 answers": {
+    "average precision": 0.616,
+    "pieces found": 0.319,
+    "AUC inside the minutes": 0.653,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked by the program, 10 answers": {
+    "average precision": 0.678,
+    "pieces found": 0.435,
+    "AUC inside the minutes": 0.686,
+    "pieces with the frog among them": 10.1,
+    "passes": false
+   },
+   "picked by the program, 20 answers": {
+    "average precision": 0.771,
+    "pieces found": 0.589,
+    "AUC inside the minutes": 0.678,
+    "pieces with the frog among them": 19.5,
+    "passes": false
+   },
+   "picked by the program, 50 answers": {
+    "average precision": 0.862,
+    "pieces found": 0.793,
+    "AUC inside the minutes": 0.688,
+    "pieces with the frog among them": 48.5,
+    "passes": false
+   },
+   "picked by the program, 100 answers": {
+    "average precision": 0.907,
+    "pieces found": 0.884,
+    "AUC inside the minutes": 0.728,
+    "pieces with the frog among them": 96.5,
+    "passes": false
+   },
+   "picked at random, 0 answers": {
+    "average precision": 0.616,
+    "pieces found": 0.319,
+    "AUC inside the minutes": 0.653,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked at random, 10 answers": {
+    "average precision": 0.788,
+    "pieces found": 0.601,
+    "AUC inside the minutes": 0.668,
+    "pieces with the frog among them": 3.4,
+    "passes": false
+   },
+   "picked at random, 20 answers": {
+    "average precision": 0.825,
+    "pieces found": 0.678,
+    "AUC inside the minutes": 0.688,
+    "pieces with the frog among them": 6.2,
+    "passes": false
+   },
+   "picked at random, 50 answers": {
+    "average precision": 0.908,
+    "pieces found": 0.86,
+    "AUC inside the minutes": 0.731,
+    "pieces with the frog among them": 13.3,
+    "passes": false
+   },
+   "picked at random, 100 answers": {
+    "average precision": 0.93,
+    "pieces found": 0.908,
+    "AUC inside the minutes": 0.739,
+    "pieces with the frog among them": 25.1,
+    "passes": false
+   }
+  },
+  "Boana leptolineata": {
+   "in Perch's list": false,
+   "ten examples, Test 29": {
+    "average precision": 0.293,
+    "pieces found": 0.062,
+    "AUC inside the minutes": 0.758,
+    "pieces with the frog among them": 10.0,
+    "passes": false
+   },
+   "picked by the program, 0 answers": {
+    "average precision": 0.11,
+    "pieces found": 0.013,
+    "AUC inside the minutes": 0.617,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked by the program, 10 answers": {
+    "average precision": 0.142,
+    "pieces found": 0.018,
+    "AUC inside the minutes": 0.675,
+    "pieces with the frog among them": 7.0,
+    "passes": false
+   },
+   "picked by the program, 20 answers": {
+    "average precision": 0.18,
+    "pieces found": 0.044,
+    "AUC inside the minutes": 0.71,
+    "pieces with the frog among them": 12.9,
+    "passes": false
+   },
+   "picked by the program, 50 answers": {
+    "average precision": 0.246,
+    "pieces found": 0.068,
+    "AUC inside the minutes": 0.742,
+    "pieces with the frog among them": 31.2,
+    "passes": false
+   },
+   "picked by the program, 100 answers": {
+    "average precision": 0.326,
+    "pieces found": 0.146,
+    "AUC inside the minutes": 0.761,
+    "pieces with the frog among them": 60.9,
+    "passes": false
+   },
+   "picked at random, 0 answers": {
+    "average precision": 0.11,
+    "pieces found": 0.013,
+    "AUC inside the minutes": 0.617,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked at random, 10 answers": {
+    "average precision": 0.153,
+    "pieces found": 0.021,
+    "AUC inside the minutes": 0.647,
+    "pieces with the frog among them": 1.8,
+    "passes": false
+   },
+   "picked at random, 20 answers": {
+    "average precision": 0.166,
+    "pieces found": 0.023,
+    "AUC inside the minutes": 0.67,
+    "pieces with the frog among them": 2.2,
+    "passes": false
+   },
+   "picked at random, 50 answers": {
+    "average precision": 0.188,
+    "pieces found": 0.019,
+    "AUC inside the minutes": 0.703,
+    "pieces with the frog among them": 4.2,
+    "passes": false
+   },
+   "picked at random, 100 answers": {
+    "average precision": 0.272,
+    "pieces found": 0.054,
+    "AUC inside the minutes": 0.747,
+    "pieces with the frog among them": 7.1,
+    "passes": false
+   }
+  },
+  "Boana lundii": {
+   "in Perch's list": true,
+   "ten examples, Test 29": {
+    "average precision": 0.863,
+    "pieces found": 0.692,
+    "AUC inside the minutes": 0.825,
+    "pieces with the frog among them": 10.0,
+    "passes": true
+   },
+   "picked by the program, 0 answers": {
+    "average precision": 0.447,
+    "pieces found": 0.142,
+    "AUC inside the minutes": 0.618,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked by the program, 10 answers": {
+    "average precision": 0.547,
+    "pieces found": 0.256,
+    "AUC inside the minutes": 0.686,
+    "pieces with the frog among them": 8.4,
+    "passes": false
+   },
+   "picked by the program, 20 answers": {
+    "average precision": 0.62,
+    "pieces found": 0.342,
+    "AUC inside the minutes": 0.721,
+    "pieces with the frog among them": 17.0,
+    "passes": false
+   },
+   "picked by the program, 50 answers": {
+    "average precision": 0.757,
+    "pieces found": 0.553,
+    "AUC inside the minutes": 0.774,
+    "pieces with the frog among them": 44.0,
+    "passes": true
+   },
+   "picked by the program, 100 answers": {
+    "average precision": 0.83,
+    "pieces found": 0.679,
+    "AUC inside the minutes": 0.802,
+    "pieces with the frog among them": 88.5,
+    "passes": true
+   },
+   "picked at random, 0 answers": {
+    "average precision": 0.447,
+    "pieces found": 0.142,
+    "AUC inside the minutes": 0.618,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked at random, 10 answers": {
+    "average precision": 0.582,
+    "pieces found": 0.281,
+    "AUC inside the minutes": 0.687,
+    "pieces with the frog among them": 2.8,
+    "passes": false
+   },
+   "picked at random, 20 answers": {
+    "average precision": 0.635,
+    "pieces found": 0.329,
+    "AUC inside the minutes": 0.693,
+    "pieces with the frog among them": 4.2,
+    "passes": false
+   },
+   "picked at random, 50 answers": {
+    "average precision": 0.791,
+    "pieces found": 0.582,
+    "AUC inside the minutes": 0.768,
+    "pieces with the frog among them": 8.4,
+    "passes": true
+   },
+   "picked at random, 100 answers": {
+    "average precision": 0.852,
+    "pieces found": 0.719,
+    "AUC inside the minutes": 0.794,
+    "pieces with the frog among them": 17.4,
+    "passes": true
+   }
+  },
+  "Boana prasina": {
+   "in Perch's list": true,
+   "ten examples, Test 29": {
+    "average precision": 0.489,
+    "pieces found": 0.309,
+    "AUC inside the minutes": 0.919,
+    "pieces with the frog among them": 10.0,
+    "passes": false
+   },
+   "picked by the program, 0 answers": {
+    "average precision": 0.135,
+    "pieces found": 0.042,
+    "AUC inside the minutes": 0.728,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked by the program, 10 answers": {
+    "average precision": 0.241,
+    "pieces found": 0.134,
+    "AUC inside the minutes": 0.786,
+    "pieces with the frog among them": 7.8,
+    "passes": false
+   },
+   "picked by the program, 20 answers": {
+    "average precision": 0.313,
+    "pieces found": 0.18,
+    "AUC inside the minutes": 0.801,
+    "pieces with the frog among them": 13.1,
+    "passes": false
+   },
+   "picked by the program, 50 answers": {
+    "average precision": 0.482,
+    "pieces found": 0.349,
+    "AUC inside the minutes": 0.855,
+    "pieces with the frog among them": 31.7,
+    "passes": false
+   },
+   "picked by the program, 100 answers": {
+    "average precision": 0.532,
+    "pieces found": 0.426,
+    "AUC inside the minutes": 0.864,
+    "pieces with the frog among them": 55.5,
+    "passes": false
+   },
+   "picked at random, 0 answers": {
+    "average precision": 0.135,
+    "pieces found": 0.042,
+    "AUC inside the minutes": 0.728,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked at random, 10 answers": {
+    "average precision": 0.137,
+    "pieces found": 0.033,
+    "AUC inside the minutes": 0.736,
+    "pieces with the frog among them": 1.4,
+    "passes": false
+   },
+   "picked at random, 20 answers": {
+    "average precision": 0.162,
+    "pieces found": 0.047,
+    "AUC inside the minutes": 0.784,
+    "pieces with the frog among them": 1.8,
+    "passes": false
+   },
+   "picked at random, 50 answers": {
+    "average precision": 0.216,
+    "pieces found": 0.083,
+    "AUC inside the minutes": 0.811,
+    "pieces with the frog among them": 2.2,
+    "passes": false
+   },
+   "picked at random, 100 answers": {
+    "average precision": 0.256,
+    "pieces found": 0.122,
+    "AUC inside the minutes": 0.813,
+    "pieces with the frog among them": 3.4,
+    "passes": false
+   }
+  },
+  "Boana raniceps": {
+   "in Perch's list": true,
+   "ten examples, Test 29": {
+    "average precision": 0.766,
+    "pieces found": 0.564,
+    "AUC inside the minutes": 0.793,
+    "pieces with the frog among them": 10.0,
+    "passes": true
+   },
+   "picked by the program, 0 answers": {
+    "average precision": 0.423,
+    "pieces found": 0.172,
+    "AUC inside the minutes": 0.715,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked by the program, 10 answers": {
+    "average precision": 0.495,
+    "pieces found": 0.27,
+    "AUC inside the minutes": 0.754,
+    "pieces with the frog among them": 8.8,
+    "passes": false
+   },
+   "picked by the program, 20 answers": {
+    "average precision": 0.578,
+    "pieces found": 0.337,
+    "AUC inside the minutes": 0.764,
+    "pieces with the frog among them": 16.4,
+    "passes": false
+   },
+   "picked by the program, 50 answers": {
+    "average precision": 0.658,
+    "pieces found": 0.416,
+    "AUC inside the minutes": 0.788,
+    "pieces with the frog among them": 41.4,
+    "passes": false
+   },
+   "picked by the program, 100 answers": {
+    "average precision": 0.704,
+    "pieces found": 0.472,
+    "AUC inside the minutes": 0.798,
+    "pieces with the frog among them": 82.4,
+    "passes": false
+   },
+   "picked at random, 0 answers": {
+    "average precision": 0.423,
+    "pieces found": 0.172,
+    "AUC inside the minutes": 0.715,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked at random, 10 answers": {
+    "average precision": 0.512,
+    "pieces found": 0.253,
+    "AUC inside the minutes": 0.726,
+    "pieces with the frog among them": 2.0,
+    "passes": false
+   },
+   "picked at random, 20 answers": {
+    "average precision": 0.583,
+    "pieces found": 0.293,
+    "AUC inside the minutes": 0.755,
+    "pieces with the frog among them": 3.0,
+    "passes": false
+   },
+   "picked at random, 50 answers": {
+    "average precision": 0.667,
+    "pieces found": 0.379,
+    "AUC inside the minutes": 0.777,
+    "pieces with the frog among them": 6.1,
+    "passes": false
+   },
+   "picked at random, 100 answers": {
+    "average precision": 0.711,
+    "pieces found": 0.493,
+    "AUC inside the minutes": 0.793,
+    "pieces with the frog among them": 10.2,
+    "passes": false
+   }
+  },
+  "Dendropsophus cruzi": {
+   "in Perch's list": true,
+   "ten examples, Test 29": {
+    "average precision": 0.204,
+    "pieces found": 0.039,
+    "AUC inside the minutes": 0.757,
+    "pieces with the frog among them": 10.0,
+    "passes": false
+   },
+   "picked by the program, 0 answers": {
+    "average precision": 0.091,
+    "pieces found": 0.003,
+    "AUC inside the minutes": 0.605,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked by the program, 10 answers": {
+    "average precision": 0.135,
+    "pieces found": 0.025,
+    "AUC inside the minutes": 0.71,
+    "pieces with the frog among them": 5.2,
+    "passes": false
+   },
+   "picked by the program, 20 answers": {
+    "average precision": 0.174,
+    "pieces found": 0.047,
+    "AUC inside the minutes": 0.73,
+    "pieces with the frog among them": 10.2,
+    "passes": false
+   },
+   "picked by the program, 50 answers": {
+    "average precision": 0.274,
+    "pieces found": 0.089,
+    "AUC inside the minutes": 0.798,
+    "pieces with the frog among them": 25.1,
+    "passes": false
+   },
+   "picked by the program, 100 answers": {
+    "average precision": 0.437,
+    "pieces found": 0.197,
+    "AUC inside the minutes": 0.871,
+    "pieces with the frog among them": 52.6,
+    "passes": false
+   },
+   "picked at random, 0 answers": {
+    "average precision": 0.091,
+    "pieces found": 0.003,
+    "AUC inside the minutes": 0.605,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked at random, 10 answers": {
+    "average precision": 0.116,
+    "pieces found": 0.008,
+    "AUC inside the minutes": 0.616,
+    "pieces with the frog among them": 1.4,
+    "passes": false
+   },
+   "picked at random, 20 answers": {
+    "average precision": 0.112,
+    "pieces found": 0.004,
+    "AUC inside the minutes": 0.628,
+    "pieces with the frog among them": 1.6,
+    "passes": false
+   },
+   "picked at random, 50 answers": {
+    "average precision": 0.135,
+    "pieces found": 0.01,
+    "AUC inside the minutes": 0.652,
+    "pieces with the frog among them": 3.0,
+    "passes": false
+   },
+   "picked at random, 100 answers": {
+    "average precision": 0.159,
+    "pieces found": 0.01,
+    "AUC inside the minutes": 0.702,
+    "pieces with the frog among them": 4.7,
+    "passes": false
+   }
+  },
+  "Dendropsophus minutus": {
+   "in Perch's list": true,
+   "ten examples, Test 29": {
+    "average precision": 0.979,
+    "pieces found": 0.976,
+    "AUC inside the minutes": 0.962,
+    "pieces with the frog among them": 10.0,
+    "passes": true
+   },
+   "picked by the program, 0 answers": {
+    "average precision": 0.612,
+    "pieces found": 0.179,
+    "AUC inside the minutes": 0.68,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked by the program, 10 answers": {
+    "average precision": 0.734,
+    "pieces found": 0.382,
+    "AUC inside the minutes": 0.801,
+    "pieces with the frog among them": 9.0,
+    "passes": false
+   },
+   "picked by the program, 20 answers": {
+    "average precision": 0.758,
+    "pieces found": 0.474,
+    "AUC inside the minutes": 0.824,
+    "pieces with the frog among them": 18.5,
+    "passes": false
+   },
+   "picked by the program, 50 answers": {
+    "average precision": 0.819,
+    "pieces found": 0.622,
+    "AUC inside the minutes": 0.862,
+    "pieces with the frog among them": 47.3,
+    "passes": true
+   },
+   "picked by the program, 100 answers": {
+    "average precision": 0.873,
+    "pieces found": 0.756,
+    "AUC inside the minutes": 0.9,
+    "pieces with the frog among them": 95.2,
+    "passes": true
+   },
+   "picked at random, 0 answers": {
+    "average precision": 0.612,
+    "pieces found": 0.179,
+    "AUC inside the minutes": 0.68,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked at random, 10 answers": {
+    "average precision": 0.789,
+    "pieces found": 0.497,
+    "AUC inside the minutes": 0.842,
+    "pieces with the frog among them": 5.4,
+    "passes": false
+   },
+   "picked at random, 20 answers": {
+    "average precision": 0.857,
+    "pieces found": 0.695,
+    "AUC inside the minutes": 0.867,
+    "pieces with the frog among them": 10.0,
+    "passes": true
+   },
+   "picked at random, 50 answers": {
+    "average precision": 0.909,
+    "pieces found": 0.859,
+    "AUC inside the minutes": 0.902,
+    "pieces with the frog among them": 24.1,
+    "passes": true
+   },
+   "picked at random, 100 answers": {
+    "average precision": 0.946,
+    "pieces found": 0.933,
+    "AUC inside the minutes": 0.928,
+    "pieces with the frog among them": 47.5,
+    "passes": true
+   }
+  },
+  "Dendropsophus nahdereri": {
+   "in Perch's list": true,
+   "ten examples, Test 29": {
+    "average precision": 0.434,
+    "pieces found": 0.185,
+    "AUC inside the minutes": 0.825,
+    "pieces with the frog among them": 10.0,
+    "passes": false
+   },
+   "picked by the program, 0 answers": {
+    "average precision": 0.213,
+    "pieces found": 0.078,
+    "AUC inside the minutes": 0.654,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked by the program, 10 answers": {
+    "average precision": 0.354,
+    "pieces found": 0.204,
+    "AUC inside the minutes": 0.761,
+    "pieces with the frog among them": 6.7,
+    "passes": false
+   },
+   "picked by the program, 20 answers": {
+    "average precision": 0.366,
+    "pieces found": 0.183,
+    "AUC inside the minutes": 0.794,
+    "pieces with the frog among them": 12.9,
+    "passes": false
+   },
+   "picked by the program, 50 answers": {
+    "average precision": 0.48,
+    "pieces found": 0.322,
+    "AUC inside the minutes": 0.812,
+    "pieces with the frog among them": 30.9,
+    "passes": false
+   },
+   "picked by the program, 100 answers": {
+    "average precision": 0.518,
+    "pieces found": 0.392,
+    "AUC inside the minutes": 0.806,
+    "pieces with the frog among them": 58.4,
+    "passes": false
+   },
+   "picked at random, 0 answers": {
+    "average precision": 0.213,
+    "pieces found": 0.078,
+    "AUC inside the minutes": 0.654,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked at random, 10 answers": {
+    "average precision": 0.226,
+    "pieces found": 0.078,
+    "AUC inside the minutes": 0.672,
+    "pieces with the frog among them": 1.1,
+    "passes": false
+   },
+   "picked at random, 20 answers": {
+    "average precision": 0.234,
+    "pieces found": 0.062,
+    "AUC inside the minutes": 0.685,
+    "pieces with the frog among them": 1.4,
+    "passes": false
+   },
+   "picked at random, 50 answers": {
+    "average precision": 0.265,
+    "pieces found": 0.089,
+    "AUC inside the minutes": 0.735,
+    "pieces with the frog among them": 2.2,
+    "passes": false
+   },
+   "picked at random, 100 answers": {
+    "average precision": 0.308,
+    "pieces found": 0.091,
+    "AUC inside the minutes": 0.795,
+    "pieces with the frog among them": 3.9,
+    "passes": false
+   }
+  },
+  "Dendropsophus nanus": {
+   "in Perch's list": true,
+   "ten examples, Test 29": {
+    "average precision": 0.846,
+    "pieces found": 0.708,
+    "AUC inside the minutes": 0.87,
+    "pieces with the frog among them": 10.0,
+    "passes": true
+   },
+   "picked by the program, 0 answers": {
+    "average precision": 0.468,
+    "pieces found": 0.095,
+    "AUC inside the minutes": 0.631,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked by the program, 10 answers": {
+    "average precision": 0.566,
+    "pieces found": 0.163,
+    "AUC inside the minutes": 0.72,
+    "pieces with the frog among them": 8.7,
+    "passes": false
+   },
+   "picked by the program, 20 answers": {
+    "average precision": 0.636,
+    "pieces found": 0.258,
+    "AUC inside the minutes": 0.784,
+    "pieces with the frog among them": 17.2,
+    "passes": false
+   },
+   "picked by the program, 50 answers": {
+    "average precision": 0.728,
+    "pieces found": 0.489,
+    "AUC inside the minutes": 0.822,
+    "pieces with the frog among them": 44.6,
+    "passes": false
+   },
+   "picked by the program, 100 answers": {
+    "average precision": 0.801,
+    "pieces found": 0.615,
+    "AUC inside the minutes": 0.847,
+    "pieces with the frog among them": 91.0,
+    "passes": true
+   },
+   "picked at random, 0 answers": {
+    "average precision": 0.468,
+    "pieces found": 0.095,
+    "AUC inside the minutes": 0.631,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked at random, 10 answers": {
+    "average precision": 0.607,
+    "pieces found": 0.198,
+    "AUC inside the minutes": 0.723,
+    "pieces with the frog among them": 3.5,
+    "passes": false
+   },
+   "picked at random, 20 answers": {
+    "average precision": 0.681,
+    "pieces found": 0.333,
+    "AUC inside the minutes": 0.771,
+    "pieces with the frog among them": 6.8,
+    "passes": false
+   },
+   "picked at random, 50 answers": {
+    "average precision": 0.777,
+    "pieces found": 0.532,
+    "AUC inside the minutes": 0.817,
+    "pieces with the frog among them": 16.4,
+    "passes": true
+   },
+   "picked at random, 100 answers": {
+    "average precision": 0.839,
+    "pieces found": 0.698,
+    "AUC inside the minutes": 0.848,
+    "pieces with the frog among them": 31.2,
+    "passes": true
+   }
+  },
+  "Elachistocleis bicolor": {
+   "in Perch's list": true,
+   "ten examples, Test 29": {
+    "average precision": 0.272,
+    "pieces found": 0.009,
+    "AUC inside the minutes": 0.661,
+    "pieces with the frog among them": 10.0,
+    "passes": false
+   },
+   "picked by the program, 0 answers": {
+    "average precision": 0.167,
+    "pieces found": 0.016,
+    "AUC inside the minutes": 0.535,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked by the program, 10 answers": {
+    "average precision": 0.194,
+    "pieces found": 0.018,
+    "AUC inside the minutes": 0.595,
+    "pieces with the frog among them": 7.7,
+    "passes": false
+   },
+   "picked by the program, 20 answers": {
+    "average precision": 0.209,
+    "pieces found": 0.012,
+    "AUC inside the minutes": 0.632,
+    "pieces with the frog among them": 14.3,
+    "passes": false
+   },
+   "picked by the program, 50 answers": {
+    "average precision": 0.232,
+    "pieces found": 0.011,
+    "AUC inside the minutes": 0.652,
+    "pieces with the frog among them": 33.3,
+    "passes": false
+   },
+   "picked by the program, 100 answers": {
+    "average precision": 0.28,
+    "pieces found": 0.02,
+    "AUC inside the minutes": 0.673,
+    "pieces with the frog among them": 64.3,
+    "passes": false
+   },
+   "picked at random, 0 answers": {
+    "average precision": 0.167,
+    "pieces found": 0.016,
+    "AUC inside the minutes": 0.535,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked at random, 10 answers": {
+    "average precision": 0.178,
+    "pieces found": 0.004,
+    "AUC inside the minutes": 0.543,
+    "pieces with the frog among them": 1.6,
+    "passes": false
+   },
+   "picked at random, 20 answers": {
+    "average precision": 0.19,
+    "pieces found": 0.009,
+    "AUC inside the minutes": 0.553,
+    "pieces with the frog among them": 2.4,
+    "passes": false
+   },
+   "picked at random, 50 answers": {
+    "average precision": 0.238,
+    "pieces found": 0.012,
+    "AUC inside the minutes": 0.624,
+    "pieces with the frog among them": 4.9,
+    "passes": false
+   },
+   "picked at random, 100 answers": {
+    "average precision": 0.301,
+    "pieces found": 0.024,
+    "AUC inside the minutes": 0.648,
+    "pieces with the frog among them": 9.2,
+    "passes": false
+   }
+  },
+  "Elachistocleis matogrosso": {
+   "in Perch's list": false,
+   "ten examples, Test 29": {
+    "average precision": 0.324,
+    "pieces found": 0.131,
+    "AUC inside the minutes": 0.797,
+    "pieces with the frog among them": 10.0,
+    "passes": false
+   },
+   "picked by the program, 0 answers": {
+    "average precision": 0.129,
+    "pieces found": 0.034,
+    "AUC inside the minutes": 0.69,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked by the program, 10 answers": {
+    "average precision": 0.256,
+    "pieces found": 0.114,
+    "AUC inside the minutes": 0.764,
+    "pieces with the frog among them": 6.7,
+    "passes": false
+   },
+   "picked by the program, 20 answers": {
+    "average precision": 0.356,
+    "pieces found": 0.199,
+    "AUC inside the minutes": 0.791,
+    "pieces with the frog among them": 13.8,
+    "passes": false
+   },
+   "picked by the program, 50 answers": {
+    "average precision": 0.46,
+    "pieces found": 0.271,
+    "AUC inside the minutes": 0.837,
+    "pieces with the frog among them": 33.0,
+    "passes": false
+   },
+   "picked by the program, 100 answers": {
+    "average precision": 0.582,
+    "pieces found": 0.409,
+    "AUC inside the minutes": 0.86,
+    "pieces with the frog among them": 56.6,
+    "passes": false
+   },
+   "picked at random, 0 answers": {
+    "average precision": 0.129,
+    "pieces found": 0.034,
+    "AUC inside the minutes": 0.69,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked at random, 10 answers": {
+    "average precision": 0.139,
+    "pieces found": 0.023,
+    "AUC inside the minutes": 0.688,
+    "pieces with the frog among them": 1.6,
+    "passes": false
+   },
+   "picked at random, 20 answers": {
+    "average precision": 0.153,
+    "pieces found": 0.029,
+    "AUC inside the minutes": 0.701,
+    "pieces with the frog among them": 2.2,
+    "passes": false
+   },
+   "picked at random, 50 answers": {
+    "average precision": 0.223,
+    "pieces found": 0.076,
+    "AUC inside the minutes": 0.744,
+    "pieces with the frog among them": 3.6,
+    "passes": false
+   },
+   "picked at random, 100 answers": {
+    "average precision": 0.286,
+    "pieces found": 0.114,
+    "AUC inside the minutes": 0.765,
+    "pieces with the frog among them": 5.5,
+    "passes": false
+   }
+  },
+  "Leptodactylus fuscus": {
+   "in Perch's list": true,
+   "ten examples, Test 29": {
+    "average precision": 0.746,
+    "pieces found": 0.637,
+    "AUC inside the minutes": 0.806,
+    "pieces with the frog among them": 10.0,
+    "passes": true
+   },
+   "picked by the program, 0 answers": {
+    "average precision": 0.385,
+    "pieces found": 0.138,
+    "AUC inside the minutes": 0.656,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked by the program, 10 answers": {
+    "average precision": 0.468,
+    "pieces found": 0.262,
+    "AUC inside the minutes": 0.717,
+    "pieces with the frog among them": 8.2,
+    "passes": false
+   },
+   "picked by the program, 20 answers": {
+    "average precision": 0.532,
+    "pieces found": 0.33,
+    "AUC inside the minutes": 0.744,
+    "pieces with the frog among them": 15.8,
+    "passes": false
+   },
+   "picked by the program, 50 answers": {
+    "average precision": 0.655,
+    "pieces found": 0.527,
+    "AUC inside the minutes": 0.8,
+    "pieces with the frog among them": 41.2,
+    "passes": true
+   },
+   "picked by the program, 100 answers": {
+    "average precision": 0.723,
+    "pieces found": 0.607,
+    "AUC inside the minutes": 0.814,
+    "pieces with the frog among them": 81.0,
+    "passes": true
+   },
+   "picked at random, 0 answers": {
+    "average precision": 0.385,
+    "pieces found": 0.138,
+    "AUC inside the minutes": 0.656,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked at random, 10 answers": {
+    "average precision": 0.45,
+    "pieces found": 0.186,
+    "AUC inside the minutes": 0.688,
+    "pieces with the frog among them": 1.6,
+    "passes": false
+   },
+   "picked at random, 20 answers": {
+    "average precision": 0.479,
+    "pieces found": 0.235,
+    "AUC inside the minutes": 0.693,
+    "pieces with the frog among them": 2.2,
+    "passes": false
+   },
+   "picked at random, 50 answers": {
+    "average precision": 0.612,
+    "pieces found": 0.403,
+    "AUC inside the minutes": 0.728,
+    "pieces with the frog among them": 5.2,
+    "passes": false
+   },
+   "picked at random, 100 answers": {
+    "average precision": 0.702,
+    "pieces found": 0.562,
+    "AUC inside the minutes": 0.776,
+    "pieces with the frog among them": 9.3,
+    "passes": true
+   }
+  },
+  "Leptodactylus labyrinthicus": {
+   "in Perch's list": true,
+   "ten examples, Test 29": {
+    "average precision": 0.941,
+    "pieces found": 0.894,
+    "AUC inside the minutes": 0.944,
+    "pieces with the frog among them": 10.0,
+    "passes": true
+   },
+   "picked by the program, 0 answers": {
+    "average precision": 0.437,
+    "pieces found": 0.133,
+    "AUC inside the minutes": 0.8,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked by the program, 10 answers": {
+    "average precision": 0.574,
+    "pieces found": 0.34,
+    "AUC inside the minutes": 0.849,
+    "pieces with the frog among them": 9.4,
+    "passes": false
+   },
+   "picked by the program, 20 answers": {
+    "average precision": 0.743,
+    "pieces found": 0.554,
+    "AUC inside the minutes": 0.912,
+    "pieces with the frog among them": 17.4,
+    "passes": true
+   },
+   "picked by the program, 50 answers": {
+    "average precision": 0.9,
+    "pieces found": 0.84,
+    "AUC inside the minutes": 0.9,
+    "pieces with the frog among them": 46.0,
+    "passes": true
+   },
+   "picked by the program, 100 answers": {
+    "average precision": 0.947,
+    "pieces found": 0.904,
+    "AUC inside the minutes": 0.919,
+    "pieces with the frog among them": 89.9,
+    "passes": true
+   },
+   "picked at random, 0 answers": {
+    "average precision": 0.437,
+    "pieces found": 0.133,
+    "AUC inside the minutes": 0.8,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked at random, 10 answers": {
+    "average precision": 0.609,
+    "pieces found": 0.373,
+    "AUC inside the minutes": 0.822,
+    "pieces with the frog among them": 1.9,
+    "passes": false
+   },
+   "picked at random, 20 answers": {
+    "average precision": 0.712,
+    "pieces found": 0.54,
+    "AUC inside the minutes": 0.837,
+    "pieces with the frog among them": 2.8,
+    "passes": true
+   },
+   "picked at random, 50 answers": {
+    "average precision": 0.868,
+    "pieces found": 0.771,
+    "AUC inside the minutes": 0.869,
+    "pieces with the frog among them": 5.5,
+    "passes": true
+   },
+   "picked at random, 100 answers": {
+    "average precision": 0.916,
+    "pieces found": 0.84,
+    "AUC inside the minutes": 0.902,
+    "pieces with the frog among them": 10.3,
+    "passes": true
+   }
+  },
+  "Leptodactylus latrans": {
+   "in Perch's list": true,
+   "ten examples, Test 29": {
+    "average precision": 0.798,
+    "pieces found": 0.603,
+    "AUC inside the minutes": 0.673,
+    "pieces with the frog among them": 10.0,
+    "passes": false
+   },
+   "picked by the program, 0 answers": {
+    "average precision": 0.424,
+    "pieces found": 0.062,
+    "AUC inside the minutes": 0.531,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked by the program, 10 answers": {
+    "average precision": 0.5,
+    "pieces found": 0.138,
+    "AUC inside the minutes": 0.557,
+    "pieces with the frog among them": 8.3,
+    "passes": false
+   },
+   "picked by the program, 20 answers": {
+    "average precision": 0.565,
+    "pieces found": 0.197,
+    "AUC inside the minutes": 0.585,
+    "pieces with the frog among them": 16.2,
+    "passes": false
+   },
+   "picked by the program, 50 answers": {
+    "average precision": 0.678,
+    "pieces found": 0.37,
+    "AUC inside the minutes": 0.631,
+    "pieces with the frog among them": 41.7,
+    "passes": false
+   },
+   "picked by the program, 100 answers": {
+    "average precision": 0.749,
+    "pieces found": 0.519,
+    "AUC inside the minutes": 0.636,
+    "pieces with the frog among them": 87.2,
+    "passes": false
+   },
+   "picked at random, 0 answers": {
+    "average precision": 0.424,
+    "pieces found": 0.062,
+    "AUC inside the minutes": 0.531,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked at random, 10 answers": {
+    "average precision": 0.545,
+    "pieces found": 0.128,
+    "AUC inside the minutes": 0.577,
+    "pieces with the frog among them": 4.0,
+    "passes": false
+   },
+   "picked at random, 20 answers": {
+    "average precision": 0.597,
+    "pieces found": 0.217,
+    "AUC inside the minutes": 0.583,
+    "pieces with the frog among them": 7.2,
+    "passes": false
+   },
+   "picked at random, 50 answers": {
+    "average precision": 0.728,
+    "pieces found": 0.43,
+    "AUC inside the minutes": 0.637,
+    "pieces with the frog among them": 15.3,
+    "passes": false
+   },
+   "picked at random, 100 answers": {
+    "average precision": 0.791,
+    "pieces found": 0.576,
+    "AUC inside the minutes": 0.651,
+    "pieces with the frog among them": 30.4,
+    "passes": false
+   }
+  },
+  "Leptodactylus notoaktites": {
+   "in Perch's list": true,
+   "ten examples, Test 29": {
+    "average precision": 0.684,
+    "pieces found": 0.489,
+    "AUC inside the minutes": 0.844,
+    "pieces with the frog among them": 10.0,
+    "passes": false
+   },
+   "picked by the program, 0 answers": {
+    "average precision": 0.317,
+    "pieces found": 0.084,
+    "AUC inside the minutes": 0.747,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked by the program, 10 answers": {
+    "average precision": 0.407,
+    "pieces found": 0.215,
+    "AUC inside the minutes": 0.772,
+    "pieces with the frog among them": 8.3,
+    "passes": false
+   },
+   "picked by the program, 20 answers": {
+    "average precision": 0.494,
+    "pieces found": 0.313,
+    "AUC inside the minutes": 0.797,
+    "pieces with the frog among them": 15.8,
+    "passes": false
+   },
+   "picked by the program, 50 answers": {
+    "average precision": 0.618,
+    "pieces found": 0.438,
+    "AUC inside the minutes": 0.83,
+    "pieces with the frog among them": 40.0,
+    "passes": false
+   },
+   "picked by the program, 100 answers": {
+    "average precision": 0.643,
+    "pieces found": 0.476,
+    "AUC inside the minutes": 0.834,
+    "pieces with the frog among them": 79.5,
+    "passes": false
+   },
+   "picked at random, 0 answers": {
+    "average precision": 0.317,
+    "pieces found": 0.084,
+    "AUC inside the minutes": 0.747,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked at random, 10 answers": {
+    "average precision": 0.379,
+    "pieces found": 0.126,
+    "AUC inside the minutes": 0.789,
+    "pieces with the frog among them": 2.1,
+    "passes": false
+   },
+   "picked at random, 20 answers": {
+    "average precision": 0.468,
+    "pieces found": 0.205,
+    "AUC inside the minutes": 0.811,
+    "pieces with the frog among them": 2.9,
+    "passes": false
+   },
+   "picked at random, 50 answers": {
+    "average precision": 0.514,
+    "pieces found": 0.265,
+    "AUC inside the minutes": 0.828,
+    "pieces with the frog among them": 5.8,
+    "passes": false
+   },
+   "picked at random, 100 answers": {
+    "average precision": 0.62,
+    "pieces found": 0.414,
+    "AUC inside the minutes": 0.837,
+    "pieces with the frog among them": 10.1,
+    "passes": false
+   }
+  },
+  "Leptodactylus podicipinus": {
+   "in Perch's list": true,
+   "ten examples, Test 29": {
+    "average precision": 0.916,
+    "pieces found": 0.825,
+    "AUC inside the minutes": 0.753,
+    "pieces with the frog among them": 10.0,
+    "passes": true
+   },
+   "picked by the program, 0 answers": {
+    "average precision": 0.616,
+    "pieces found": 0.124,
+    "AUC inside the minutes": 0.566,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked by the program, 10 answers": {
+    "average precision": 0.661,
+    "pieces found": 0.215,
+    "AUC inside the minutes": 0.596,
+    "pieces with the frog among them": 9.8,
+    "passes": false
+   },
+   "picked by the program, 20 answers": {
+    "average precision": 0.7,
+    "pieces found": 0.293,
+    "AUC inside the minutes": 0.622,
+    "pieces with the frog among them": 18.6,
+    "passes": false
+   },
+   "picked by the program, 50 answers": {
+    "average precision": 0.779,
+    "pieces found": 0.492,
+    "AUC inside the minutes": 0.658,
+    "pieces with the frog among them": 46.0,
+    "passes": false
+   },
+   "picked by the program, 100 answers": {
+    "average precision": 0.84,
+    "pieces found": 0.669,
+    "AUC inside the minutes": 0.685,
+    "pieces with the frog among them": 93.3,
+    "passes": false
+   },
+   "picked at random, 0 answers": {
+    "average precision": 0.616,
+    "pieces found": 0.124,
+    "AUC inside the minutes": 0.566,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked at random, 10 answers": {
+    "average precision": 0.718,
+    "pieces found": 0.32,
+    "AUC inside the minutes": 0.663,
+    "pieces with the frog among them": 6.0,
+    "passes": false
+   },
+   "picked at random, 20 answers": {
+    "average precision": 0.763,
+    "pieces found": 0.432,
+    "AUC inside the minutes": 0.678,
+    "pieces with the frog among them": 10.6,
+    "passes": false
+   },
+   "picked at random, 50 answers": {
+    "average precision": 0.822,
+    "pieces found": 0.618,
+    "AUC inside the minutes": 0.711,
+    "pieces with the frog among them": 24.2,
+    "passes": false
+   },
+   "picked at random, 100 answers": {
+    "average precision": 0.854,
+    "pieces found": 0.714,
+    "AUC inside the minutes": 0.709,
+    "pieces with the frog among them": 45.4,
+    "passes": false
+   }
+  },
+  "Phyllomedusa distincta": {
+   "in Perch's list": true,
+   "ten examples, Test 29": {
+    "average precision": 0.795,
+    "pieces found": 0.661,
+    "AUC inside the minutes": 0.924,
+    "pieces with the frog among them": 10.0,
+    "passes": true
+   },
+   "picked by the program, 0 answers": {
+    "average precision": 0.364,
+    "pieces found": 0.13,
+    "AUC inside the minutes": 0.779,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked by the program, 10 answers": {
+    "average precision": 0.484,
+    "pieces found": 0.268,
+    "AUC inside the minutes": 0.875,
+    "pieces with the frog among them": 6.1,
+    "passes": false
+   },
+   "picked by the program, 20 answers": {
+    "average precision": 0.669,
+    "pieces found": 0.479,
+    "AUC inside the minutes": 0.917,
+    "pieces with the frog among them": 12.8,
+    "passes": false
+   },
+   "picked by the program, 50 answers": {
+    "average precision": 0.814,
+    "pieces found": 0.725,
+    "AUC inside the minutes": 0.943,
+    "pieces with the frog among them": 37.0,
+    "passes": true
+   },
+   "picked by the program, 100 answers": {
+    "average precision": 0.851,
+    "pieces found": 0.774,
+    "AUC inside the minutes": 0.948,
+    "pieces with the frog among them": 73.0,
+    "passes": true
+   },
+   "picked at random, 0 answers": {
+    "average precision": 0.364,
+    "pieces found": 0.13,
+    "AUC inside the minutes": 0.779,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked at random, 10 answers": {
+    "average precision": 0.435,
+    "pieces found": 0.172,
+    "AUC inside the minutes": 0.822,
+    "pieces with the frog among them": 1.2,
+    "passes": false
+   },
+   "picked at random, 20 answers": {
+    "average precision": 0.479,
+    "pieces found": 0.218,
+    "AUC inside the minutes": 0.836,
+    "pieces with the frog among them": 1.6,
+    "passes": false
+   },
+   "picked at random, 50 answers": {
+    "average precision": 0.604,
+    "pieces found": 0.354,
+    "AUC inside the minutes": 0.872,
+    "pieces with the frog among them": 2.8,
+    "passes": false
+   },
+   "picked at random, 100 answers": {
+    "average precision": 0.74,
+    "pieces found": 0.564,
+    "AUC inside the minutes": 0.913,
+    "pieces with the frog among them": 5.2,
+    "passes": true
+   }
+  },
+  "Phyllomedusa sauvagii": {
+   "in Perch's list": true,
+   "ten examples, Test 29": {
+    "average precision": 0.824,
+    "pieces found": 0.719,
+    "AUC inside the minutes": 0.844,
+    "pieces with the frog among them": 10.0,
+    "passes": true
+   },
+   "picked by the program, 0 answers": {
+    "average precision": 0.5,
+    "pieces found": 0.171,
+    "AUC inside the minutes": 0.752,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked by the program, 10 answers": {
+    "average precision": 0.625,
+    "pieces found": 0.354,
+    "AUC inside the minutes": 0.802,
+    "pieces with the frog among them": 9.5,
+    "passes": false
+   },
+   "picked by the program, 20 answers": {
+    "average precision": 0.707,
+    "pieces found": 0.482,
+    "AUC inside the minutes": 0.822,
+    "pieces with the frog among them": 18.3,
+    "passes": false
+   },
+   "picked by the program, 50 answers": {
+    "average precision": 0.795,
+    "pieces found": 0.668,
+    "AUC inside the minutes": 0.848,
+    "pieces with the frog among them": 44.6,
+    "passes": true
+   },
+   "picked by the program, 100 answers": {
+    "average precision": 0.83,
+    "pieces found": 0.712,
+    "AUC inside the minutes": 0.851,
+    "pieces with the frog among them": 85.1,
+    "passes": true
+   },
+   "picked at random, 0 answers": {
+    "average precision": 0.5,
+    "pieces found": 0.171,
+    "AUC inside the minutes": 0.752,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked at random, 10 answers": {
+    "average precision": 0.628,
+    "pieces found": 0.31,
+    "AUC inside the minutes": 0.778,
+    "pieces with the frog among them": 2.1,
+    "passes": false
+   },
+   "picked at random, 20 answers": {
+    "average precision": 0.691,
+    "pieces found": 0.441,
+    "AUC inside the minutes": 0.811,
+    "pieces with the frog among them": 3.4,
+    "passes": false
+   },
+   "picked at random, 50 answers": {
+    "average precision": 0.771,
+    "pieces found": 0.597,
+    "AUC inside the minutes": 0.831,
+    "pieces with the frog among them": 6.5,
+    "passes": true
+   },
+   "picked at random, 100 answers": {
+    "average precision": 0.823,
+    "pieces found": 0.691,
+    "AUC inside the minutes": 0.85,
+    "pieces with the frog among them": 11.7,
+    "passes": true
+   }
+  },
+  "Physalaemus albonotatus": {
+   "in Perch's list": true,
+   "ten examples, Test 29": {
+    "average precision": 0.937,
+    "pieces found": 0.917,
+    "AUC inside the minutes": 0.894,
+    "pieces with the frog among them": 10.0,
+    "passes": true
+   },
+   "picked by the program, 0 answers": {
+    "average precision": 0.601,
+    "pieces found": 0.151,
+    "AUC inside the minutes": 0.626,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked by the program, 10 answers": {
+    "average precision": 0.691,
+    "pieces found": 0.255,
+    "AUC inside the minutes": 0.746,
+    "pieces with the frog among them": 8.8,
+    "passes": false
+   },
+   "picked by the program, 20 answers": {
+    "average precision": 0.748,
+    "pieces found": 0.392,
+    "AUC inside the minutes": 0.797,
+    "pieces with the frog among them": 17.6,
+    "passes": false
+   },
+   "picked by the program, 50 answers": {
+    "average precision": 0.811,
+    "pieces found": 0.556,
+    "AUC inside the minutes": 0.832,
+    "pieces with the frog among them": 46.1,
+    "passes": true
+   },
+   "picked by the program, 100 answers": {
+    "average precision": 0.86,
+    "pieces found": 0.72,
+    "AUC inside the minutes": 0.854,
+    "pieces with the frog among them": 93.8,
+    "passes": true
+   },
+   "picked at random, 0 answers": {
+    "average precision": 0.601,
+    "pieces found": 0.151,
+    "AUC inside the minutes": 0.626,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked at random, 10 answers": {
+    "average precision": 0.732,
+    "pieces found": 0.369,
+    "AUC inside the minutes": 0.761,
+    "pieces with the frog among them": 5.2,
+    "passes": false
+   },
+   "picked at random, 20 answers": {
+    "average precision": 0.804,
+    "pieces found": 0.569,
+    "AUC inside the minutes": 0.801,
+    "pieces with the frog among them": 9.1,
+    "passes": true
+   },
+   "picked at random, 50 answers": {
+    "average precision": 0.864,
+    "pieces found": 0.751,
+    "AUC inside the minutes": 0.83,
+    "pieces with the frog among them": 22.4,
+    "passes": true
+   },
+   "picked at random, 100 answers": {
+    "average precision": 0.909,
+    "pieces found": 0.869,
+    "AUC inside the minutes": 0.858,
+    "pieces with the frog among them": 43.9,
+    "passes": true
+   }
+  },
+  "Physalaemus cuvieri": {
+   "in Perch's list": true,
+   "ten examples, Test 29": {
+    "average precision": 0.665,
+    "pieces found": 0.37,
+    "AUC inside the minutes": 0.869,
+    "pieces with the frog among them": 10.0,
+    "passes": false
+   },
+   "picked by the program, 0 answers": {
+    "average precision": 0.285,
+    "pieces found": 0.042,
+    "AUC inside the minutes": 0.702,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked by the program, 10 answers": {
+    "average precision": 0.382,
+    "pieces found": 0.089,
+    "AUC inside the minutes": 0.767,
+    "pieces with the frog among them": 8.7,
+    "passes": false
+   },
+   "picked by the program, 20 answers": {
+    "average precision": 0.45,
+    "pieces found": 0.157,
+    "AUC inside the minutes": 0.801,
+    "pieces with the frog among them": 16.4,
+    "passes": false
+   },
+   "picked by the program, 50 answers": {
+    "average precision": 0.586,
+    "pieces found": 0.332,
+    "AUC inside the minutes": 0.85,
+    "pieces with the frog among them": 41.0,
+    "passes": false
+   },
+   "picked by the program, 100 answers": {
+    "average precision": 0.641,
+    "pieces found": 0.399,
+    "AUC inside the minutes": 0.862,
+    "pieces with the frog among them": 81.0,
+    "passes": false
+   },
+   "picked at random, 0 answers": {
+    "average precision": 0.285,
+    "pieces found": 0.042,
+    "AUC inside the minutes": 0.702,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked at random, 10 answers": {
+    "average precision": 0.357,
+    "pieces found": 0.046,
+    "AUC inside the minutes": 0.754,
+    "pieces with the frog among them": 1.7,
+    "passes": false
+   },
+   "picked at random, 20 answers": {
+    "average precision": 0.416,
+    "pieces found": 0.104,
+    "AUC inside the minutes": 0.776,
+    "pieces with the frog among them": 3.0,
+    "passes": false
+   },
+   "picked at random, 50 answers": {
+    "average precision": 0.579,
+    "pieces found": 0.279,
+    "AUC inside the minutes": 0.847,
+    "pieces with the frog among them": 6.6,
+    "passes": false
+   },
+   "picked at random, 100 answers": {
+    "average precision": 0.645,
+    "pieces found": 0.334,
+    "AUC inside the minutes": 0.867,
+    "pieces with the frog among them": 11.8,
+    "passes": false
+   }
+  },
+  "Physalaemus marmoratus": {
+   "in Perch's list": false,
+   "ten examples, Test 29": {
+    "average precision": 0.512,
+    "pieces found": 0.404,
+    "AUC inside the minutes": 0.966,
+    "pieces with the frog among them": 10.0,
+    "passes": false
+   },
+   "picked by the program, 0 answers": {
+    "average precision": 0.13,
+    "pieces found": 0.08,
+    "AUC inside the minutes": 0.792,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked by the program, 10 answers": {
+    "average precision": 0.334,
+    "pieces found": 0.255,
+    "AUC inside the minutes": 0.911,
+    "pieces with the frog among them": 7.5,
+    "passes": false
+   },
+   "picked by the program, 20 answers": {
+    "average precision": 0.451,
+    "pieces found": 0.363,
+    "AUC inside the minutes": 0.95,
+    "pieces with the frog among them": 13.8,
+    "passes": false
+   },
+   "picked by the program, 50 answers": {
+    "average precision": 0.504,
+    "pieces found": 0.413,
+    "AUC inside the minutes": 0.96,
+    "pieces with the frog among them": 32.7,
+    "passes": false
+   },
+   "picked by the program, 100 answers": {
+    "average precision": 0.601,
+    "pieces found": 0.53,
+    "AUC inside the minutes": 0.968,
+    "pieces with the frog among them": 47.0,
+    "passes": true
+   },
+   "picked at random, 0 answers": {
+    "average precision": 0.13,
+    "pieces found": 0.08,
+    "AUC inside the minutes": 0.792,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked at random, 10 answers": {
+    "average precision": 0.185,
+    "pieces found": 0.132,
+    "AUC inside the minutes": 0.871,
+    "pieces with the frog among them": 1.4,
+    "passes": false
+   },
+   "picked at random, 20 answers": {
+    "average precision": 0.186,
+    "pieces found": 0.116,
+    "AUC inside the minutes": 0.88,
+    "pieces with the frog among them": 1.6,
+    "passes": false
+   },
+   "picked at random, 50 answers": {
+    "average precision": 0.312,
+    "pieces found": 0.206,
+    "AUC inside the minutes": 0.93,
+    "pieces with the frog among them": 2.4,
+    "passes": false
+   },
+   "picked at random, 100 answers": {
+    "average precision": 0.381,
+    "pieces found": 0.251,
+    "AUC inside the minutes": 0.944,
+    "pieces with the frog among them": 3.2,
+    "passes": false
+   }
+  },
+  "Pithecopus azureus": {
+   "in Perch's list": true,
+   "ten examples, Test 29": {
+    "average precision": 0.884,
+    "pieces found": 0.797,
+    "AUC inside the minutes": 0.893,
+    "pieces with the frog among them": 10.0,
+    "passes": true
+   },
+   "picked by the program, 0 answers": {
+    "average precision": 0.534,
+    "pieces found": 0.153,
+    "AUC inside the minutes": 0.688,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked by the program, 10 answers": {
+    "average precision": 0.619,
+    "pieces found": 0.213,
+    "AUC inside the minutes": 0.779,
+    "pieces with the frog among them": 9.4,
+    "passes": false
+   },
+   "picked by the program, 20 answers": {
+    "average precision": 0.663,
+    "pieces found": 0.299,
+    "AUC inside the minutes": 0.804,
+    "pieces with the frog among them": 18.1,
+    "passes": false
+   },
+   "picked by the program, 50 answers": {
+    "average precision": 0.755,
+    "pieces found": 0.475,
+    "AUC inside the minutes": 0.847,
+    "pieces with the frog among them": 45.9,
+    "passes": false
+   },
+   "picked by the program, 100 answers": {
+    "average precision": 0.808,
+    "pieces found": 0.638,
+    "AUC inside the minutes": 0.856,
+    "pieces with the frog among them": 92.0,
+    "passes": true
+   },
+   "picked at random, 0 answers": {
+    "average precision": 0.534,
+    "pieces found": 0.153,
+    "AUC inside the minutes": 0.688,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked at random, 10 answers": {
+    "average precision": 0.65,
+    "pieces found": 0.264,
+    "AUC inside the minutes": 0.755,
+    "pieces with the frog among them": 4.3,
+    "passes": false
+   },
+   "picked at random, 20 answers": {
+    "average precision": 0.723,
+    "pieces found": 0.392,
+    "AUC inside the minutes": 0.8,
+    "pieces with the frog among them": 7.8,
+    "passes": false
+   },
+   "picked at random, 50 answers": {
+    "average precision": 0.809,
+    "pieces found": 0.599,
+    "AUC inside the minutes": 0.838,
+    "pieces with the frog among them": 19.2,
+    "passes": true
+   },
+   "picked at random, 100 answers": {
+    "average precision": 0.841,
+    "pieces found": 0.686,
+    "AUC inside the minutes": 0.848,
+    "pieces with the frog among them": 36.4,
+    "passes": true
+   }
+  },
+  "Rhinella icterica": {
+   "in Perch's list": true,
+   "ten examples, Test 29": {
+    "average precision": 0.861,
+    "pieces found": 0.779,
+    "AUC inside the minutes": 0.956,
+    "pieces with the frog among them": 10.0,
+    "passes": true
+   },
+   "picked by the program, 0 answers": {
+    "average precision": 0.58,
+    "pieces found": 0.484,
+    "AUC inside the minutes": 0.911,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked by the program, 10 answers": {
+    "average precision": 0.701,
+    "pieces found": 0.643,
+    "AUC inside the minutes": 0.926,
+    "pieces with the frog among them": 9.3,
+    "passes": true
+   },
+   "picked by the program, 20 answers": {
+    "average precision": 0.762,
+    "pieces found": 0.721,
+    "AUC inside the minutes": 0.929,
+    "pieces with the frog among them": 16.8,
+    "passes": true
+   },
+   "picked by the program, 50 answers": {
+    "average precision": 0.835,
+    "pieces found": 0.803,
+    "AUC inside the minutes": 0.93,
+    "pieces with the frog among them": 36.8,
+    "passes": true
+   },
+   "picked by the program, 100 answers": {
+    "average precision": 0.889,
+    "pieces found": 0.868,
+    "AUC inside the minutes": 0.944,
+    "pieces with the frog among them": 52.1,
+    "passes": true
+   },
+   "picked at random, 0 answers": {
+    "average precision": 0.58,
+    "pieces found": 0.484,
+    "AUC inside the minutes": 0.911,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked at random, 10 answers": {
+    "average precision": 0.597,
+    "pieces found": 0.507,
+    "AUC inside the minutes": 0.921,
+    "pieces with the frog among them": 1.1,
+    "passes": true
+   },
+   "picked at random, 20 answers": {
+    "average precision": 0.637,
+    "pieces found": 0.558,
+    "AUC inside the minutes": 0.926,
+    "pieces with the frog among them": 1.4,
+    "passes": true
+   },
+   "picked at random, 50 answers": {
+    "average precision": 0.699,
+    "pieces found": 0.613,
+    "AUC inside the minutes": 0.933,
+    "pieces with the frog among them": 2.0,
+    "passes": true
+   },
+   "picked at random, 100 answers": {
+    "average precision": 0.781,
+    "pieces found": 0.712,
+    "AUC inside the minutes": 0.95,
+    "pieces with the frog among them": 3.0,
+    "passes": true
+   }
+  },
+  "Scinax fuscovarius": {
+   "in Perch's list": true,
+   "ten examples, Test 29": {
+    "average precision": 0.877,
+    "pieces found": 0.817,
+    "AUC inside the minutes": 0.939,
+    "pieces with the frog among them": 10.0,
+    "passes": true
+   },
+   "picked by the program, 0 answers": {
+    "average precision": 0.499,
+    "pieces found": 0.167,
+    "AUC inside the minutes": 0.764,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked by the program, 10 answers": {
+    "average precision": 0.595,
+    "pieces found": 0.238,
+    "AUC inside the minutes": 0.831,
+    "pieces with the frog among them": 8.6,
+    "passes": false
+   },
+   "picked by the program, 20 answers": {
+    "average precision": 0.667,
+    "pieces found": 0.357,
+    "AUC inside the minutes": 0.863,
+    "pieces with the frog among them": 17.6,
+    "passes": false
+   },
+   "picked by the program, 50 answers": {
+    "average precision": 0.784,
+    "pieces found": 0.584,
+    "AUC inside the minutes": 0.89,
+    "pieces with the frog among them": 45.6,
+    "passes": true
+   },
+   "picked by the program, 100 answers": {
+    "average precision": 0.835,
+    "pieces found": 0.732,
+    "AUC inside the minutes": 0.91,
+    "pieces with the frog among them": 91.3,
+    "passes": true
+   },
+   "picked at random, 0 answers": {
+    "average precision": 0.499,
+    "pieces found": 0.167,
+    "AUC inside the minutes": 0.764,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked at random, 10 answers": {
+    "average precision": 0.652,
+    "pieces found": 0.299,
+    "AUC inside the minutes": 0.831,
+    "pieces with the frog among them": 3.1,
+    "passes": false
+   },
+   "picked at random, 20 answers": {
+    "average precision": 0.709,
+    "pieces found": 0.412,
+    "AUC inside the minutes": 0.854,
+    "pieces with the frog among them": 5.2,
+    "passes": false
+   },
+   "picked at random, 50 answers": {
+    "average precision": 0.818,
+    "pieces found": 0.636,
+    "AUC inside the minutes": 0.903,
+    "pieces with the frog among them": 11.7,
+    "passes": true
+   },
+   "picked at random, 100 answers": {
+    "average precision": 0.85,
+    "pieces found": 0.679,
+    "AUC inside the minutes": 0.917,
+    "pieces with the frog among them": 21.6,
+    "passes": true
+   }
+  },
+  "Scinax perereca": {
+   "in Perch's list": true,
+   "ten examples, Test 29": {
+    "average precision": 0.848,
+    "pieces found": 0.75,
+    "AUC inside the minutes": 0.847,
+    "pieces with the frog among them": 10.0,
+    "passes": true
+   },
+   "picked by the program, 0 answers": {
+    "average precision": 0.46,
+    "pieces found": 0.187,
+    "AUC inside the minutes": 0.644,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked by the program, 10 answers": {
+    "average precision": 0.516,
+    "pieces found": 0.267,
+    "AUC inside the minutes": 0.685,
+    "pieces with the frog among them": 9.7,
+    "passes": false
+   },
+   "picked by the program, 20 answers": {
+    "average precision": 0.583,
+    "pieces found": 0.302,
+    "AUC inside the minutes": 0.754,
+    "pieces with the frog among them": 17.9,
+    "passes": false
+   },
+   "picked by the program, 50 answers": {
+    "average precision": 0.679,
+    "pieces found": 0.448,
+    "AUC inside the minutes": 0.788,
+    "pieces with the frog among them": 45.1,
+    "passes": false
+   },
+   "picked by the program, 100 answers": {
+    "average precision": 0.725,
+    "pieces found": 0.518,
+    "AUC inside the minutes": 0.809,
+    "pieces with the frog among them": 90.3,
+    "passes": true
+   },
+   "picked at random, 0 answers": {
+    "average precision": 0.46,
+    "pieces found": 0.187,
+    "AUC inside the minutes": 0.644,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked at random, 10 answers": {
+    "average precision": 0.538,
+    "pieces found": 0.24,
+    "AUC inside the minutes": 0.708,
+    "pieces with the frog among them": 3.5,
+    "passes": false
+   },
+   "picked at random, 20 answers": {
+    "average precision": 0.613,
+    "pieces found": 0.319,
+    "AUC inside the minutes": 0.725,
+    "pieces with the frog among them": 6.3,
+    "passes": false
+   },
+   "picked at random, 50 answers": {
+    "average precision": 0.739,
+    "pieces found": 0.506,
+    "AUC inside the minutes": 0.777,
+    "pieces with the frog among them": 13.1,
+    "passes": true
+   },
+   "picked at random, 100 answers": {
+    "average precision": 0.789,
+    "pieces found": 0.619,
+    "AUC inside the minutes": 0.797,
+    "pieces with the frog among them": 24.5,
+    "passes": true
+   }
+  },
+  "Sphaenorhynchus surdus": {
+   "in Perch's list": true,
+   "ten examples, Test 29": {
+    "average precision": 0.937,
+    "pieces found": 0.996,
+    "AUC inside the minutes": 0.747,
+    "pieces with the frog among them": 10.0,
+    "passes": false
+   },
+   "picked by the program, 0 answers": {
+    "average precision": 0.801,
+    "pieces found": 0.575,
+    "AUC inside the minutes": 0.538,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked by the program, 10 answers": {
+    "average precision": 0.809,
+    "pieces found": 0.57,
+    "AUC inside the minutes": 0.559,
+    "pieces with the frog among them": 10.1,
+    "passes": false
+   },
+   "picked by the program, 20 answers": {
+    "average precision": 0.828,
+    "pieces found": 0.659,
+    "AUC inside the minutes": 0.588,
+    "pieces with the frog among them": 19.1,
+    "passes": false
+   },
+   "picked by the program, 50 answers": {
+    "average precision": 0.858,
+    "pieces found": 0.769,
+    "AUC inside the minutes": 0.608,
+    "pieces with the frog among them": 46.9,
+    "passes": false
+   },
+   "picked by the program, 100 answers": {
+    "average precision": 0.868,
+    "pieces found": 0.824,
+    "AUC inside the minutes": 0.635,
+    "pieces with the frog among them": 93.6,
+    "passes": false
+   },
+   "picked at random, 0 answers": {
+    "average precision": 0.801,
+    "pieces found": 0.575,
+    "AUC inside the minutes": 0.538,
+    "pieces with the frog among them": 1.0,
+    "passes": false
+   },
+   "picked at random, 10 answers": {
+    "average precision": 0.843,
+    "pieces found": 0.682,
+    "AUC inside the minutes": 0.592,
+    "pieces with the frog among them": 8.7,
+    "passes": false
+   },
+   "picked at random, 20 answers": {
+    "average precision": 0.874,
+    "pieces found": 0.84,
+    "AUC inside the minutes": 0.613,
+    "pieces with the frog among them": 16.5,
+    "passes": false
+   },
+   "picked at random, 50 answers": {
+    "average precision": 0.899,
+    "pieces found": 0.907,
+    "AUC inside the minutes": 0.666,
+    "pieces with the frog among them": 38.9,
+    "passes": false
+   },
+   "picked at random, 100 answers": {
+    "average precision": 0.921,
+    "pieces found": 0.988,
+    "AUC inside the minutes": 0.701,
+    "pieces with the frog among them": 75.7,
+    "passes": false
+   }
+  }
+ }
+}

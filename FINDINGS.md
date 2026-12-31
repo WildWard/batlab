@@ -763,6 +763,27 @@ Perch 2.0 and BirdNET 3.0 together know only about one in five frogs of Southeas
 
 **What follows.** Where a big model knows the frog, use its ready-made class, and try the names of its relatives too. Where none knows it, ten examples are not enough for a rare frog. **Limits:** Brazil and not Asia, examples and test from the same microphone, only three unknown frogs, more than half of the marks are faint calls, and 3 of the 29 verdicts stand right at the line (AUC between 0.747 and 0.753 where 0.75 was asked).
 
+## Test 30: a user who answers yes or no (31 December 2026, rules in [PROTOCOL_ANIMALS.md](PROTOCOL_ANIMALS.md); `tools/frogs.py answers`) Two no
+
+Nobody would stop at ten examples. Here a user starts with one example of the frog. Then the program shows ten pieces per round, and the user says yes or no. The program picks the five pieces it likes best and the five it is least sure about, and learns anew after every round. The frogs, places and nights are those of Test 29, and the answers come from the experts' marks. For comparison, another user answers as many pieces picked at random.
+
+| Pieces found where 8 of 10 shown are right | All 29 frogs | The ten rarest | The other 19 | *B. leptolineata* | *E. matogrosso* | *P. marmoratus* | Frogs that pass |
+|---|---|---|---|---|---|---|---|
+| Ten examples, 50 sure counter-examples (Test 29) | 63% | 31% | 79% | 6% | 13% | 40% | 17 |
+| 50 answers, picked by the program | 51% | 35% | 59% | 7% | 27% | 41% | 11 |
+| 50 answers, picked at random | 48% | 17% | 65% | 2% | 8% | 21% | 12 |
+| 100 answers, picked by the program | 60% | 42% | 69% | 15% | 41% | 53% | 15 |
+| 100 answers, picked at random | 56% | 24% | 74% | 5% | 11% | 25% | 14 |
+
+1. **It works for unknown frogs with 50 answers: no.** None of the three passes. With 100 answers one does, *Physalaemus marmoratus*.
+2. **Asking about the right pieces helps: no,** not over all frogs. After 50 answers the program finds 2 points more than with random pieces (95% over frogs: -3 to +8). We had asked for 10.
+
+**Seen afterwards: it depends on how rare the frog is.** For the ten rarest (the same ten as in Test 29) the program's questions double what is found after 50 answers: 35% instead of 17% (+18 points, +11 to +24, better for 9 of 10). At random the user hardly ever hears a rare frog, 2 times in 50 answers instead of 32. For the other 19 it is worse than random: 59% instead of 65% (-6 points, -10 to -2). There 44 of 50 answers are a yes, so the program hears little about what the frog is not.
+
+**Ten good examples go a long way.** Over all frogs they find as much as 100 answers (63% and 60%). They come from ten different minutes wherever there are as many, and their 50 counter-examples are sure ones.
+
+**What follows.** A few good examples from different recordings are the better start. After that the program's own questions are worth the time where the animal is rare. A hundred answers are eight minutes of pure listening. **Limits:** the same recordings as in Test 29, so this is no independent proof. A user who is never wrong, Brazil and not Asia, one way of picking and no other tried.
+
 ## The finished program: WildWard Listen 0.6.0 (30 December 2026, `tools/measure_library.py`, `tools/final_listen.py`)
 
 Nothing is chosen here. These are the recipes of Tests 18, 21 and 23 once more, with the measurements and the rule for named bats that go out with version 0.6.0. The sound is cut by our test scripts here, the five loudest windows of a recording and one answer per recording. With the app's own pass finder (up to two clear passes from each of 566 of these recordings) it comes out the same: 81% at places it knows, 47% at a new place with nothing named, 84% after three named recordings. Library recordings, 95% intervals over places.

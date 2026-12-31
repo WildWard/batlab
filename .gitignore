@@ -60,3 +60,4 @@ results/*
 !results/next_forest_wrong.json
 !results/frogs.json
 !results/frogs_checks.json
+!results/frogs_answers.json
