@@ -23,3 +23,25 @@
 **It counts as working for an animal** if with 10 examples the average precision is at least 0.7 and at least 70% of the marked calls are found at that threshold, with one of the two sound models. **The approach passes** if it works for at least three of the four animals and beats both rivals for at least three of them.
 
 **Known weaknesses, said now:** two places, two sets by the same group, few calls (5 and 7 for the hornbills), and the test recordings come from the same forests and the same kind of recorder as the examples. So this can show that the idea is worth following. It cannot show how good it is somewhere new.
+
+# Test 27: do the examples work in the next forest? Rules, written before the run
+
+31 December 2026, 01:57. Test 26 had two weak spots: few calls, and examples and test from the same forest. A second open set by the same people ([Clink and Ahmad 2024, "A labelled dataset of the loud calls of four vertebrates"](https://zenodo.org/records/14213067), CC BY 4.0) holds short clips from other recorders in Danum Valley and from **Maliau Basin**, another forest roughly 100 km away, recorded in August 2019, a year after Danum. Only the names and numbers of the clips were looked at before these rules were written. No score was computed.
+
+**Data**
+- Examples: the same clips as in Test 26 (ten each of female gibbon, helmeted hornbill, rhinoceros hornbill and noise, Danum, recorders S10 to S14). Nothing new is chosen.
+- Same forest: 2,756 clips from ten other recorders in Danum (SW1 to SW10): 506 gibbon, 23 helmeted hornbill, 50 rhinoceros hornbill, 6 argus, 2,171 noise.
+- Next forest: 209 clips from Maliau: 110 gibbon, 4 rhinoceros hornbill, 95 noise. Only the gibbon has enough clips there.
+
+**The recipe** is that of Test 26, unchanged: Perch 2.0, one window each second, logistic regression with C = 0.05, all noise examples and those of the other two animals as counter-examples. 1, 3, 5 and 10 examples, 20 random draws (one for ten). The score of a clip is its best window.
+
+**Score:** the area under the ROC curve (AUC: how often a clip with the animal gets a higher score than one without; 0.5 is chance), because it does not depend on how many clips of each kind there are. 95% intervals by drawing whole recordings, 2,000 times, because calls from one recording belong together. And what a user would meet: the cut-off is set in Danum, where nine of ten clips shown are right, and kept in Maliau. How many calls does it find there, and how many of the other clips does it show wrongly?
+
+**Rivals:** Perch's own classes for the gibbon under both names (*Hylobates funereus* and *H. muelleri*), and the plain spectrum of Test 26.
+
+**What counts**
+1. *Test 26 holds with many calls* if with ten examples the AUC in Danum is at least 0.90 for all three animals.
+2. *The examples work in the next forest* if with ten examples the AUC for the gibbon in Maliau is at least 0.90 and at most 0.05 below the one in Danum.
+3. *The cut-off travels* if the one set in Danum finds at least 70% of the gibbon calls in Maliau and wrongly shows at most 10% of the other clips.
+
+**Known weaknesses, said now:** one animal in one other forest, clips cut out by people instead of whole recordings, and the same team and make of recorder in both forests.
