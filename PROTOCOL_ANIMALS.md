@@ -45,3 +45,15 @@
 3. *The cut-off travels* if the one set in Danum finds at least 70% of the gibbon calls in Maliau and wrongly shows at most 10% of the other clips.
 
 **Known weaknesses, said now:** one animal in one other forest, clips cut out by people instead of whole recordings, and the same team and make of recorder in both forests.
+
+# Test 28: a few answers from the new forest. Rules, written before the run
+
+31 December 2026, 02:15, after the result of Test 27 was known: in Maliau the ten examples from Danum rank the clips well, but the cut-off set in Danum shows far too many wrong ones. With bats, three named recordings of each species from the new place were the cure (Test 21). Is it so for the gibbon?
+
+**Data and recipe** as in Test 27. In addition the user has answered k clips with a gibbon and k clips without one, all from a single recording in Maliau (one recorder, one morning). k is 1, 3 and 5. These answers count three times as much as the examples from Danum, as in Listen. The test clips are those of the other Maliau recordings. 50 draws: a recording that has at least five clips of both kinds, then k of each kind from it. The same draws and test clips are also scored without the answers.
+
+**Score:** AUC in the other Maliau recordings. And the cut-off, set in Danum as before (nine of ten clips shown there are right, with the model that has learned the answers): how many calls does it find in the other Maliau recordings, how many of the other clips does it show wrongly?
+
+**It counts as a cure** if with three answers of each kind the cut-off finds at least 70% of the calls and wrongly shows at most 10% of the other clips. **It counts as a help** if the AUC rises by at least 0.03 and the wrongly shown clips fall by at least half. Anything else is "no help seen".
+
+**Known weaknesses:** seven recordings from two recorders in four days, so the "other" recordings are close to the answered one. It shows what answers from the same place do, not what they do for a third forest.
