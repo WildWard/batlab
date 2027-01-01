@@ -804,6 +804,44 @@ A frog passes as in Test 29: at least half of its pieces found, and an AUC insid
 
 **What follows.** Where an animal is rare, the program's questions are worth the time, best after a few ready examples. Where it is common, random pieces do as well or better. And pieces that nobody has checked should not count as "no" where the animal is common. All of this comes from looking at the results, so it needs its own test on other recordings. A hundred answers are eight minutes of pure listening. **Limits:** the same recordings as in Test 29, so this is no independent proof, and a user who is never wrong. The cut-off is read from the test: at its own line between yes and no the program finds 34% after 50 answers and not 51% (84% of what it shows there is right). Brazil and not Asia.
 
+## Test 31: clearing what is no bat in pages (1 January 2027, rules in [PROTOCOL_PAGES.md](PROTOCOL_PAGES.md); `tools/junk_pages.py`) No
+
+After 25 answers Listen lays out the 40 passes it takes least for a bat. The user marks the bats among them and clears the rest with one button, Listen learns, the next page comes. A page with more than 4 bats ends it. The 6,000 passes of Test 20, each site on its own, 20 runs each. The rules were written before the run and saved in this repository in the same commit as the result, so no commit date shows the order.
+
+| Site | Passes without a bat mark that were cleared | Worst and best run | Of all marked bats, the share that lay on cleared pages | Cleared by the plain rule "nothing measurable first" | Cleared with the measurements alone, without Perch |
+|---|---|---|---|---|---|
+| BP1 | **20%** | 0 to 46% | 1.1% | 5% | 18% |
+| BP2 | **21%** | 0 to 50% | 1.1% | 6% | 9% |
+| BP3 | **37%** | 0 to 62% | 1.3% | 0.4% | 9% |
+| *Needed at every site* | *60%* | | *at most 5%* | *10 points less than Listen* | |
+
+**It is not built.** Two of the three conditions hold, the main one does not. Some runs end on the first page.
+
+The rules call the rival "no clear call first". The script put only those passes first in which no call could be measured at all, 7 to 9% of what is no bat. With everything Listen calls unclear (Test 17) the first page nearly always ends it: 0, 2 and 0% cleared. The verdict is the same.
+
+**Seen afterwards** (`tools/junk_pages_look.py`). The first dozen pages hold about 2 to 3 bats in 40 on average (BP1 and BP2; 1 to 2 at BP3), so chance alone often puts five on one of them, and our rule then ends the run. Another stopping rule would clear more. We did not try one, because on the same recordings it would be a rule made to fit. The simulated user who overlooks every second bat "cleared" more (46 to 58%), because he marks fewer bats on a page and so stops later.
+
+**The groups Listen has today** hold 29 to 43% of what is no bat in groups of ten or more with at most one bat in ten. That is for a user who knows which groups these are.
+
+### What it costs to trust "not a bat" unseen
+
+Listen's table `activity.csv` leaves out passes that only Listen takes for "not a bat". Among the passes nobody had answered, that hits this share (mean of the three sites):
+
+| Random answers given | Passes under a bat mark, taken for "not a bat" | The others, taken for "not a bat" |
+|---|---|---|
+| 25 | 18% | 78% |
+| 50 | 16% | 80% |
+| 100 | 15% | 84% |
+| 200 | 14% | 85% |
+
+**How many of these are really bats?** Looked at afterwards, because more answers hardly help, and that is odd.
+- *On pictures* (`tools/junk_pages_pictures.py`, `results/junk_pages_seen.json`): 40 of the marked passes Listen loses even after 1,000 answers, mixed with 80 others and judged without knowing which is which. 14 of the 40 show a row of bat calls, 10 only insects or noise, 10 one or a few flat tones, 6 are unclear. Of 40 marked passes that Listen keeps, 35 show a row of bat calls. The looking was done by an AI, not by a bat expert.
+- *By pitch* (`tools/junk_pages_pitch.py`): when the pass also has to lie at the pitch of the expert's box, 12% are lost after 100 answers, and 9% when its calls are clear as well. Of the marked passes at another pitch it is 64%. An expert's box covers everything that sounds during that time, insects too.
+
+So the share of real bats that is lost after 100 answers is roughly one in ten, and somewhere between 5 and 15 in 100 by the way of counting. The next version of Listen writes into that table how many passes were left out unchecked.
+
+**Limits.** Three sites in one oil palm plantation, recordings used before in Tests 17, 20 and 24, half bats and half not by our choice, and a simulated user who answers like the expert marks and says only "bat" or "not a bat", while the app's user names species. About 14 in 100 passes without a mark are probably bats (Test 17). The calls were measured with Listen as it was before the echo repair of 30 December, and an answer counts once here and three times in Listen. A reviewer, an AI agent of the project, put both right and got 26, 19 and 41% cleared and the same table within half a point.
+
 ## The finished program: WildWard Listen 0.6.0 (30 December 2026, `tools/measure_library.py`, `tools/final_listen.py`)
 
 Nothing is chosen here. These are the recipes of Tests 18, 21 and 23 once more, with the measurements and the rule for named bats that go out with version 0.6.0. The sound is cut by our test scripts here, the five loudest windows of a recording and one answer per recording. With the app's own pass finder (up to two clear passes from each of 566 of these recordings) it comes out the same: 81% at places it knows, 47% at a new place with nothing named, 84% after three named recordings. Library recordings, 95% intervals over places.

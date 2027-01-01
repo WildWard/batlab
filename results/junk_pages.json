@@ -1,0 +1,232 @@
+{
+ "runs": 20,
+ "sites": {
+  "BP1": {
+   "Listen": {
+    "cleared": 0.204,
+    "at_risk": 0.011,
+    "lost": 0.0,
+    "pages": 6.3,
+    "cleared, worst and best run": [
+     0.0,
+     0.459
+    ],
+    "at_risk, worst run": 0.026
+   },
+   "measurements": {
+    "cleared": 0.184,
+    "at_risk": 0.013,
+    "lost": 0.0,
+    "pages": 5.85,
+    "cleared, worst and best run": [
+     0.0,
+     0.264
+    ],
+    "at_risk, worst run": 0.022
+   },
+   "no clear call first": {
+    "cleared": 0.054,
+    "at_risk": 0.005,
+    "lost": 0.0,
+    "pages": 2.45,
+    "cleared, worst and best run": [
+     0.0,
+     0.076
+    ],
+    "at_risk, worst run": 0.008
+   },
+   "tired user": {
+    "cleared": 0.579,
+    "at_risk": 0.051,
+    "lost": 0.025,
+    "pages": 16.55,
+    "cleared, worst and best run": [
+     0.118,
+     0.837
+    ],
+    "at_risk, worst run": 0.092
+   },
+   "left out today": {
+    "25": {
+     "bats": 0.191,
+     "others": 0.824
+    },
+    "50": {
+     "bats": 0.167,
+     "others": 0.846
+    },
+    "100": {
+     "bats": 0.154,
+     "others": 0.869
+    },
+    "200": {
+     "bats": 0.143,
+     "others": 0.868
+    }
+   },
+   "groups of today, by somebody who knows everything": {
+    "groups": 470,
+    "good_groups": 13,
+    "cleared": 0.434,
+    "at_risk": 0.029
+   },
+   "passes": {
+    "60% cleared": false,
+    "5% at risk": true,
+    "10 points more": true
+   }
+  },
+  "BP2": {
+   "Listen": {
+    "cleared": 0.205,
+    "at_risk": 0.011,
+    "lost": 0.0,
+    "pages": 6.35,
+    "cleared, worst and best run": [
+     0.0,
+     0.497
+    ],
+    "at_risk, worst run": 0.028
+   },
+   "measurements": {
+    "cleared": 0.094,
+    "at_risk": 0.008,
+    "lost": 0.0,
+    "pages": 3.5,
+    "cleared, worst and best run": [
+     0.0,
+     0.298
+    ],
+    "at_risk, worst run": 0.024
+   },
+   "no clear call first": {
+    "cleared": 0.062,
+    "at_risk": 0.005,
+    "lost": 0.0,
+    "pages": 2.65,
+    "cleared, worst and best run": [
+     0.0,
+     0.077
+    ],
+    "at_risk, worst run": 0.007
+   },
+   "tired user": {
+    "cleared": 0.459,
+    "at_risk": 0.039,
+    "lost": 0.02,
+    "pages": 13.3,
+    "cleared, worst and best run": [
+     0.12,
+     0.736
+    ],
+    "at_risk, worst run": 0.072
+   },
+   "left out today": {
+    "25": {
+     "bats": 0.165,
+     "others": 0.768
+    },
+    "50": {
+     "bats": 0.156,
+     "others": 0.772
+    },
+    "100": {
+     "bats": 0.162,
+     "others": 0.803
+    },
+    "200": {
+     "bats": 0.151,
+     "others": 0.82
+    }
+   },
+   "groups of today, by somebody who knows everything": {
+    "groups": 415,
+    "good_groups": 16,
+    "cleared": 0.404,
+    "at_risk": 0.018
+   },
+   "passes": {
+    "60% cleared": false,
+    "5% at risk": true,
+    "10 points more": true
+   }
+  },
+  "BP3": {
+   "Listen": {
+    "cleared": 0.367,
+    "at_risk": 0.013,
+    "lost": 0.0,
+    "pages": 10.4,
+    "cleared, worst and best run": [
+     0.0,
+     0.625
+    ],
+    "at_risk, worst run": 0.032
+   },
+   "measurements": {
+    "cleared": 0.091,
+    "at_risk": 0.005,
+    "lost": 0.0,
+    "pages": 3.35,
+    "cleared, worst and best run": [
+     0.0,
+     0.155
+    ],
+    "at_risk, worst run": 0.009
+   },
+   "no clear call first": {
+    "cleared": 0.004,
+    "at_risk": 0.0,
+    "lost": 0.0,
+    "pages": 1.1,
+    "cleared, worst and best run": [
+     0.0,
+     0.036
+    ],
+    "at_risk, worst run": 0.004
+   },
+   "tired user": {
+    "cleared": 0.525,
+    "at_risk": 0.034,
+    "lost": 0.017,
+    "pages": 14.8,
+    "cleared, worst and best run": [
+     0.0,
+     0.758
+    ],
+    "at_risk, worst run": 0.056
+   },
+   "left out today": {
+    "25": {
+     "bats": 0.175,
+     "others": 0.746
+    },
+    "50": {
+     "bats": 0.15,
+     "others": 0.793
+    },
+    "100": {
+     "bats": 0.145,
+     "others": 0.847
+    },
+    "200": {
+     "bats": 0.14,
+     "others": 0.851
+    }
+   },
+   "groups of today, by somebody who knows everything": {
+    "groups": 413,
+    "good_groups": 9,
+    "cleared": 0.291,
+    "at_risk": 0.014
+   },
+   "passes": {
+    "60% cleared": false,
+    "5% at risk": true,
+    "10 points more": true
+   }
+  }
+ },
+ "goes into Listen": false,
+ "seconds": 51
+}

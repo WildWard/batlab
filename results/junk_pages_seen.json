@@ -1,0 +1,865 @@
+{
+ "who looked": "an AI (Claude), before it opened the key; not a bat expert",
+ "what": "120 passes in a mixed order, 40 of each pile",
+ "counts": {
+  "kept": {
+   "one or few flat tones": 4,
+   "series of calls": 35,
+   "unclear": 1
+  },
+  "left out": {
+   "one or few flat tones": 12,
+   "insects or noise": 21,
+   "unclear": 3,
+   "series of calls": 4
+  },
+  "lost": {
+   "series of calls": 14,
+   "insects or noise": 10,
+   "one or few flat tones": 10,
+   "unclear": 6
+  }
+ },
+ "pictures": [
+  {
+   "number": 1,
+   "pile": "kept",
+   "recording": "BP2_AR_US1_20190530_185311.flac",
+   "pass": 647,
+   "seen": "one or few flat tones"
+  },
+  {
+   "number": 2,
+   "pile": "left out",
+   "recording": "BP1_AR_US1_20190528_202743.flac",
+   "pass": 11,
+   "seen": "one or few flat tones"
+  },
+  {
+   "number": 3,
+   "pile": "left out",
+   "recording": "BP2_PC_US4_20190521_204714.flac",
+   "pass": 33,
+   "seen": "insects or noise"
+  },
+  {
+   "number": 4,
+   "pile": "kept",
+   "recording": "BP3_AR_US1_20190521_202843.flac",
+   "pass": 666,
+   "seen": "series of calls"
+  },
+  {
+   "number": 5,
+   "pile": "kept",
+   "recording": "BP1_AR_US1_20190522_185247.flac",
+   "pass": 969,
+   "seen": "series of calls"
+  },
+  {
+   "number": 6,
+   "pile": "kept",
+   "recording": "BP2_AR_US1_20190530_185311.flac",
+   "pass": 818,
+   "seen": "series of calls"
+  },
+  {
+   "number": 7,
+   "pile": "kept",
+   "recording": "BP3_AR_US1_20190521_194053.flac",
+   "pass": 512,
+   "seen": "series of calls"
+  },
+  {
+   "number": 8,
+   "pile": "kept",
+   "recording": "BP1_AR_US1_20190522_185247.flac",
+   "pass": 749,
+   "seen": "series of calls"
+  },
+  {
+   "number": 9,
+   "pile": "left out",
+   "recording": "BP2_AR_US1_20190526_185209.flac",
+   "pass": 307,
+   "seen": "insects or noise"
+  },
+  {
+   "number": 10,
+   "pile": "left out",
+   "recording": "BP1_AR_US1_20190525_211334.flac",
+   "pass": 573,
+   "seen": "insects or noise"
+  },
+  {
+   "number": 11,
+   "pile": "lost",
+   "recording": "BP3_AR_US1_20190521_185256.flac",
+   "pass": 301,
+   "seen": "series of calls"
+  },
+  {
+   "number": 12,
+   "pile": "lost",
+   "recording": "BP3_AR_US1_20190521_202843.flac",
+   "pass": 335,
+   "seen": "insects or noise"
+  },
+  {
+   "number": 13,
+   "pile": "left out",
+   "recording": "BP1_AR_US1_20190525_185207.flac",
+   "pass": 71,
+   "seen": "one or few flat tones"
+  },
+  {
+   "number": 14,
+   "pile": "kept",
+   "recording": "BP2_AR_US1_20190526_185209.flac",
+   "pass": 576,
+   "seen": "series of calls"
+  },
+  {
+   "number": 15,
+   "pile": "left out",
+   "recording": "BP1_AR_US1_20190525_211334.flac",
+   "pass": 886,
+   "seen": "insects or noise"
+  },
+  {
+   "number": 16,
+   "pile": "lost",
+   "recording": "BP2_PC_US4_20190527_192037.flac",
+   "pass": 167,
+   "seen": "series of calls"
+  },
+  {
+   "number": 17,
+   "pile": "lost",
+   "recording": "BP3_AR_US1_20190531_185306.flac",
+   "pass": 26,
+   "seen": "series of calls"
+  },
+  {
+   "number": 18,
+   "pile": "kept",
+   "recording": "BP1_AR_US1_20190528_202743.flac",
+   "pass": 133,
+   "seen": "series of calls"
+  },
+  {
+   "number": 19,
+   "pile": "lost",
+   "recording": "BP3_AR_US1_20190531_194016.flac",
+   "pass": 315,
+   "seen": "series of calls"
+  },
+  {
+   "number": 20,
+   "pile": "lost",
+   "recording": "BP2_AR_US1_20190523_194012.flac",
+   "pass": 196,
+   "seen": "one or few flat tones"
+  },
+  {
+   "number": 21,
+   "pile": "kept",
+   "recording": "BP2_AR_US1_20190530_202727.flac",
+   "pass": 445,
+   "seen": "series of calls"
+  },
+  {
+   "number": 22,
+   "pile": "lost",
+   "recording": "BP3_AR_US1_20190521_185256.flac",
+   "pass": 313,
+   "seen": "insects or noise"
+  },
+  {
+   "number": 23,
+   "pile": "lost",
+   "recording": "BP1_PC_US4_20190523_203906.flac",
+   "pass": 114,
+   "seen": "series of calls"
+  },
+  {
+   "number": 24,
+   "pile": "lost",
+   "recording": "BP2_AR_US1_20190526_185209.flac",
+   "pass": 78,
+   "seen": "one or few flat tones"
+  },
+  {
+   "number": 25,
+   "pile": "kept",
+   "recording": "BP2_PC_US4_20190527_193235.flac",
+   "pass": 22,
+   "seen": "series of calls"
+  },
+  {
+   "number": 26,
+   "pile": "kept",
+   "recording": "BP3_PC_US4_20190528_190739.flac",
+   "pass": 119,
+   "seen": "one or few flat tones"
+  },
+  {
+   "number": 27,
+   "pile": "left out",
+   "recording": "BP1_AR_US1_20190525_211334.flac",
+   "pass": 418,
+   "seen": "unclear"
+  },
+  {
+   "number": 28,
+   "pile": "left out",
+   "recording": "BP3_AR_US1_20190521_211645.flac",
+   "pass": 330,
+   "seen": "insects or noise"
+  },
+  {
+   "number": 29,
+   "pile": "kept",
+   "recording": "BP1_AR_US1_20190528_185230.flac",
+   "pass": 292,
+   "seen": "series of calls"
+  },
+  {
+   "number": 30,
+   "pile": "lost",
+   "recording": "BP2_PC_US4_20190521_201903.flac",
+   "pass": 50,
+   "seen": "series of calls"
+  },
+  {
+   "number": 31,
+   "pile": "kept",
+   "recording": "BP3_AR_US1_20190524_185242.flac",
+   "pass": 609,
+   "seen": "series of calls"
+  },
+  {
+   "number": 32,
+   "pile": "left out",
+   "recording": "BP2_AR_US1_20190526_211337.flac",
+   "pass": 586,
+   "seen": "series of calls"
+  },
+  {
+   "number": 33,
+   "pile": "lost",
+   "recording": "BP3_AR_US1_20190521_211645.flac",
+   "pass": 281,
+   "seen": "unclear"
+  },
+  {
+   "number": 34,
+   "pile": "lost",
+   "recording": "BP1_AR_US1_20190522_185247.flac",
+   "pass": 370,
+   "seen": "series of calls"
+  },
+  {
+   "number": 35,
+   "pile": "lost",
+   "recording": "BP3_PC_US4_20190522_192505.flac",
+   "pass": 66,
+   "seen": "series of calls"
+  },
+  {
+   "number": 36,
+   "pile": "lost",
+   "recording": "BP1_AR_US1_20190525_202623.flac",
+   "pass": 451,
+   "seen": "insects or noise"
+  },
+  {
+   "number": 37,
+   "pile": "lost",
+   "recording": "BP3_AR_US1_20190521_185256.flac",
+   "pass": 334,
+   "seen": "series of calls"
+  },
+  {
+   "number": 38,
+   "pile": "lost",
+   "recording": "BP2_AR_US1_20190530_202727.flac",
+   "pass": 431,
+   "seen": "series of calls"
+  },
+  {
+   "number": 39,
+   "pile": "left out",
+   "recording": "BP2_AR_US1_20190523_211528.flac",
+   "pass": 605,
+   "seen": "series of calls"
+  },
+  {
+   "number": 40,
+   "pile": "left out",
+   "recording": "BP3_AR_US1_20190521_211645.flac",
+   "pass": 620,
+   "seen": "insects or noise"
+  },
+  {
+   "number": 41,
+   "pile": "lost",
+   "recording": "BP3_AR_US1_20190531_211434.flac",
+   "pass": 728,
+   "seen": "series of calls"
+  },
+  {
+   "number": 42,
+   "pile": "left out",
+   "recording": "BP3_AR_US1_20190524_202801.flac",
+   "pass": 707,
+   "seen": "one or few flat tones"
+  },
+  {
+   "number": 43,
+   "pile": "lost",
+   "recording": "BP2_AR_US1_20190523_185234.flac",
+   "pass": 435,
+   "seen": "unclear"
+  },
+  {
+   "number": 44,
+   "pile": "kept",
+   "recording": "BP3_PC_US4_20190522_200333.flac",
+   "pass": 26,
+   "seen": "one or few flat tones"
+  },
+  {
+   "number": 45,
+   "pile": "left out",
+   "recording": "BP2_PC_US4_20190524_200240.flac",
+   "pass": 199,
+   "seen": "series of calls"
+  },
+  {
+   "number": 46,
+   "pile": "left out",
+   "recording": "BP2_PC_US4_20190521_203027.flac",
+   "pass": 62,
+   "seen": "one or few flat tones"
+  },
+  {
+   "number": 47,
+   "pile": "left out",
+   "recording": "BP1_AR_US1_20190525_211334.flac",
+   "pass": 671,
+   "seen": "insects or noise"
+  },
+  {
+   "number": 48,
+   "pile": "kept",
+   "recording": "BP1_AR_US1_20190525_193915.flac",
+   "pass": 779,
+   "seen": "series of calls"
+  },
+  {
+   "number": 49,
+   "pile": "kept",
+   "recording": "BP1_AR_US1_20190522_211616.flac",
+   "pass": 498,
+   "seen": "one or few flat tones"
+  },
+  {
+   "number": 50,
+   "pile": "kept",
+   "recording": "BP2_AR_US1_20190530_194019.flac",
+   "pass": 124,
+   "seen": "series of calls"
+  },
+  {
+   "number": 51,
+   "pile": "kept",
+   "recording": "BP1_AR_US1_20190525_180500.flac",
+   "pass": 686,
+   "seen": "series of calls"
+  },
+  {
+   "number": 52,
+   "pile": "left out",
+   "recording": "BP1_PC_US4_20190526_192810.flac",
+   "pass": 19,
+   "seen": "insects or noise"
+  },
+  {
+   "number": 53,
+   "pile": "left out",
+   "recording": "BP1_AR_US1_20190525_180500.flac",
+   "pass": 974,
+   "seen": "insects or noise"
+  },
+  {
+   "number": 54,
+   "pile": "left out",
+   "recording": "BP1_AR_US1_20190525_193915.flac",
+   "pass": 855,
+   "seen": "insects or noise"
+  },
+  {
+   "number": 55,
+   "pile": "kept",
+   "recording": "BP2_PC_US4_20190524_192527.flac",
+   "pass": 142,
+   "seen": "series of calls"
+  },
+  {
+   "number": 56,
+   "pile": "left out",
+   "recording": "BP1_AR_US1_20190522_185247.flac",
+   "pass": 1008,
+   "seen": "insects or noise"
+  },
+  {
+   "number": 57,
+   "pile": "left out",
+   "recording": "BP2_PC_US4_20190531_193450.flac",
+   "pass": 143,
+   "seen": "one or few flat tones"
+  },
+  {
+   "number": 58,
+   "pile": "left out",
+   "recording": "BP2_AR_US1_20190523_202747.flac",
+   "pass": 1157,
+   "seen": "one or few flat tones"
+  },
+  {
+   "number": 59,
+   "pile": "left out",
+   "recording": "BP3_AR_US1_20190531_180600.flac",
+   "pass": 227,
+   "seen": "insects or noise"
+  },
+  {
+   "number": 60,
+   "pile": "kept",
+   "recording": "BP3_PC_US4_20190528_192115.flac",
+   "pass": 20,
+   "seen": "unclear"
+  },
+  {
+   "number": 61,
+   "pile": "kept",
+   "recording": "BP3_PC_US4_20190525_195835.flac",
+   "pass": 5,
+   "seen": "series of calls"
+  },
+  {
+   "number": 62,
+   "pile": "lost",
+   "recording": "BP1_AR_US1_20190525_202623.flac",
+   "pass": 95,
+   "seen": "one or few flat tones"
+  },
+  {
+   "number": 63,
+   "pile": "left out",
+   "recording": "BP3_AR_US1_20190521_211645.flac",
+   "pass": 485,
+   "seen": "insects or noise"
+  },
+  {
+   "number": 64,
+   "pile": "left out",
+   "recording": "BP1_AR_US1_20190525_185207.flac",
+   "pass": 315,
+   "seen": "one or few flat tones"
+  },
+  {
+   "number": 65,
+   "pile": "left out",
+   "recording": "BP2_AR_US1_20190523_194012.flac",
+   "pass": 853,
+   "seen": "unclear"
+  },
+  {
+   "number": 66,
+   "pile": "kept",
+   "recording": "BP3_AR_US1_20190524_185242.flac",
+   "pass": 605,
+   "seen": "series of calls"
+  },
+  {
+   "number": 67,
+   "pile": "kept",
+   "recording": "BP2_AR_US1_20190526_185209.flac",
+   "pass": 793,
+   "seen": "series of calls"
+  },
+  {
+   "number": 68,
+   "pile": "lost",
+   "recording": "BP1_PC_US4_20190530_195535.flac",
+   "pass": 184,
+   "seen": "unclear"
+  },
+  {
+   "number": 69,
+   "pile": "left out",
+   "recording": "BP1_AR_US1_20190528_202743.flac",
+   "pass": 135,
+   "seen": "one or few flat tones"
+  },
+  {
+   "number": 70,
+   "pile": "kept",
+   "recording": "BP1_PC_US4_20190530_194433.flac",
+   "pass": 119,
+   "seen": "series of calls"
+  },
+  {
+   "number": 71,
+   "pile": "lost",
+   "recording": "BP3_AR_US1_20190521_194053.flac",
+   "pass": 527,
+   "seen": "unclear"
+  },
+  {
+   "number": 72,
+   "pile": "kept",
+   "recording": "BP3_AR_US1_20190531_185306.flac",
+   "pass": 117,
+   "seen": "series of calls"
+  },
+  {
+   "number": 73,
+   "pile": "kept",
+   "recording": "BP3_AR_US1_20190521_194053.flac",
+   "pass": 541,
+   "seen": "series of calls"
+  },
+  {
+   "number": 74,
+   "pile": "lost",
+   "recording": "BP1_AR_US1_20190525_202623.flac",
+   "pass": 42,
+   "seen": "insects or noise"
+  },
+  {
+   "number": 75,
+   "pile": "lost",
+   "recording": "BP1_AR_US1_20190522_211616.flac",
+   "pass": 112,
+   "seen": "insects or noise"
+  },
+  {
+   "number": 76,
+   "pile": "left out",
+   "recording": "BP1_PC_US4_20190523_192936.flac",
+   "pass": 56,
+   "seen": "insects or noise"
+  },
+  {
+   "number": 77,
+   "pile": "lost",
+   "recording": "BP2_AR_US1_20190530_180600.flac",
+   "pass": 270,
+   "seen": "insects or noise"
+  },
+  {
+   "number": 78,
+   "pile": "lost",
+   "recording": "BP1_PC_US4_20190530_192249.flac",
+   "pass": 0,
+   "seen": "series of calls"
+  },
+  {
+   "number": 79,
+   "pile": "lost",
+   "recording": "BP3_AR_US1_20190531_185306.flac",
+   "pass": 512,
+   "seen": "insects or noise"
+  },
+  {
+   "number": 80,
+   "pile": "kept",
+   "recording": "BP3_AR_US1_20190521_202843.flac",
+   "pass": 767,
+   "seen": "series of calls"
+  },
+  {
+   "number": 81,
+   "pile": "kept",
+   "recording": "BP3_PC_US4_20190525_201432.flac",
+   "pass": 17,
+   "seen": "series of calls"
+  },
+  {
+   "number": 82,
+   "pile": "lost",
+   "recording": "BP3_AR_US1_20190524_185242.flac",
+   "pass": 768,
+   "seen": "insects or noise"
+  },
+  {
+   "number": 83,
+   "pile": "left out",
+   "recording": "BP3_AR_US1_20190524_202801.flac",
+   "pass": 723,
+   "seen": "insects or noise"
+  },
+  {
+   "number": 84,
+   "pile": "kept",
+   "recording": "BP2_AR_US1_20190526_193918.flac",
+   "pass": 353,
+   "seen": "series of calls"
+  },
+  {
+   "number": 85,
+   "pile": "lost",
+   "recording": "BP1_AR_US1_20190525_185207.flac",
+   "pass": 140,
+   "seen": "insects or noise"
+  },
+  {
+   "number": 86,
+   "pile": "kept",
+   "recording": "BP2_AR_US1_20190526_193918.flac",
+   "pass": 491,
+   "seen": "series of calls"
+  },
+  {
+   "number": 87,
+   "pile": "kept",
+   "recording": "BP2_AR_US1_20190530_194019.flac",
+   "pass": 592,
+   "seen": "series of calls"
+  },
+  {
+   "number": 88,
+   "pile": "kept",
+   "recording": "BP1_PC_US4_20190526_195226.flac",
+   "pass": 60,
+   "seen": "series of calls"
+  },
+  {
+   "number": 89,
+   "pile": "left out",
+   "recording": "BP2_AR_US1_20190530_202727.flac",
+   "pass": 340,
+   "seen": "one or few flat tones"
+  },
+  {
+   "number": 90,
+   "pile": "lost",
+   "recording": "BP1_PC_US4_20190526_191240.flac",
+   "pass": 11,
+   "seen": "series of calls"
+  },
+  {
+   "number": 91,
+   "pile": "lost",
+   "recording": "BP3_AR_US1_20190531_180600.flac",
+   "pass": 627,
+   "seen": "insects or noise"
+  },
+  {
+   "number": 92,
+   "pile": "left out",
+   "recording": "BP3_AR_US1_20190531_211434.flac",
+   "pass": 750,
+   "seen": "insects or noise"
+  },
+  {
+   "number": 93,
+   "pile": "kept",
+   "recording": "BP3_AR_US1_20190524_185242.flac",
+   "pass": 612,
+   "seen": "series of calls"
+  },
+  {
+   "number": 94,
+   "pile": "left out",
+   "recording": "BP2_AR_US1_20190523_211528.flac",
+   "pass": 687,
+   "seen": "insects or noise"
+  },
+  {
+   "number": 95,
+   "pile": "left out",
+   "recording": "BP3_AR_US1_20190521_194053.flac",
+   "pass": 420,
+   "seen": "insects or noise"
+  },
+  {
+   "number": 96,
+   "pile": "left out",
+   "recording": "BP2_PC_US4_20190521_195946.flac",
+   "pass": 42,
+   "seen": "series of calls"
+  },
+  {
+   "number": 97,
+   "pile": "lost",
+   "recording": "BP2_AR_US1_20190523_202747.flac",
+   "pass": 534,
+   "seen": "one or few flat tones"
+  },
+  {
+   "number": 98,
+   "pile": "kept",
+   "recording": "BP1_AR_US1_20190528_193953.flac",
+   "pass": 963,
+   "seen": "series of calls"
+  },
+  {
+   "number": 99,
+   "pile": "left out",
+   "recording": "BP3_PC_US4_20190522_185250.flac",
+   "pass": 3,
+   "seen": "insects or noise"
+  },
+  {
+   "number": 100,
+   "pile": "lost",
+   "recording": "BP2_AR_US1_20190530_202727.flac",
+   "pass": 547,
+   "seen": "series of calls"
+  },
+  {
+   "number": 101,
+   "pile": "kept",
+   "recording": "BP3_AR_US1_20190521_194053.flac",
+   "pass": 698,
+   "seen": "series of calls"
+  },
+  {
+   "number": 102,
+   "pile": "left out",
+   "recording": "BP1_AR_US1_20190525_202623.flac",
+   "pass": 563,
+   "seen": "one or few flat tones"
+  },
+  {
+   "number": 103,
+   "pile": "lost",
+   "recording": "BP1_AR_US1_20190528_185230.flac",
+   "pass": 290,
+   "seen": "one or few flat tones"
+  },
+  {
+   "number": 104,
+   "pile": "lost",
+   "recording": "BP1_AR_US1_20190525_202623.flac",
+   "pass": 460,
+   "seen": "unclear"
+  },
+  {
+   "number": 105,
+   "pile": "kept",
+   "recording": "BP2_AR_US1_20190523_211528.flac",
+   "pass": 130,
+   "seen": "series of calls"
+  },
+  {
+   "number": 106,
+   "pile": "lost",
+   "recording": "BP1_AR_US1_20190522_185247.flac",
+   "pass": 911,
+   "seen": "unclear"
+  },
+  {
+   "number": 107,
+   "pile": "lost",
+   "recording": "BP2_PC_US4_20190531_200314.flac",
+   "pass": 77,
+   "seen": "one or few flat tones"
+  },
+  {
+   "number": 108,
+   "pile": "kept",
+   "recording": "BP2_AR_US1_20190530_194019.flac",
+   "pass": 832,
+   "seen": "series of calls"
+  },
+  {
+   "number": 109,
+   "pile": "kept",
+   "recording": "BP3_AR_US1_20190521_180500.flac",
+   "pass": 485,
+   "seen": "series of calls"
+  },
+  {
+   "number": 110,
+   "pile": "lost",
+   "recording": "BP1_AR_US1_20190522_211616.flac",
+   "pass": 6,
+   "seen": "one or few flat tones"
+  },
+  {
+   "number": 111,
+   "pile": "lost",
+   "recording": "BP2_AR_US1_20190530_202727.flac",
+   "pass": 135,
+   "seen": "one or few flat tones"
+  },
+  {
+   "number": 112,
+   "pile": "lost",
+   "recording": "BP2_PC_US4_20190531_192040.flac",
+   "pass": 167,
+   "seen": "one or few flat tones"
+  },
+  {
+   "number": 113,
+   "pile": "left out",
+   "recording": "BP2_AR_US1_20190530_180600.flac",
+   "pass": 27,
+   "seen": "unclear"
+  },
+  {
+   "number": 114,
+   "pile": "kept",
+   "recording": "BP1_AR_US1_20190528_202743.flac",
+   "pass": 309,
+   "seen": "series of calls"
+  },
+  {
+   "number": 115,
+   "pile": "left out",
+   "recording": "BP1_AR_US1_20190528_211504.flac",
+   "pass": 516,
+   "seen": "one or few flat tones"
+  },
+  {
+   "number": 116,
+   "pile": "left out",
+   "recording": "BP1_AR_US1_20190525_180500.flac",
+   "pass": 118,
+   "seen": "insects or noise"
+  },
+  {
+   "number": 117,
+   "pile": "left out",
+   "recording": "BP3_AR_US1_20190521_180500.flac",
+   "pass": 156,
+   "seen": "insects or noise"
+  },
+  {
+   "number": 118,
+   "pile": "left out",
+   "recording": "BP1_AR_US1_20190528_193953.flac",
+   "pass": 379,
+   "seen": "one or few flat tones"
+  },
+  {
+   "number": 119,
+   "pile": "kept",
+   "recording": "BP2_AR_US1_20190530_202727.flac",
+   "pass": 163,
+   "seen": "series of calls"
+  },
+  {
+   "number": 120,
+   "pile": "lost",
+   "recording": "BP2_AR_US1_20190523_194012.flac",
+   "pass": 401,
+   "seen": "one or few flat tones"
+  }
+ ]
+}
