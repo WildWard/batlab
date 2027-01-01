@@ -844,7 +844,7 @@ So the share of real bats that is lost after 100 answers is roughly one in ten, 
 
 ## Tests 32 to 34: finding the bats in the pile "not a bat" (1 January 2027, rules in [PROTOCOL_BAT_OR_NOT.md](PROTOCOL_BAT_OR_NOT.md); `tools/second_look.py`, `tools/bat_or_not_more.py`, `tools/split_vote.py`) Three no
 
-Test 31 showed that Listen takes some bats for "not a bat". Three cheap ways to get them back, on the same passes of the same evenings. None of them goes into Listen.
+Test 31 showed that Listen takes some bats for "not a bat". Four cheap ways to get them back, in three tests, on the same passes of the same evenings. None of them goes into Listen.
 
 **Test 32, A: a second look at the pile, the most bat-like first.** After 100 answers the first quarter of the pile, about 240 passes, holds 53%, 55% and 59.5% of the bats in it (by chance 25%). 60% was needed at every site. No. The first tenth holds 26 to 32% of them, the first half 75 to 83%.
 
@@ -867,7 +867,7 @@ Test 31 showed that Listen takes some bats for "not a bat". Three cheap ways to 
 
 Half a point on average with the library, 3 were needed. No. The first run of this test gave exactly 0.0 everywhere, because it had loaded the program without the change; the script now puts the rule in itself.
 
-**What these tests do say.** How many bats are lost depends on the answers and not on the recipe. With 30 passes marked "not a bat" and only 10 bats named, three in ten bats are lost, with 100 mixed answers about one in nine. Between 200 and 1,000 answers it hardly changes any more (`tools/second_look_why.py`), partly because some of these marked passes show no bat (Test 31). So the advice to a user is: name bats early, at least as many as you mark as noise, and look through what is left out. **Limits** as in Test 31: the same recordings for the fourth time or more, three sites in one plantation, a simulated user.
+**What these tests do say.** How many bats are lost depends on the answers and not on the recipe. With 30 passes marked "not a bat" and only 10 bats named, three in ten bats are lost, with 100 mixed answers about one in nine. At the very start it is worse: after 10 times "not a bat" and only three named bats about half of the bats are lost (46 to 54%), with ten of each 17 to 19% (seen afterwards, `tools/early_answers.py`, 12 runs for each site). Between 200 and 1,000 answers it hardly changes any more (`tools/second_look_why.py`), partly because some of these marked passes show no bat (Test 31). So the advice to a user is: name bats early, at least as many as you mark as noise, and look through what is left out. **Limits** as in Test 31: the same recordings for the fourth time or more, three sites in one plantation, a simulated user.
 
 ## Test 35: counting the bat passes of a night from passes drawn at random (1 January 2027, rules in [PROTOCOL_COUNT.md](PROTOCOL_COUNT.md); `tools/count_night.py`) Yes
 
@@ -886,7 +886,7 @@ Eight evenings at two sites in Sumatra (Darras et al. 2021, CC BY, see Test 17),
 | BP3 2019-05-24 | 3,755 | 17% | 420 | 94% | 17% | 1250 | 57% |
 | BP3 2019-05-31 | 4,663 | 12% | 600 | 92% | 19% | 1720 | 24% |
 
-**It passes both rules.** The truth is inside in at least 91.5% of the runs at every night (90% was needed), and the middle night takes 150 answers (350 were allowed; the two in the middle take 130 and 170). The night with the smallest share of bats takes 600. These are middle values: on that night about 690 answers are enough in 95% of the runs. For plus and minus 30% it takes 100 to 290. The other numbers the rules ask for are in `results/count_night.json`.
+**It passes both rules.** The truth is inside in at least 91.5% of the runs at every night (90% was needed), and the middle night takes 150 answers (350 were allowed; the two in the middle take 130 and 170). The night with the smallest share of bats takes 600. These are middle values: on that night 690 answers are enough in 9 of 10 runs. For plus and minus 30% it takes 100 to 290. The other numbers the rules ask for are in `results/count_night.json`.
 
 **Where it breaks: wrong answers when only few of the passes are bats.** When one answer in twenty is wrong, the truth is inside in only 24% of the runs at the last night of the table. It has the most passes of all eight, but only 12% of them are bats. So most mistakes turn noise into bats, and the count comes out too high. No number of answers repairs that. Where a third of the passes or more are bats it hardly matters.
 
