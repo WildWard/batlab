@@ -838,7 +838,7 @@ Listen's table `activity.csv` leaves out passes that only Listen takes for "not 
 - *On pictures* (`tools/junk_pages_pictures.py`, `results/junk_pages_seen.json`): 40 of the marked passes Listen loses even after 1,000 answers, mixed with 80 others and judged without knowing which is which. 14 of the 40 show a row of bat calls, 10 only insects or noise, 10 one or a few flat tones, 6 are unclear. Of 40 marked passes that Listen keeps, 35 show a row of bat calls. The looking was done by an AI, not by a bat expert.
 - *By pitch* (`tools/junk_pages_pitch.py`): when the pass also has to lie at the pitch of the expert's box, 12% are lost after 100 answers, and 9% when its calls are clear as well. Of the marked passes at another pitch it is 64%. An expert's box covers everything that sounds during that time, insects too.
 
-So the share of real bats that is lost after 100 answers is roughly one in ten, and somewhere between 5 and 15 in 100 by the way of counting. The next version of Listen writes into that table how many passes were left out unchecked.
+So the share of real bats that is lost after 100 answers is roughly one in ten, and somewhere between 5 and 15 in 100 by the way of counting. Since version 0.7.0 Listen writes into that table how many passes were left out unchecked.
 
 **Limits.** Three sites in one oil palm plantation, recordings used before in Tests 17, 20 and 24, half bats and half not by our choice, and a simulated user who answers like the expert marks and says only "bat" or "not a bat", while the app's user names species. About 14 in 100 passes without a mark are probably bats (Test 17). The calls were measured with Listen as it was before the echo repair of 30 December, and an answer counts once here and three times in Listen. A reviewer, an AI agent of the project, put both right and got 26, 19 and 41% cleared and the same table within half a point.
 
@@ -846,11 +846,11 @@ So the share of real bats that is lost after 100 answers is roughly one in ten, 
 
 Test 31 showed that Listen takes some bats for "not a bat". Three cheap ways to get them back, on the same passes of the same evenings. None of them goes into Listen.
 
-**Test 32, A: a second look at the pile, the most bat-like first.** After 100 answers the first quarter of the pile holds 53%, 55% and 59.5% of the bats in it (by chance 25%). 60% was needed at every site. No.
+**Test 32, A: a second look at the pile, the most bat-like first.** After 100 answers the first quarter of the pile, about 240 passes, holds 53%, 55% and 59.5% of the bats in it (by chance 25%). 60% was needed at every site. No. The first tenth holds 26 to 32% of them, the first half 75 to 83%.
 
-**Test 32, B: ask about the passes Listen is least sure of,** instead of random ones. After 100 answers 3.0, 3.7 and 4.6 points fewer bats are lost, and about as many of the others are taken for bats. 4 points were needed at every site. No, but close, and better at all three. It fits what Test 30 saw for rare frogs, so it deserves a test on fresh recordings.
+**Test 32, B: ask about the passes Listen is least sure of,** instead of random ones. After 100 answers 3.0, 3.7 and 4.6 points fewer bats are lost, and about as many of the others are taken for bats. 4 points were needed at every site. No, but close, and better at all three. After 200 answers it is 1.6, 3.8 and 3.2 points. The other numbers the rules ask for are in `results/second_look.json`. It fits what Test 30 saw for rare frogs, so it deserves a test on fresh recordings.
 
-**Test 33: use what Listen measures and ignores** (how many calls, how loud, in what rhythm, and what else is heard within a minute). Developed on one site, confirmed once on the other two. The error falls by 0.2 and 0.3 points, 2 were needed. No. Worth keeping from it: when a bat has to lie at the pitch of the expert's box, Listen as it is ranks a bat above something else in 93.4% and 93.5% of the cases at these two sites after 100 answers from the same site. Test 17 gave 90%, with answers from the other sites and matched by time only.
+**Test 33: use what Listen measures and ignores** (how many calls, how loud, in what rhythm, and what else is heard within a minute). Developed on one site, confirmed once on the other two. What else is heard brought nothing on the first site, so only the rest went on. The error falls by 0.2 and 0.3 points, 2 were needed. No. Worth keeping from it: when a bat has to lie at the pitch of the expert's box, Listen as it is ranks a bat above something else in 93.4% and 93.5% of the cases at these two sites after 100 answers from the same site. Test 17 gave 90%, with answers from the other sites and matched by time only.
 
 **Test 34: "not a bat" must beat all bats together.** It is one answer against a whole library, so unsure about the kind, the bats might share the votes. With the app's own code, old and new rule on the same answers:
 
@@ -873,7 +873,7 @@ Half a point on average with the library, 3 were needed. No. The first run of th
 
 Nobody answers 4,000 passes of one night. But if the passes to answer are drawn at random, the share of bats among the answers is a fair guess for the whole night, with a range that can be worked out, whatever the program thinks of the passes. The user answers 100, then ten at a time, until the range is within plus and minus 20%.
 
-Eight nights at two sites of the evenings in Sumatra, 200 runs each. The truth is the experts' marks.
+Eight evenings at two sites in Sumatra (Darras et al. 2021, CC BY, see Test 17), one to four hours each and none after 22:04, 200 runs each. The truth is the experts' marks. The user is a script that draws from the same marks: no person has counted a night with it in this test, and the hours after 22:04 were never looked at.
 
 | Site and night | Passes | Under a bat mark | Answers needed, plus and minus 20% (median) | Truth inside the range | Error in 9 of 10 runs at most | Answers for 10% | Truth inside when one answer in twenty is wrong |
 |---|---|---|---|---|---|---|---|
@@ -886,11 +886,11 @@ Eight nights at two sites of the evenings in Sumatra, 200 runs each. The truth i
 | BP3 2019-05-24 | 3,755 | 17% | 420 | 94% | 17% | 1250 | 57% |
 | BP3 2019-05-31 | 4,663 | 12% | 600 | 92% | 19% | 1720 | 24% |
 
-**It passes both rules.** The truth is inside in at least 91.5% of the runs at every night (90% was needed), and the middle night takes 150 answers (350 were allowed; the two in the middle take 130 and 170). The quietest night takes 600.
+**It passes both rules.** The truth is inside in at least 91.5% of the runs at every night (90% was needed), and the middle night takes 150 answers (350 were allowed; the two in the middle take 130 and 170). The night with the smallest share of bats takes 600. These are middle values: on that night about 690 answers are enough in 95% of the runs. For plus and minus 30% it takes 100 to 290. The other numbers the rules ask for are in `results/count_night.json`.
 
-**Where it breaks: wrong answers on quiet nights.** When one answer in twenty is wrong, the truth is inside in only 24% of the runs at the quietest night. Most passes there are no bats, so most mistakes turn noise into bats, and the count comes out too high. No number of answers repairs that. On busy nights it hardly matters.
+**Where it breaks: wrong answers when only few of the passes are bats.** When one answer in twenty is wrong, the truth is inside in only 24% of the runs at the last night of the table. It has the most passes of all eight, but only 12% of them are bats. So most mistakes turn noise into bats, and the count comes out too high. No number of answers repairs that. Where a third of the passes or more are bats it hardly matters.
 
-**Seen afterwards: a whole site costs no more than a night** (`tools/count_site.py`). How many answers it takes depends on the share of bats and hardly on the number of passes. So all nights of a site can be counted together:
+**Seen afterwards: a whole site costs no more than a night** (`tools/count_site.py`). How many answers it takes depends on the share of bats and hardly on the number of passes. So all nights of a site can be counted together. Here those with 1,000 passes or more, as above:
 
 | Site | Nights | Passes | Under a bat mark | Answers for 20% (median) | Truth inside the range | Answers for 10% |
 |---|---|---|---|---|---|---|
@@ -900,7 +900,11 @@ Eight nights at two sites of the evenings in Sumatra, 200 runs each. The truth i
 
 With one fixed random order for the whole site, the answers are at the same time the first ones of every single night, so nothing is answered twice. BP1 is the site the idea was tried on before the rules were written.
 
-**What it is not.** It counts passes, not animals: one bat can pass fifty times. Nights differ by far more than 20%, so one counted night says little about a place. A rare kind is not counted well, and not finding it does not mean that it is not there. The eight nights come from one plantation. The method is not ours: Navine and others used a set number of random clips per species for birds (2024, [doi 10.3389/fbirs.2024.1380636](https://doi.org/10.3389/fbirs.2024.1380636)), and people who count bats work with validated samples too.
+**What it is not.** It counts passes, not animals: one bat can pass fifty times. Nights differ by far more than 20%, so one counted night says little about a place. A rare kind is not counted well, and not finding it does not mean that it is not there. The eight nights come from one plantation. The idea is not ours. Navine and others (2024, [doi 10.3389/fbirs.2024.1380636](https://doi.org/10.3389/fbirs.2024.1380636)) estimate from checked clips how often a bird calls, whatever the program's score. They draw the clips from groups sorted by that score, which can save answers. We draw from all passes alike, a plain random sample. People who count bats work with validated samples too.
+
+**As it is built into Listen 0.7.0** it does a little more than the test. What was seen fewer than five times gets a range that starts lower, because a rare kind is only in the table at all when it happened to be drawn. What somebody has looked at outside the draw is certain and bounds the range. A recording that lies in the folder twice gets two places in the draw. A label for a whole group is no answer, because nobody looked at each pass. With Listen's own code, looked at after every single answer and stopped at the first "good enough", the truth is inside in 94.8 to 96.1% of 2,500 runs for each of the eight evenings (`tools/count_promise.py`, no wrong answers).
+
+**Put right before it was published.** AI reviewers of the project found most of these points, and that the rules say the nights hold 12 to 59% bats. By the definition of the test it is 12 to 66%.
 
 ## The finished program: WildWard Listen 0.6.0 (30 December 2026, `tools/measure_library.py`, `tools/final_listen.py`)
 

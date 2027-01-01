@@ -65,3 +65,9 @@ Species naming is not touched by this. If the answer is yes, it goes into Listen
 - without a library, the error does not rise by more than 1 point for any way of answering.
 
 The recordings are the same as in Tests 17, 20, 31, 32 and 33.
+
+## Put right afterwards (1 January 2027, after the tests)
+
+The rules above stay as they were written. Two places in them need a word:
+- Test 33 says "on pictures most of them are not clear bats (Test 32)". The pictures belong to Test 31.
+- Test 34 says that reviewers measured losses of 20 to 58%. These runs are not in this repository. The 20% is the mean after 25 random answers with a library. The 58% is one of three single runs (29, 58 and 68%) with only three bats named and ten passes marked "not a bat". A second reviewer got 60% on average in 12 runs of that case. The published table of Test 34 does not hold it.

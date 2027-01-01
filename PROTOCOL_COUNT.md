@@ -23,3 +23,9 @@
 **Also reported:** answers needed for each night, the error of the estimate, the same with 10% and 30% instead of 20%, and what happens when the user is wrong in one of twenty answers.
 
 If yes, it is worth building into Listen as "Count this night". It counts bats or kinds of bats. It never says that a rare kind is not there.
+
+## Put right afterwards (1 January 2027, after the test)
+
+The rules above stay as they were written. Two sentences in them are not right:
+- *Navine and others* did something close, not the same. They draw the clips to check from groups sorted by the program's score. Here every pass has the same chance.
+- "12 to 59% bats" was the agent's own count of six nights. By the definition of this test the eight nights hold 12 to 66%.
