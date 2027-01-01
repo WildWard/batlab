@@ -869,7 +869,7 @@ Half a point on average with the library, 3 were needed. No. The first run of th
 
 **What these tests do say.** How many bats are lost depends on the answers and not on the recipe. With 30 passes marked "not a bat" and only 10 bats named, three in ten bats are lost, with 100 mixed answers about one in nine. Between 200 and 1,000 answers it hardly changes any more (`tools/second_look_why.py`), partly because some of these marked passes show no bat (Test 31). So the advice to a user is: name bats early, at least as many as you mark as noise, and look through what is left out. **Limits** as in Test 31: the same recordings for the fourth time or more, three sites in one plantation, a simulated user.
 
-## Test 35: counting the bat passes of a night from random answers (1 January 2027, rules in [PROTOCOL_COUNT.md](PROTOCOL_COUNT.md); `tools/count_night.py`) Yes
+## Test 35: counting the bat passes of a night from passes drawn at random (1 January 2027, rules in [PROTOCOL_COUNT.md](PROTOCOL_COUNT.md); `tools/count_night.py`) Yes
 
 Nobody answers 4,000 passes of one night. But if the passes to answer are drawn at random, the share of bats among the answers is a fair guess for the whole night, with a range that can be worked out, whatever the program thinks of the passes. The user answers 100, then ten at a time, until the range is within plus and minus 20%.
 
