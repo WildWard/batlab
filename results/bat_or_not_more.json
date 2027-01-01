@@ -1,0 +1,212 @@
+{
+ "development, BP1": {
+  "as it is": {
+   "25": {
+    "bats lost": 0.135,
+    "others kept": 0.115,
+    "AUC": 0.94
+   },
+   "100": {
+    "bats lost": 0.113,
+    "others kept": 0.101,
+    "AUC": 0.95
+   },
+   "200": {
+    "bats lost": 0.108,
+    "others kept": 0.096,
+    "AUC": 0.953
+   }
+  },
+  "clear, 3 times": {
+   "25": {
+    "bats lost": 0.133,
+    "others kept": 0.113,
+    "AUC": 0.94
+   },
+   "100": {
+    "bats lost": 0.111,
+    "others kept": 0.1,
+    "AUC": 0.951
+   },
+   "200": {
+    "bats lost": 0.106,
+    "others kept": 0.095,
+    "AUC": 0.954
+   }
+  },
+  "clear, 30 times": {
+   "25": {
+    "bats lost": 0.126,
+    "others kept": 0.113,
+    "AUC": 0.941
+   },
+   "100": {
+    "bats lost": 0.112,
+    "others kept": 0.102,
+    "AUC": 0.951
+   },
+   "200": {
+    "bats lost": 0.105,
+    "others kept": 0.095,
+    "AUC": 0.953
+   }
+  },
+  "around, 3 times": {
+   "25": {
+    "bats lost": 0.133,
+    "others kept": 0.114,
+    "AUC": 0.94
+   },
+   "100": {
+    "bats lost": 0.111,
+    "others kept": 0.102,
+    "AUC": 0.95
+   },
+   "200": {
+    "bats lost": 0.107,
+    "others kept": 0.097,
+    "AUC": 0.953
+   }
+  },
+  "around, 30 times": {
+   "25": {
+    "bats lost": 0.131,
+    "others kept": 0.113,
+    "AUC": 0.94
+   },
+   "100": {
+    "bats lost": 0.11,
+    "others kept": 0.107,
+    "AUC": 0.95
+   },
+   "200": {
+    "bats lost": 0.105,
+    "others kept": 0.098,
+    "AUC": 0.953
+   }
+  },
+  "clear+around, 3 times": {
+   "25": {
+    "bats lost": 0.132,
+    "others kept": 0.113,
+    "AUC": 0.941
+   },
+   "100": {
+    "bats lost": 0.11,
+    "others kept": 0.101,
+    "AUC": 0.951
+   },
+   "200": {
+    "bats lost": 0.106,
+    "others kept": 0.096,
+    "AUC": 0.954
+   }
+  },
+  "clear+around, 30 times": {
+   "25": {
+    "bats lost": 0.127,
+    "others kept": 0.113,
+    "AUC": 0.942
+   },
+   "100": {
+    "bats lost": 0.109,
+    "others kept": 0.107,
+    "AUC": 0.95
+   },
+   "200": {
+    "bats lost": 0.103,
+    "others kept": 0.096,
+    "AUC": 0.953
+   }
+  }
+ },
+ "chosen": "clear, 3 times",
+ "confirmation": {
+  "BP2": {
+   "as it is": {
+    "25": {
+     "bats lost": 0.13,
+     "others kept": 0.198,
+     "AUC": 0.917
+    },
+    "100": {
+     "bats lost": 0.131,
+     "others kept": 0.147,
+     "AUC": 0.934
+    },
+    "200": {
+     "bats lost": 0.125,
+     "others kept": 0.137,
+     "AUC": 0.938
+    }
+   },
+   "clear, 3 times": {
+    "25": {
+     "bats lost": 0.127,
+     "others kept": 0.196,
+     "AUC": 0.919
+    },
+    "100": {
+     "bats lost": 0.129,
+     "others kept": 0.145,
+     "AUC": 0.935
+    },
+    "200": {
+     "bats lost": 0.123,
+     "others kept": 0.135,
+     "AUC": 0.94
+    }
+   }
+  },
+  "BP3": {
+   "as it is": {
+    "25": {
+     "bats lost": 0.201,
+     "others kept": 0.182,
+     "AUC": 0.897
+    },
+    "100": {
+     "bats lost": 0.135,
+     "others kept": 0.126,
+     "AUC": 0.935
+    },
+    "200": {
+     "bats lost": 0.111,
+     "others kept": 0.123,
+     "AUC": 0.942
+    }
+   },
+   "clear, 3 times": {
+    "25": {
+     "bats lost": 0.197,
+     "others kept": 0.178,
+     "AUC": 0.9
+    },
+    "100": {
+     "bats lost": 0.132,
+     "others kept": 0.123,
+     "AUC": 0.937
+    },
+    "200": {
+     "bats lost": 0.111,
+     "others kept": 0.118,
+     "AUC": 0.944
+    }
+   }
+  }
+ },
+ "error, points less": {
+  "BP2": {
+   "25": 0.3,
+   "100": 0.2,
+   "200": 0.2
+  },
+  "BP3": {
+   "25": 0.4,
+   "100": 0.3,
+   "200": 0.3
+  }
+ },
+ "yes": false,
+ "seconds": 90
+}

@@ -1,0 +1,137 @@
+{
+ "library": {
+  "25 random": {
+   "old": {
+    "bats lost": 0.17,
+    "noise kept": 0.154
+   },
+   "new": {
+    "bats lost": 0.139,
+    "noise kept": 0.182
+   },
+   "error, points less": 0.1,
+   "by site, points less": {
+    "BP1": -0.1,
+    "BP2": 0.4,
+    "BP3": 0.0
+   }
+  },
+  "100 random": {
+   "old": {
+    "bats lost": 0.112,
+    "noise kept": 0.151
+   },
+   "new": {
+    "bats lost": 0.097,
+    "noise kept": 0.166
+   },
+   "error, points less": 0.0,
+   "by site, points less": {
+    "BP1": -0.1,
+    "BP2": 0.0,
+    "BP3": 0.1
+   }
+  },
+  "30 no bat, 10 bats": {
+   "old": {
+    "bats lost": 0.308,
+    "noise kept": 0.081
+   },
+   "new": {
+    "bats lost": 0.277,
+    "noise kept": 0.091
+   },
+   "error, points less": 1.1,
+   "by site, points less": {
+    "BP1": 1.1,
+    "BP2": 1.0,
+    "BP3": 1.1
+   }
+  },
+  "75 no bat, 25 bats": {
+   "old": {
+    "bats lost": 0.216,
+    "noise kept": 0.087
+   },
+   "new": {
+    "bats lost": 0.189,
+    "noise kept": 0.095
+   },
+   "error, points less": 0.9,
+   "by site, points less": {
+    "BP1": 0.9,
+    "BP2": 1.2,
+    "BP3": 0.8
+   }
+  }
+ },
+ "no library": {
+  "25 random": {
+   "old": {
+    "bats lost": 0.184,
+    "noise kept": 0.145
+   },
+   "new": {
+    "bats lost": 0.162,
+    "noise kept": 0.156
+   },
+   "error, points less": 0.6,
+   "by site, points less": {
+    "BP1": 0.5,
+    "BP2": 0.8,
+    "BP3": 0.4
+   }
+  },
+  "100 random": {
+   "old": {
+    "bats lost": 0.116,
+    "noise kept": 0.15
+   },
+   "new": {
+    "bats lost": 0.107,
+    "noise kept": 0.158
+   },
+   "error, points less": 0.1,
+   "by site, points less": {
+    "BP1": -0.1,
+    "BP2": 0.1,
+    "BP3": 0.2
+   }
+  },
+  "30 no bat, 10 bats": {
+   "old": {
+    "bats lost": 0.328,
+    "noise kept": 0.075
+   },
+   "new": {
+    "bats lost": 0.311,
+    "noise kept": 0.079
+   },
+   "error, points less": 0.6,
+   "by site, points less": {
+    "BP1": 0.8,
+    "BP2": 0.4,
+    "BP3": 0.8
+   }
+  },
+  "75 no bat, 25 bats": {
+   "old": {
+    "bats lost": 0.229,
+    "noise kept": 0.084
+   },
+   "new": {
+    "bats lost": 0.216,
+    "noise kept": 0.088
+   },
+   "error, points less": 0.5,
+   "by site, points less": {
+    "BP1": 0.3,
+    "BP2": 0.5,
+    "BP3": 0.7
+   }
+  }
+ },
+ "goes into Listen": false,
+ "library, mean points less": 0.5,
+ "seconds": 25
+}

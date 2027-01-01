@@ -842,6 +842,33 @@ So the share of real bats that is lost after 100 answers is roughly one in ten, 
 
 **Limits.** Three sites in one oil palm plantation, recordings used before in Tests 17, 20 and 24, half bats and half not by our choice, and a simulated user who answers like the expert marks and says only "bat" or "not a bat", while the app's user names species. About 14 in 100 passes without a mark are probably bats (Test 17). The calls were measured with Listen as it was before the echo repair of 30 December, and an answer counts once here and three times in Listen. A reviewer, an AI agent of the project, put both right and got 26, 19 and 41% cleared and the same table within half a point.
 
+## Tests 32 to 34: finding the bats in the pile "not a bat" (1 January 2027, rules in [PROTOCOL_BAT_OR_NOT.md](PROTOCOL_BAT_OR_NOT.md); `tools/second_look.py`, `tools/bat_or_not_more.py`, `tools/split_vote.py`) Three no
+
+Test 31 showed that Listen takes some bats for "not a bat". Three cheap ways to get them back, on the same passes of the same evenings. None of them goes into Listen.
+
+**Test 32, A: a second look at the pile, the most bat-like first.** After 100 answers the first quarter of the pile holds 53%, 55% and 59.5% of the bats in it (by chance 25%). 60% was needed at every site. No.
+
+**Test 32, B: ask about the passes Listen is least sure of,** instead of random ones. After 100 answers 3.0, 3.7 and 4.6 points fewer bats are lost, and about as many of the others are taken for bats. 4 points were needed at every site. No, but close, and better at all three. It fits what Test 30 saw for rare frogs, so it deserves a test on fresh recordings.
+
+**Test 33: use what Listen measures and ignores** (how many calls, how loud, in what rhythm, and what else is heard within a minute). Developed on one site, confirmed once on the other two. The error falls by 0.2 and 0.3 points, 2 were needed. No. Worth keeping from it: when a bat has to lie at the pitch of the expert's box, Listen as it is ranks a bat above something else in 93.4% and 93.5% of the cases at these two sites after 100 answers from the same site. Test 17 gave 90%, with answers from the other sites and matched by time only.
+
+**Test 34: "not a bat" must beat all bats together.** It is one answer against a whole library, so unsure about the kind, the bats might share the votes. With the app's own code, old and new rule on the same answers:
+
+| Situation | Bats lost, old rule | new | Others kept, old rule | new | Error, points less |
+|---|---|---|---|---|---|
+| library, 25 random | 17% | 14% | 15% | 18% | 0.1 |
+| library, 100 random | 11% | 10% | 15% | 17% | 0.0 |
+| library, 30 no bat, 10 bats | 31% | 28% | 8% | 9% | 1.1 |
+| library, 75 no bat, 25 bats | 22% | 19% | 9% | 10% | 0.9 |
+| no library, 25 random | 18% | 16% | 14% | 16% | 0.6 |
+| no library, 100 random | 12% | 11% | 15% | 16% | 0.1 |
+| no library, 30 no bat, 10 bats | 33% | 31% | 8% | 8% | 0.6 |
+| no library, 75 no bat, 25 bats | 23% | 22% | 8% | 9% | 0.5 |
+
+Half a point on average with the library, 3 were needed. No. The first run of this test gave exactly 0.0 everywhere, because it had loaded the program without the change; the script now puts the rule in itself.
+
+**What these tests do say.** How many bats are lost depends on the answers and not on the recipe. With 30 passes marked "not a bat" and only 10 bats named, three in ten bats are lost, with 100 mixed answers about one in nine. Between 200 and 1,000 answers it hardly changes any more (`tools/second_look_why.py`), partly because some of these marked passes show no bat (Test 31). So the advice to a user is: name bats early, at least as many as you mark as noise, and look through what is left out. **Limits** as in Test 31: the same recordings for the fourth time or more, three sites in one plantation, a simulated user.
+
 ## The finished program: WildWard Listen 0.6.0 (30 December 2026, `tools/measure_library.py`, `tools/final_listen.py`)
 
 Nothing is chosen here. These are the recipes of Tests 18, 21 and 23 once more, with the measurements and the rule for named bats that go out with version 0.6.0. The sound is cut by our test scripts here, the five loudest windows of a recording and one answer per recording. With the app's own pass finder (up to two clear passes from each of 566 of these recordings) it comes out the same: 81% at places it knows, 47% at a new place with nothing named, 84% after three named recordings. Library recordings, 95% intervals over places.

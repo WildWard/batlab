@@ -1,0 +1,125 @@
+{
+ "runs": 20,
+ "sites": {
+  "BP1": {
+   "A": {
+    "pile": 982.95,
+    "bats in it": 153.6,
+    "share of all unanswered bats": 0.161,
+    "first tenth": 0.292,
+    "first quarter": 0.534,
+    "first half": 0.752,
+    "first quarter, worst run": 0.452
+   },
+   "B": {
+    "random, 100": {
+     "bats taken for not a bat": 0.16,
+     "others taken for a bat": 0.142,
+     "bats among the answers": 0.518
+    },
+    "random, 200": {
+     "bats taken for not a bat": 0.137,
+     "others taken for a bat": 0.131,
+     "bats among the answers": 0.511
+    },
+    "least sure, 100": {
+     "bats taken for not a bat": 0.13,
+     "others taken for a bat": 0.121,
+     "bats among the answers": 0.486
+    },
+    "least sure, 200": {
+     "bats taken for not a bat": 0.121,
+     "others taken for a bat": 0.115,
+     "bats among the answers": 0.47
+    }
+   },
+   "A passes": false,
+   "B passes": false,
+   "B, points won and lost": [
+    3.0,
+    -2.1
+   ]
+  },
+  "BP2": {
+   "A": {
+    "pile": 946.45,
+    "bats in it": 167.2,
+    "share of all unanswered bats": 0.176,
+    "first tenth": 0.261,
+    "first quarter": 0.546,
+    "first half": 0.78,
+    "first quarter, worst run": 0.462
+   },
+   "B": {
+    "random, 100": {
+     "bats taken for not a bat": 0.173,
+     "others taken for a bat": 0.166,
+     "bats among the answers": 0.481
+    },
+    "random, 200": {
+     "bats taken for not a bat": 0.167,
+     "others taken for a bat": 0.162,
+     "bats among the answers": 0.484
+    },
+    "least sure, 100": {
+     "bats taken for not a bat": 0.136,
+     "others taken for a bat": 0.171,
+     "bats among the answers": 0.476
+    },
+    "least sure, 200": {
+     "bats taken for not a bat": 0.129,
+     "others taken for a bat": 0.162,
+     "bats among the answers": 0.476
+    }
+   },
+   "A passes": false,
+   "B passes": false,
+   "B, points won and lost": [
+    3.7,
+    0.5
+   ]
+  },
+  "BP3": {
+   "A": {
+    "pile": 923.25,
+    "bats in it": 131.65,
+    "share of all unanswered bats": 0.138,
+    "first tenth": 0.315,
+    "first quarter": 0.595,
+    "first half": 0.83,
+    "first quarter, worst run": 0.494
+   },
+   "B": {
+    "random, 100": {
+     "bats taken for not a bat": 0.154,
+     "others taken for a bat": 0.145,
+     "bats among the answers": 0.486
+    },
+    "random, 200": {
+     "bats taken for not a bat": 0.134,
+     "others taken for a bat": 0.146,
+     "bats among the answers": 0.494
+    },
+    "least sure, 100": {
+     "bats taken for not a bat": 0.108,
+     "others taken for a bat": 0.157,
+     "bats among the answers": 0.516
+    },
+    "least sure, 200": {
+     "bats taken for not a bat": 0.102,
+     "others taken for a bat": 0.145,
+     "bats among the answers": 0.477
+    }
+   },
+   "A passes": false,
+   "B passes": true,
+   "B, points won and lost": [
+    4.6,
+    1.2
+   ]
+  }
+ },
+ "A goes into Listen": false,
+ "B goes into Listen": false,
+ "seconds": 100
+}
