@@ -53,7 +53,8 @@ def clearest(a):
 def make(job):
     """One recording: its two pictures and its sound. Gives back what the page has to know about it."""
     out, number, bat, uid, clip, main, example = job; sr = detect.SR; clip = signal.sosfiltfilt(signal.butter(4, 15000, "highpass", fs=sr, output="sos"), clip.astype(float))
-    quiet = np.percentile(loudness(clip, sr, 256)[1], 30, axis=1); loud = sorted(main, key=lambda c: c.snr_db)[int(.7 * len(main))]; t = np.array([c.t_start for c in main]); w = np.array([c.snr_db for c in main]); starts = [max(0.0, c.t_start - .02) for c in main]; s = max(starts, key=lambda a: w[(t >= a) & (t + .01 <= a + ROW)].sum())
+    quiet = np.percentile(loudness(clip, sr, 256)[1], 30, axis=1); at, ms = (np.median([getattr(c, k) for c in main]) for k in ("f_char_khz", "duration_ms")); fits = [c for c in main if abs(c.f_char_khz / at - 1) < .15 and .5 < c.duration_ms / ms < 2] or main     # a noise can lie among the calls, and two can run into one
+    loud = sorted(fits, key=lambda c: c.snr_db)[int(.7 * len(fits))]; t = np.array([c.t_start for c in main]); w = np.array([c.snr_db for c in main]); starts = [max(0.0, c.t_start - .02) for c in main]; s = max(starts, key=lambda a: w[(t >= a) & (t + .01 <= a + ROW)].sum())
     def piece(a, seconds):
         a = int(a * sr); n = int(seconds * sr); pad = max(0, -a); x = clip[max(0, a): a + n]; return np.pad(x, (pad, n - pad - len(x)) if n - pad - len(x) > 0 else (pad, 0))[:n]
     middle = loud.t_start + loud.duration_ms / 2000; light(piece(middle - ONE / 2 - EDGE, ONE + 2 * EDGE), sr, quiet, 76, 480).save(out / f"{number}.webp", quality=82, method=6)
