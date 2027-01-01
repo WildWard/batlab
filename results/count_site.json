@@ -1,0 +1,50 @@
+{
+ "runs": 200,
+ "sites": {
+  "BP1": {
+   "nights": 5,
+   "passes": 15018,
+   "share": 0.384,
+   "20%": {
+    "answers, median": 160,
+    "truth inside": 0.965,
+    "error, 9 of 10 runs": 0.162
+   },
+   "10%": {
+    "answers, median": 600,
+    "truth inside": 0.96,
+    "error, 9 of 10 runs": 0.077
+   }
+  },
+  "BP2": {
+   "nights": 5,
+   "passes": 13184,
+   "share": 0.482,
+   "20%": {
+    "answers, median": 110,
+    "truth inside": 0.945,
+    "error, 9 of 10 runs": 0.162
+   },
+   "10%": {
+    "answers, median": 400,
+    "truth inside": 0.97,
+    "error, 9 of 10 runs": 0.086
+   }
+  },
+  "BP3": {
+   "nights": 3,
+   "passes": 12103,
+   "share": 0.177,
+   "20%": {
+    "answers, median": 435,
+    "truth inside": 0.95,
+    "error, 9 of 10 runs": 0.16
+   },
+   "10%": {
+    "answers, median": 1570,
+    "truth inside": 0.925,
+    "error, 9 of 10 runs": 0.089
+   }
+  }
+ }
+}

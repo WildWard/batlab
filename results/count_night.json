@@ -1,0 +1,272 @@
+{
+ "runs": 200,
+ "nights": {
+  "BP2 2019-05-30": {
+   "passes": 3269,
+   "bats": 2016,
+   "share": 0.617,
+   "20%": {
+    "answers, median": 100,
+    "answers, 9 of 10 runs": 100,
+    "truth inside": 0.975,
+    "error, median": 0.054,
+    "error, 9 of 10 runs": 0.119
+   },
+   "10%": {
+    "answers, median": 220,
+    "answers, 9 of 10 runs": 260,
+    "truth inside": 0.945,
+    "error, median": 0.034,
+    "error, 9 of 10 runs": 0.081
+   },
+   "30%": {
+    "answers, median": 100,
+    "answers, 9 of 10 runs": 100,
+    "truth inside": 0.945,
+    "error, median": 0.054,
+    "error, 9 of 10 runs": 0.124
+   },
+   "20%, one answer in twenty wrong": {
+    "answers, median": 100,
+    "answers, 9 of 10 runs": 100,
+    "truth inside": 0.94,
+    "error, median": 0.07,
+    "error, 9 of 10 runs": 0.141
+   }
+  },
+  "BP2 2019-05-23": {
+   "passes": 4597,
+   "bats": 1639,
+   "share": 0.357,
+   "20%": {
+    "answers, median": 170,
+    "answers, 9 of 10 runs": 210,
+    "truth inside": 0.945,
+    "error, median": 0.07,
+    "error, 9 of 10 runs": 0.171
+   },
+   "10%": {
+    "answers, median": 610,
+    "answers, 9 of 10 runs": 660,
+    "truth inside": 0.95,
+    "error, median": 0.035,
+    "error, 9 of 10 runs": 0.081
+   },
+   "30%": {
+    "answers, median": 100,
+    "answers, 9 of 10 runs": 100,
+    "truth inside": 0.94,
+    "error, median": 0.094,
+    "error, 9 of 10 runs": 0.234
+   },
+   "20%, one answer in twenty wrong": {
+    "answers, median": 160,
+    "answers, 9 of 10 runs": 190,
+    "truth inside": 0.935,
+    "error, median": 0.068,
+    "error, 9 of 10 runs": 0.208
+   }
+  },
+  "BP2 2019-05-26": {
+   "passes": 3221,
+   "bats": 1375,
+   "share": 0.427,
+   "20%": {
+    "answers, median": 130,
+    "answers, 9 of 10 runs": 150,
+    "truth inside": 0.945,
+    "error, median": 0.063,
+    "error, 9 of 10 runs": 0.153
+   },
+   "10%": {
+    "answers, median": 450,
+    "answers, 9 of 10 runs": 490,
+    "truth inside": 0.94,
+    "error, median": 0.037,
+    "error, 9 of 10 runs": 0.091
+   },
+   "30%": {
+    "answers, median": 100,
+    "answers, 9 of 10 runs": 100,
+    "truth inside": 0.93,
+    "error, median": 0.063,
+    "error, 9 of 10 runs": 0.182
+   },
+   "20%, one answer in twenty wrong": {
+    "answers, median": 120,
+    "answers, 9 of 10 runs": 150,
+    "truth inside": 0.945,
+    "error, median": 0.078,
+    "error, 9 of 10 runs": 0.171
+   }
+  },
+  "BP2 2019-05-24": {
+   "passes": 1086,
+   "bats": 713,
+   "share": 0.657,
+   "20%": {
+    "answers, median": 100,
+    "answers, 9 of 10 runs": 100,
+    "truth inside": 0.95,
+    "error, median": 0.04,
+    "error, 9 of 10 runs": 0.112
+   },
+   "10%": {
+    "answers, median": 170,
+    "answers, 9 of 10 runs": 200,
+    "truth inside": 0.965,
+    "error, median": 0.035,
+    "error, 9 of 10 runs": 0.077
+   },
+   "30%": {
+    "answers, median": 100,
+    "answers, 9 of 10 runs": 100,
+    "truth inside": 0.99,
+    "error, median": 0.051,
+    "error, 9 of 10 runs": 0.112
+   },
+   "20%, one answer in twenty wrong": {
+    "answers, median": 100,
+    "answers, 9 of 10 runs": 100,
+    "truth inside": 0.935,
+    "error, median": 0.056,
+    "error, 9 of 10 runs": 0.132
+   }
+  },
+  "BP2 2019-05-31": {
+   "passes": 1011,
+   "bats": 609,
+   "share": 0.602,
+   "20%": {
+    "answers, median": 100,
+    "answers, 9 of 10 runs": 100,
+    "truth inside": 0.945,
+    "error, median": 0.054,
+    "error, 9 of 10 runs": 0.137
+   },
+   "10%": {
+    "answers, median": 210,
+    "answers, 9 of 10 runs": 230,
+    "truth inside": 0.94,
+    "error, median": 0.034,
+    "error, 9 of 10 runs": 0.084
+   },
+   "30%": {
+    "answers, median": 100,
+    "answers, 9 of 10 runs": 100,
+    "truth inside": 0.93,
+    "error, median": 0.054,
+    "error, 9 of 10 runs": 0.137
+   },
+   "20%, one answer in twenty wrong": {
+    "answers, median": 100,
+    "answers, 9 of 10 runs": 100,
+    "truth inside": 0.92,
+    "error, median": 0.058,
+    "error, 9 of 10 runs": 0.137
+   }
+  },
+  "BP3 2019-05-21": {
+   "passes": 3685,
+   "bats": 924,
+   "share": 0.251,
+   "20%": {
+    "answers, median": 270,
+    "answers, 9 of 10 runs": 310,
+    "truth inside": 0.965,
+    "error, median": 0.065,
+    "error, 9 of 10 runs": 0.163
+   },
+   "10%": {
+    "answers, median": 885,
+    "answers, 9 of 10 runs": 940,
+    "truth inside": 0.95,
+    "error, median": 0.031,
+    "error, 9 of 10 runs": 0.086
+   },
+   "30%": {
+    "answers, median": 120,
+    "answers, 9 of 10 runs": 160,
+    "truth inside": 0.95,
+    "error, median": 0.096,
+    "error, 9 of 10 runs": 0.236
+   },
+   "20%, one answer in twenty wrong": {
+    "answers, median": 240,
+    "answers, 9 of 10 runs": 270,
+    "truth inside": 0.82,
+    "error, median": 0.097,
+    "error, 9 of 10 runs": 0.256
+   }
+  },
+  "BP3 2019-05-24": {
+   "passes": 3755,
+   "bats": 640,
+   "share": 0.17,
+   "20%": {
+    "answers, median": 420,
+    "answers, 9 of 10 runs": 480,
+    "truth inside": 0.945,
+    "error, median": 0.068,
+    "error, 9 of 10 runs": 0.173
+   },
+   "10%": {
+    "answers, median": 1250,
+    "answers, 9 of 10 runs": 1310,
+    "truth inside": 0.935,
+    "error, median": 0.031,
+    "error, 9 of 10 runs": 0.083
+   },
+   "30%": {
+    "answers, median": 200,
+    "answers, 9 of 10 runs": 250,
+    "truth inside": 0.9,
+    "error, median": 0.093,
+    "error, 9 of 10 runs": 0.284
+   },
+   "20%, one answer in twenty wrong": {
+    "answers, median": 345,
+    "answers, 9 of 10 runs": 400,
+    "truth inside": 0.575,
+    "error, median": 0.208,
+    "error, 9 of 10 runs": 0.376
+   }
+  },
+  "BP3 2019-05-31": {
+   "passes": 4663,
+   "bats": 583,
+   "share": 0.125,
+   "20%": {
+    "answers, median": 600,
+    "answers, 9 of 10 runs": 690,
+    "truth inside": 0.915,
+    "error, median": 0.062,
+    "error, 9 of 10 runs": 0.189
+   },
+   "10%": {
+    "answers, median": 1720,
+    "answers, 9 of 10 runs": 1790,
+    "truth inside": 0.97,
+    "error, median": 0.031,
+    "error, 9 of 10 runs": 0.077
+   },
+   "30%": {
+    "answers, median": 290,
+    "answers, 9 of 10 runs": 360,
+    "truth inside": 0.93,
+    "error, median": 0.1,
+    "error, 9 of 10 runs": 0.252
+   },
+   "20%, one answer in twenty wrong": {
+    "answers, median": 450,
+    "answers, 9 of 10 runs": 530,
+    "truth inside": 0.24,
+    "error, median": 0.304,
+    "error, 9 of 10 runs": 0.464
+   }
+  }
+ },
+ "middle night, answers": 150.0,
+ "truth inside, worst night": 0.915,
+ "yes": true
+}

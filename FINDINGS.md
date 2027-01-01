@@ -869,6 +869,39 @@ Half a point on average with the library, 3 were needed. No. The first run of th
 
 **What these tests do say.** How many bats are lost depends on the answers and not on the recipe. With 30 passes marked "not a bat" and only 10 bats named, three in ten bats are lost, with 100 mixed answers about one in nine. Between 200 and 1,000 answers it hardly changes any more (`tools/second_look_why.py`), partly because some of these marked passes show no bat (Test 31). So the advice to a user is: name bats early, at least as many as you mark as noise, and look through what is left out. **Limits** as in Test 31: the same recordings for the fourth time or more, three sites in one plantation, a simulated user.
 
+## Test 35: counting the bat passes of a night from random answers (1 January 2027, rules in [PROTOCOL_COUNT.md](PROTOCOL_COUNT.md); `tools/count_night.py`) Yes
+
+Nobody answers 4,000 passes of one night. But if the passes to answer are drawn at random, the share of bats among the answers is a fair guess for the whole night, with a range that can be worked out, whatever the program thinks of the passes. The user answers 100, then ten at a time, until the range is within plus and minus 20%.
+
+Eight nights at two sites of the evenings in Sumatra, 200 runs each. The truth is the experts' marks.
+
+| Site and night | Passes | Under a bat mark | Answers needed, plus and minus 20% (median) | Truth inside the range | Error in 9 of 10 runs at most | Answers for 10% | Truth inside when one answer in twenty is wrong |
+|---|---|---|---|---|---|---|---|
+| BP2 2019-05-24 | 1,086 | 66% | 100 | 95% | 11% | 170 | 94% |
+| BP2 2019-05-30 | 3,269 | 62% | 100 | 98% | 12% | 220 | 94% |
+| BP2 2019-05-31 | 1,011 | 60% | 100 | 94% | 14% | 210 | 92% |
+| BP2 2019-05-26 | 3,221 | 43% | 130 | 94% | 15% | 450 | 94% |
+| BP2 2019-05-23 | 4,597 | 36% | 170 | 94% | 17% | 610 | 94% |
+| BP3 2019-05-21 | 3,685 | 25% | 270 | 96% | 16% | 885 | 82% |
+| BP3 2019-05-24 | 3,755 | 17% | 420 | 94% | 17% | 1250 | 57% |
+| BP3 2019-05-31 | 4,663 | 12% | 600 | 92% | 19% | 1720 | 24% |
+
+**It passes both rules.** The truth is inside in at least 91.5% of the runs at every night (90% was needed), and the middle night takes 150 answers (350 were allowed; the two in the middle take 130 and 170). The quietest night takes 600.
+
+**Where it breaks: wrong answers on quiet nights.** When one answer in twenty is wrong, the truth is inside in only 24% of the runs at the quietest night. Most passes there are no bats, so most mistakes turn noise into bats, and the count comes out too high. No number of answers repairs that. On busy nights it hardly matters.
+
+**Seen afterwards: a whole site costs no more than a night** (`tools/count_site.py`). How many answers it takes depends on the share of bats and hardly on the number of passes. So all nights of a site can be counted together:
+
+| Site | Nights | Passes | Under a bat mark | Answers for 20% (median) | Truth inside the range | Answers for 10% |
+|---|---|---|---|---|---|---|
+| BP1 | 5 | 15,018 | 38% | 160 | 96.5% | 600 |
+| BP2 | 5 | 13,184 | 48% | 110 | 94.5% | 400 |
+| BP3 | 3 | 12,103 | 18% | 435 | 95.0% | 1,570 |
+
+With one fixed random order for the whole site, the answers are at the same time the first ones of every single night, so nothing is answered twice. BP1 is the site the idea was tried on before the rules were written.
+
+**What it is not.** It counts passes, not animals: one bat can pass fifty times. Nights differ by far more than 20%, so one counted night says little about a place. A rare kind is not counted well, and not finding it does not mean that it is not there. The eight nights come from one plantation. The method is not ours: Navine and others used a set number of random clips per species for birds (2024, [doi 10.3389/fbirs.2024.1380636](https://doi.org/10.3389/fbirs.2024.1380636)), and people who count bats work with validated samples too.
+
 ## The finished program: WildWard Listen 0.6.0 (30 December 2026, `tools/measure_library.py`, `tools/final_listen.py`)
 
 Nothing is chosen here. These are the recipes of Tests 18, 21 and 23 once more, with the measurements and the rule for named bats that go out with version 0.6.0. The sound is cut by our test scripts here, the five loudest windows of a recording and one answer per recording. With the app's own pass finder (up to two clear passes from each of 566 of these recordings) it comes out the same: 81% at places it knows, 47% at a new place with nothing named, 84% after three named recordings. Library recordings, 95% intervals over places.
